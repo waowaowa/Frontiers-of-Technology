@@ -262,12 +262,25 @@ python -m src.entities merge 旧实体名 规范实体名
 - 选择配额：`max_items_for_llm: 15`（三轨配额 A 40% / B 30% / C 30%），`per_source_cap: 2` 单源上限；arXiv、HN 这类高产源不会淹没其他来源。
 - 新增/删除源只改 `config/feeds.yaml`：`type: rss`（默认，RSS/Atom）或 `type: hn`（Hacker News Algolia JSON）；`kind: policy` 表示政策源；`enabled: false` 可临时停用。
 
+### 探索雷达（自迭代升级，`src/radar.py`）
+
+目标：看到新领域会「记住」，下一轮自动去留意并纳入，逐步拓宽知识面，无需人工改配置。
+
+1. **领域标注**：LLM 在每条信号的 `fields` 里输出 1–3 个知识领域标签，并优先使用 `focus_areas`（`config/feeds.yaml` 共 22 个已跟踪领域）里的写法；确实不属于任何一项才写新领域名。
+2. **雷达账本**：`data/radar.json` 按领域累计提及次数、首末时间与例子；命中 `focus_areas` 或 `data/domain_keywords.json`（含中英关键词映射与别名）的记为 `tracked`，未命中的记为 `candidate`。
+3. **自动加入探索源**：每次运行后 `expand_radar()` 把达到阈值（`auto_expand.min_mentions`，默认 1 次；回看 14 天）的候选新领域自动生成探索源，写入 `config/auto_feeds.yaml`（下一轮抓取生效）：
+   - `探索·<领域>·Google News`（B 轨，Google News RSS 主题搜索；GitHub Actions 美国节点实测可用）
+   - 有英文关键词映射（或本身是英文领域名）时，追加 `探索·<领域>·arXiv`（C 轨）与 `探索·<领域>·Hacker News`（B 轨）
+   - 同时活跃主题上限 `max_active: 6`；每个主题存活 `ttl_days: 14` 天后自动移除探索源（状态 `expired`）；若活跃主题的探索源缺失会自动补回（自愈）
+4. **可审计、可干预**：所有自动动作写入 `data/radar_log.jsonl`；静态站「每周复盘 → 探索雷达（自迭代）」展示活跃探索主题、探索源和新领域候选；在 `config/feeds.yaml` 的 `auto_expand` 可关闭或调参；也可把某条自动源手动挪到 `feeds.yaml` 成为正式源。
+5. **当前实测**：首次运行 LLM 识别出 `古生物学`、`演化生物学`、`科学传播` 三个 focus 外领域 → 自动生成 3 个 Google News 探索源；GitHub Actions 第二次运行又自动加入 `智能制造`、`神经科学`、`科普与纪录片`（活跃达到 6 个上限），21 个源全部抓取成功（含 3 个自动探索源）。
+
 ## 七、手机阅读：微信推送 + PWA（关于「要不要做 APK」）
 
 **微信限制的诚实说明**：
 - 微信不能把任意长文/富文本直接塞进公众号消息气泡；Server酱 / PushPlus 的形式都是「微信里一条通知（标题 + 摘要）→ 点开进入微信内置网页查看完整 Markdown 正文」。聊天列表只显示简短标题是微信平台限制，换 Key 也绕不过。
 - 点开之后的体验本阶段已优化：
-  1. **推送正文里每条 Top 与奇点信号都带深链**：`[标题](https://<你的 Pages>/#today/YYYY-MM-DD/<signalId>)`；在 Server酱 / PushPlus 的详情页点标题 → 直接跳到手机情报台并自动滚动、高亮到该条信号卡片（已验证深链定位：卡片顶部贴近导航栏，蓝框高亮）；
+  1. **推送正文是一份完整日报，不只是 Top 3**：Top 3 + 奇点信号之后，按「宏观共识 / 早期信号 / 奇点探索」三轨列出**当日全部信号**（标题、核心事实、趋势解读、概念卡），在 Server酱 / PushPlus 的详情页里就能把一期日报读完；每条标题都带深链 `https://<你的 Pages>/#today/YYYY-MM-DD/<signalId>`，点标题 → 直达手机情报台并自动滚动、高亮到该条信号卡片（已验证深链定位：卡片顶部贴近导航栏，蓝框高亮）；
   2. **静态站是响应式 + PWA**（`manifest.webmanifest` + `sw.js` + 图标）：手机浏览器打开 `https://<你的 Pages>/` 后选「添加到主屏幕」，桌面会出现图标，点开全屏像 App 一样运行，读过的数据离线也能翻看（Service Worker 网络优先、失败回退缓存）；
   3. **不需要开发 APK**：PWA 已覆盖「主屏图标 + 全屏 + 离线 + 数据实时更新」，无需签名、分发和审核。如果以后一定要上架 Android，可用 TWA / Capacitor 把同一个 Pages 站点打包成 APK，不需要重写。
   4. 微信里仍然有一步「点开消息 → 再点标题」；如果希望微信里直接看全文，只能改用企业微信机器人等渠道，但富文本同样受限。
@@ -290,7 +303,7 @@ python -m src.entities merge 旧实体名 规范实体名
 5. **工作流行为**（`.github/workflows/daily_brief.yml`）：
    - 定时 `cron: "0 1 * * *"`（UTC 01:00 = 北京时间 09:00；GitHub 定时可能有数分钟延迟，属平台特性）；也支持 Actions 页面 **Run workflow** 手动触发；
    - 运行 `python -m src.main`，失败自动重试最多 3 次（间隔 30 秒）；
-   - 成功后把 `data/` 的变化提交回 `main`（`chore(data): daily brief YYYY-MM-DD`）；
+   - 成功后把 `data/` 与 `config/auto_feeds.yaml`（探索雷达自动维护的探索源）的变化提交回 `main`（`chore(data): daily brief YYYY-MM-DD`）；
    - 上传 `dist/` 并用 `actions/deploy-pages` 部署到 `https://waowaowa.github.io/Frontiers-of-Technology/`；
    - 周报每次运行按现有数据重算当周，周日跑完即完整周报，无需额外任务。
 6. **本地首次验证**：`python -m src.main --no-push` → `python -m src.site serve --port 8765` → 打开 `http://127.0.0.1:8765/`。

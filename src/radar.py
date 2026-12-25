@@ -326,6 +326,33 @@ def expand_radar(radar: dict[str, Any], settings: dict[str, Any], today: date) -
         if feed.get("id") not in expired_ids and (not feed.get("expires_at") or str(feed["expires_at"]) >= today_iso)
     ]
 
+    # 1.5) 自愈对齐：radar 标记 active 的主题若在 auto_feeds.yaml 中缺少探索源（例如上次运行未提交该文件），按主题重建
+    present_ids = {feed.get("id") for feed in auto_feeds}
+    for name, entry in fields.items():
+        if entry.get("status") != "active":
+            continue
+        en_keyword = field_index.en_keyword(name)
+        if not en_keyword and re.fullmatch(r"[a-zA-Z0-9 ._+\-]+", name):
+            en_keyword = name
+        expected = _build_exploration_feeds(name, en_keyword, opts)
+        missing = [feed for feed in expected if feed.get("id") not in present_ids]
+        if not missing:
+            continue
+        expires_at = str(entry.get("expires_at") or (today + timedelta(days=int(opts.get("ttl_days", 14)))).isoformat())
+        for feed in missing:
+            feed.update(
+                {
+                    "topic": name,
+                    "auto": True,
+                    "created_at": entry.get("activated_at") or today_iso,
+                    "expires_at": expires_at,
+                }
+            )
+            auto_feeds.append(feed)
+            present_ids.add(feed["id"])
+        entry["auto_feeds"] = [feed["id"] for feed in expected]
+        logger.info("探索雷达：自愈补回活跃主题「%s」缺失的 %d 个探索源", name, len(missing))
+
     # 2) 候选筛选：未跟踪、候选状态、回看窗口内被提及次数达标
     lookback_cutoff = (today - timedelta(days=int(opts.get("lookback_days", 14)))).isoformat()
     active_entries = [entry for entry in fields.values() if entry.get("status") == "active"]

@@ -77,9 +77,10 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
+          # data/：每日账本、实体、健康、周报、雷达；config/auto_feeds.yaml：探索雷达自动维护的探索源
+          git add data/ config/auto_feeds.yaml
           if git diff --cached --quiet; then
-            echo "data/ 无变化，跳过提交"
+            echo "data/ 与自动探索源无变化，跳过提交"
             exit 0
           fi
           git commit -m "chore(data): daily brief $(TZ=Asia/Shanghai date +%F)"
