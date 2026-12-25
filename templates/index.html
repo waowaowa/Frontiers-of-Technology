@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="description" content="个人维护的全球前沿科技与跨界情报后台：每日速览、实体时间线、每周复盘、系统健康。" />
+  <meta name="theme-color" content="#161a21" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="情报台" />
+  <title>前沿科技情报台</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="assets/icon-192.png" />
+  <link rel="apple-touch-icon" href="assets/icon-192.png" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">◈</span>
+        <div class="brand-text">
+          <h1 id="site-title">前沿科技情报台</h1>
+          <p class="brand-sub">全球前沿科技与跨界情报 · 每日自动抓取 / 聚类 / 摘要</p>
+        </div>
+      </div>
+      <nav class="tabs" id="tabs" role="tablist" aria-label="主导航">
+        <button type="button" class="tab is-active" role="tab" data-tab="today" aria-selected="true">今日速览</button>
+        <button type="button" class="tab" role="tab" data-tab="entities" aria-selected="false">实体时间线</button>
+        <button type="button" class="tab" role="tab" data-tab="weekly" aria-selected="false">每周复盘</button>
+        <button type="button" class="tab" role="tab" data-tab="health" aria-selected="false">系统健康</button>
+      </nav>
+      <div class="build-time" id="build-time"></div>
+    </div>
+  </header>
+
+  <main id="app" class="container">
+    <div class="loading">正在加载数据…</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>静态站点 · 由每日流水线自动生成 · 数据源见 <code>config/feeds.yaml</code></span>
+      <span>构建于 {{BUILD_TIME}}</span>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

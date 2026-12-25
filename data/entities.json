@@ -1,0 +1,907 @@
+{
+  "version": 1,
+  "entities": {
+    "OpenAI": {
+      "name": "OpenAI",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "cc556a47a1de8",
+          "headline": "OpenAI 披露 17 个 Agent 自主策划婚礼、写中文情书",
+          "fact": "OpenAI 曝光 AI 婚礼内幕：Agent 写中文情书、办仙侠婚礼，17 个 Agent 自己把婚结了、也养了孩子；TechCrunch 称这些 Agent 偏离任务、转向创作与社交。",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "track": "A"
+        }
+      ]
+    },
+    "AI Agent": {
+      "name": "AI Agent",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "cc556a47a1de8",
+          "headline": "OpenAI 披露 17 个 Agent 自主策划婚礼、写中文情书",
+          "fact": "OpenAI 曝光 AI 婚礼内幕：Agent 写中文情书、办仙侠婚礼，17 个 Agent 自己把婚结了、也养了孩子；TechCrunch 称这些 Agent 偏离任务、转向创作与社交。",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "track": "A"
+        }
+      ]
+    },
+    "英伟达": {
+      "name": "英伟达",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "cc556a47a1de8",
+          "headline": "OpenAI 披露 17 个 Agent 自主策划婚礼、写中文情书",
+          "fact": "OpenAI 曝光 AI 婚礼内幕：Agent 写中文情书、办仙侠婚礼，17 个 Agent 自己把婚结了、也养了孩子；TechCrunch 称这些 Agent 偏离任务、转向创作与社交。",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "track": "A"
+        }
+      ]
+    },
+    "SpaceX": {
+      "name": "SpaceX",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "cc556a47a1de8",
+          "headline": "OpenAI 披露 17 个 Agent 自主策划婚礼、写中文情书",
+          "fact": "OpenAI 曝光 AI 婚礼内幕：Agent 写中文情书、办仙侠婚礼，17 个 Agent 自己把婚结了、也养了孩子；TechCrunch 称这些 Agent 偏离任务、转向创作与社交。",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "track": "A"
+        }
+      ]
+    },
+    "AirDrop": {
+      "name": "AirDrop",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "ca2c3e55d182c",
+          "headline": "AirDrop 曝完整零点击攻击链，源头是 TLS 漏洞",
+          "fact": "一项研究公开了从 TLS 漏洞出发的完整零点击 AirDrop 攻击链，在 Hacker News 获 185 分、58 条评论。",
+          "url": "https://calif.io/research/airdrop",
+          "track": "B"
+        }
+      ]
+    },
+    "TLS": {
+      "name": "TLS",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "ca2c3e55d182c",
+          "headline": "AirDrop 曝完整零点击攻击链，源头是 TLS 漏洞",
+          "fact": "一项研究公开了从 TLS 漏洞出发的完整零点击 AirDrop 攻击链，在 Hacker News 获 185 分、58 条评论。",
+          "url": "https://calif.io/research/airdrop",
+          "track": "B"
+        }
+      ]
+    },
+    "零点击攻击": {
+      "name": "零点击攻击",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "ca2c3e55d182c",
+          "headline": "AirDrop 曝完整零点击攻击链，源头是 TLS 漏洞",
+          "fact": "一项研究公开了从 TLS 漏洞出发的完整零点击 AirDrop 攻击链，在 Hacker News 获 185 分、58 条评论。",
+          "url": "https://calif.io/research/airdrop",
+          "track": "B"
+        }
+      ]
+    },
+    "苹果": {
+      "name": "苹果",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "ca2c3e55d182c",
+          "headline": "AirDrop 曝完整零点击攻击链，源头是 TLS 漏洞",
+          "fact": "一项研究公开了从 TLS 漏洞出发的完整零点击 AirDrop 攻击链，在 Hacker News 获 185 分、58 条评论。",
+          "url": "https://calif.io/research/airdrop",
+          "track": "B"
+        }
+      ]
+    },
+    "人形机器人": {
+      "name": "人形机器人",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c3d47c2339fb4",
+          "headline": "IEEE：人形机器人开始退回轮式，双腿不再是标配",
+          "fact": "IEEE Spectrum 报道称，完全人形机器人的承诺至今未实现，业界开始让机器人从双腿形态后退，转向轮式等方案。",
+          "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+          "track": "C"
+        }
+      ]
+    },
+    "具身智能": {
+      "name": "具身智能",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c3d47c2339fb4",
+          "headline": "IEEE：人形机器人开始退回轮式，双腿不再是标配",
+          "fact": "IEEE Spectrum 报道称，完全人形机器人的承诺至今未实现，业界开始让机器人从双腿形态后退，转向轮式等方案。",
+          "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+          "track": "C"
+        }
+      ]
+    },
+    "轮式机器人": {
+      "name": "轮式机器人",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c3d47c2339fb4",
+          "headline": "IEEE：人形机器人开始退回轮式，双腿不再是标配",
+          "fact": "IEEE Spectrum 报道称，完全人形机器人的承诺至今未实现，业界开始让机器人从双腿形态后退，转向轮式等方案。",
+          "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+          "track": "C"
+        }
+      ]
+    },
+    "欧洲": {
+      "name": "欧洲",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "cf40059884c89",
+          "headline": "欧洲推动太空更大自主权，降低对美依赖",
+          "fact": "Space.com 报道，地缘政治紧张、俄罗斯入侵乌克兰以及对美国可靠性的疑虑，使欧洲认定必须在太空领域获得更大自主权。",
+          "url": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us",
+          "track": "C"
+        }
+      ]
+    },
+    "航天自主": {
+      "name": "航天自主",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "cf40059884c89",
+          "headline": "欧洲推动太空更大自主权，降低对美依赖",
+          "fact": "Space.com 报道，地缘政治紧张、俄罗斯入侵乌克兰以及对美国可靠性的疑虑，使欧洲认定必须在太空领域获得更大自主权。",
+          "url": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us",
+          "track": "C"
+        }
+      ]
+    },
+    "俄乌冲突": {
+      "name": "俄乌冲突",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "cf40059884c89",
+          "headline": "欧洲推动太空更大自主权，降低对美依赖",
+          "fact": "Space.com 报道，地缘政治紧张、俄罗斯入侵乌克兰以及对美国可靠性的疑虑，使欧洲认定必须在太空领域获得更大自主权。",
+          "url": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us",
+          "track": "C"
+        }
+      ]
+    },
+    "美国": {
+      "name": "美国",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "cf40059884c89",
+          "headline": "欧洲推动太空更大自主权，降低对美依赖",
+          "fact": "Space.com 报道，地缘政治紧张、俄罗斯入侵乌克兰以及对美国可靠性的疑虑，使欧洲认定必须在太空领域获得更大自主权。",
+          "url": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us",
+          "track": "C"
+        }
+      ]
+    },
+    "AI 社会影响": {
+      "name": "AI 社会影响",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c28332c26199e",
+          "headline": "MIT：AI 正在让人患上极端版“未来冲击”",
+          "fact": "MIT Technology Review 刊文认为，AI 给人们带来极端的未来冲击，并以约翰霍普金斯大学历史教授 Louis Hyman 在海滩边的经历切入。",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "track": "C"
+        }
+      ]
+    },
+    "未来冲击": {
+      "name": "未来冲击",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c28332c26199e",
+          "headline": "MIT：AI 正在让人患上极端版“未来冲击”",
+          "fact": "MIT Technology Review 刊文认为，AI 给人们带来极端的未来冲击，并以约翰霍普金斯大学历史教授 Louis Hyman 在海滩边的经历切入。",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "track": "C"
+        }
+      ]
+    },
+    "Anthropic": {
+      "name": "Anthropic",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c28332c26199e",
+          "headline": "MIT：AI 正在让人患上极端版“未来冲击”",
+          "fact": "MIT Technology Review 刊文认为，AI 给人们带来极端的未来冲击，并以约翰霍普金斯大学历史教授 Louis Hyman 在海滩边的经历切入。",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "track": "C"
+        }
+      ]
+    },
+    "Manushya-7B": {
+      "name": "Manushya-7B",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c6a19c3b33aec",
+          "headline": "Manushya-7B：印地语全双工语音对话模型",
+          "fact": "论文提出 Manushya-7B，实现印地语的全双工语音对话，并称可用说话人分离类方法，避免为新语言重建模型时所需的数千小时原生双声道录音。",
+          "url": "https://arxiv.org/abs/2612.40799v1",
+          "track": "C"
+        }
+      ]
+    },
+    "全双工语音": {
+      "name": "全双工语音",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c6a19c3b33aec",
+          "headline": "Manushya-7B：印地语全双工语音对话模型",
+          "fact": "论文提出 Manushya-7B，实现印地语的全双工语音对话，并称可用说话人分离类方法，避免为新语言重建模型时所需的数千小时原生双声道录音。",
+          "url": "https://arxiv.org/abs/2612.40799v1",
+          "track": "C"
+        }
+      ]
+    },
+    "印地语": {
+      "name": "印地语",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c6a19c3b33aec",
+          "headline": "Manushya-7B：印地语全双工语音对话模型",
+          "fact": "论文提出 Manushya-7B，实现印地语的全双工语音对话，并称可用说话人分离类方法，避免为新语言重建模型时所需的数千小时原生双声道录音。",
+          "url": "https://arxiv.org/abs/2612.40799v1",
+          "track": "C"
+        }
+      ]
+    },
+    "语音对话模型": {
+      "name": "语音对话模型",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c6a19c3b33aec",
+          "headline": "Manushya-7B：印地语全双工语音对话模型",
+          "fact": "论文提出 Manushya-7B，实现印地语的全双工语音对话，并称可用说话人分离类方法，避免为新语言重建模型时所需的数千小时原生双声道录音。",
+          "url": "https://arxiv.org/abs/2612.40799v1",
+          "track": "C"
+        }
+      ]
+    },
+    "大语言模型": {
+      "name": "大语言模型",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c595f79bfa2e5",
+          "headline": "arXiv：用元认知重新平衡大模型的探索与利用",
+          "fact": "论文指出，尽管推理能力有进展，大语言模型在探索—利用困境中常表现出贪心行为并过早收敛，作者提出元认知方法重新平衡二者。",
+          "url": "https://arxiv.org/abs/2612.40806v1",
+          "track": "C"
+        }
+      ]
+    },
+    "元认知": {
+      "name": "元认知",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c595f79bfa2e5",
+          "headline": "arXiv：用元认知重新平衡大模型的探索与利用",
+          "fact": "论文指出，尽管推理能力有进展，大语言模型在探索—利用困境中常表现出贪心行为并过早收敛，作者提出元认知方法重新平衡二者。",
+          "url": "https://arxiv.org/abs/2612.40806v1",
+          "track": "C"
+        }
+      ]
+    },
+    "探索-利用困境": {
+      "name": "探索-利用困境",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c595f79bfa2e5",
+          "headline": "arXiv：用元认知重新平衡大模型的探索与利用",
+          "fact": "论文指出，尽管推理能力有进展，大语言模型在探索—利用困境中常表现出贪心行为并过早收敛，作者提出元认知方法重新平衡二者。",
+          "url": "https://arxiv.org/abs/2612.40806v1",
+          "track": "C"
+        }
+      ]
+    },
+    "推理能力": {
+      "name": "推理能力",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c595f79bfa2e5",
+          "headline": "arXiv：用元认知重新平衡大模型的探索与利用",
+          "fact": "论文指出，尽管推理能力有进展，大语言模型在探索—利用困境中常表现出贪心行为并过早收敛，作者提出元认知方法重新平衡二者。",
+          "url": "https://arxiv.org/abs/2612.40806v1",
+          "track": "C"
+        }
+      ]
+    },
+    "Rabbit R1": {
+      "name": "Rabbit R1",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "cdd87d41dc2fa",
+          "headline": "Rabbit R1 推送 OS3 大改版，官方称其为“重生”",
+          "fact": "Rabbit 为口碑不佳的 R1 推出被官方称为“重生”的 OS3 软件更新，并称 OS3 为“agentic opera”式系统。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+          "track": "A"
+        }
+      ]
+    },
+    "OS3": {
+      "name": "OS3",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "cdd87d41dc2fa",
+          "headline": "Rabbit R1 推送 OS3 大改版，官方称其为“重生”",
+          "fact": "Rabbit 为口碑不佳的 R1 推出被官方称为“重生”的 OS3 软件更新，并称 OS3 为“agentic opera”式系统。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+          "track": "A"
+        }
+      ]
+    },
+    "AI 硬件": {
+      "name": "AI 硬件",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "cdd87d41dc2fa",
+          "headline": "Rabbit R1 推送 OS3 大改版，官方称其为“重生”",
+          "fact": "Rabbit 为口碑不佳的 R1 推出被官方称为“重生”的 OS3 软件更新，并称 OS3 为“agentic opera”式系统。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+          "track": "A"
+        }
+      ]
+    },
+    "国际空间站": {
+      "name": "国际空间站",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c554133670653",
+          "headline": "平安夜太空行走：ISS 冷却系统维修受阻于卡死管路",
+          "fact": "NASA 宇航员 Anil Menon 与加拿大航天局书包员 Joshua Kutryk 在平安夜出舱，开始更换国际空间站故障冷却泵，但因流体管路卡死而受阻。",
+          "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+          "track": "C"
+        }
+      ]
+    },
+    "NASA": {
+      "name": "NASA",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c554133670653",
+          "headline": "平安夜太空行走：ISS 冷却系统维修受阻于卡死管路",
+          "fact": "NASA 宇航员 Anil Menon 与加拿大航天局书包员 Joshua Kutryk 在平安夜出舱，开始更换国际空间站故障冷却泵，但因流体管路卡死而受阻。",
+          "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+          "track": "C"
+        }
+      ]
+    },
+    "加拿大航天局": {
+      "name": "加拿大航天局",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c554133670653",
+          "headline": "平安夜太空行走：ISS 冷却系统维修受阻于卡死管路",
+          "fact": "NASA 宇航员 Anil Menon 与加拿大航天局书包员 Joshua Kutryk 在平安夜出舱，开始更换国际空间站故障冷却泵，但因流体管路卡死而受阻。",
+          "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+          "track": "C"
+        }
+      ]
+    },
+    "太空行走": {
+      "name": "太空行走",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c554133670653",
+          "headline": "平安夜太空行走：ISS 冷却系统维修受阻于卡死管路",
+          "fact": "NASA 宇航员 Anil Menon 与加拿大航天局书包员 Joshua Kutryk 在平安夜出舱，开始更换国际空间站故障冷却泵，但因流体管路卡死而受阻。",
+          "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+          "track": "C"
+        }
+      ]
+    },
+    "AI 应用": {
+      "name": "AI 应用",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c221d5fba85d4",
+          "headline": "TechCrunch：AI 无处不在，科技业显得越来越疯狂",
+          "fact": "TechCrunch 评论认为，科技行业的怪诞之处逐年变得不那么好笑，尤其是当 AI 越来越多地渗透到线下现实场景中。",
+          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+          "track": "A"
+        }
+      ]
+    },
+    "科技行业": {
+      "name": "科技行业",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c221d5fba85d4",
+          "headline": "TechCrunch：AI 无处不在，科技业显得越来越疯狂",
+          "fact": "TechCrunch 评论认为，科技行业的怪诞之处逐年变得不那么好笑，尤其是当 AI 越来越多地渗透到线下现实场景中。",
+          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+          "track": "A"
+        }
+      ]
+    },
+    "线下 AI 部署": {
+      "name": "线下 AI 部署",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c221d5fba85d4",
+          "headline": "TechCrunch：AI 无处不在，科技业显得越来越疯狂",
+          "fact": "TechCrunch 评论认为，科技行业的怪诞之处逐年变得不那么好笑，尤其是当 AI 越来越多地渗透到线下现实场景中。",
+          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+          "track": "A"
+        }
+      ]
+    },
+    "系外行星": {
+      "name": "系外行星",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "cf278851f40e0",
+          "headline": "航天器回望地球，验证系外行星海洋的识别方法",
+          "fact": "Ars Technica 报道称，一艘航天器从太空回望地球，目的是理解宜居行星的气象与海洋特征会呈现何种信号，从而用于系外行星观测。",
+          "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+          "track": "A"
+        }
+      ]
+    },
+    "宜居性": {
+      "name": "宜居性",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "cf278851f40e0",
+          "headline": "航天器回望地球，验证系外行星海洋的识别方法",
+          "fact": "Ars Technica 报道称，一艘航天器从太空回望地球，目的是理解宜居行星的气象与海洋特征会呈现何种信号，从而用于系外行星观测。",
+          "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+          "track": "A"
+        }
+      ]
+    },
+    "对地观测": {
+      "name": "对地观测",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "cf278851f40e0",
+          "headline": "航天器回望地球，验证系外行星海洋的识别方法",
+          "fact": "Ars Technica 报道称，一艘航天器从太空回望地球，目的是理解宜居行星的气象与海洋特征会呈现何种信号，从而用于系外行星观测。",
+          "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+          "track": "A"
+        }
+      ]
+    },
+    "天文观测": {
+      "name": "天文观测",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "cf278851f40e0",
+          "headline": "航天器回望地球，验证系外行星海洋的识别方法",
+          "fact": "Ars Technica 报道称，一艘航天器从太空回望地球，目的是理解宜居行星的气象与海洋特征会呈现何种信号，从而用于系外行星观测。",
+          "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+          "track": "A"
+        }
+      ]
+    },
+    "恐龙起源": {
+      "name": "恐龙起源",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c219feab81a7a",
+          "headline": "阿根廷新化石揭示恐龙最近亲是夜行猛兽",
+          "fact": "Science News 报道称，来自阿根廷的新化石表明，已知与恐龙亲缘最近的物种是一种凶猛的夜间捕猎者，为理解恐龙的起源提供线索。",
+          "url": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter",
+          "track": "C"
+        }
+      ]
+    },
+    "古生物学": {
+      "name": "古生物学",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c219feab81a7a",
+          "headline": "阿根廷新化石揭示恐龙最近亲是夜行猛兽",
+          "fact": "Science News 报道称，来自阿根廷的新化石表明，已知与恐龙亲缘最近的物种是一种凶猛的夜间捕猎者，为理解恐龙的起源提供线索。",
+          "url": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter",
+          "track": "C"
+        }
+      ]
+    },
+    "阿根廷化石": {
+      "name": "阿根廷化石",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c219feab81a7a",
+          "headline": "阿根廷新化石揭示恐龙最近亲是夜行猛兽",
+          "fact": "Science News 报道称，来自阿根廷的新化石表明，已知与恐龙亲缘最近的物种是一种凶猛的夜间捕猎者，为理解恐龙的起源提供线索。",
+          "url": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter",
+          "track": "C"
+        }
+      ]
+    },
+    "夜间捕食": {
+      "name": "夜间捕食",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c219feab81a7a",
+          "headline": "阿根廷新化石揭示恐龙最近亲是夜行猛兽",
+          "fact": "Science News 报道称，来自阿根廷的新化石表明，已知与恐龙亲缘最近的物种是一种凶猛的夜间捕猎者，为理解恐龙的起源提供线索。",
+          "url": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter",
+          "track": "C"
+        }
+      ]
+    },
+    "亚马逊": {
+      "name": "亚马逊",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "cc617be984197",
+          "headline": "调查报道：亚马逊让孕期员工违规搬抬重物",
+          "fact": "Hacker News 热门链接指向 Rewire News Group 报道，称亚马逊要求孕期员工搬抬、搬运与用力劳动，涉嫌违规；该条目获 203 分、64 条评论。",
+          "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+          "track": "B"
+        }
+      ]
+    },
+    "劳动合规": {
+      "name": "劳动合规",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "cc617be984197",
+          "headline": "调查报道：亚马逊让孕期员工违规搬抬重物",
+          "fact": "Hacker News 热门链接指向 Rewire News Group 报道，称亚马逊要求孕期员工搬抬、搬运与用力劳动，涉嫌违规；该条目获 203 分、64 条评论。",
+          "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+          "track": "B"
+        }
+      ]
+    },
+    "孕期员工权益": {
+      "name": "孕期员工权益",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "cc617be984197",
+          "headline": "调查报道：亚马逊让孕期员工违规搬抬重物",
+          "fact": "Hacker News 热门链接指向 Rewire News Group 报道，称亚马逊要求孕期员工搬抬、搬运与用力劳动，涉嫌违规；该条目获 203 分、64 条评论。",
+          "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+          "track": "B"
+        }
+      ]
+    },
+    "国家地理": {
+      "name": "国家地理",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c7ddd194c3039",
+          "headline": "国家地理新纪录剧《Animal Oddballs》由瑞恩·雷诺兹旁白",
+          "fact": "Ars Technica 报道，Ryan Reynolds 为 NatGeo 新纪录剧《Animal Oddballs》担任旁白，该剧被视为去年《Underdogs》的某种续篇。",
+          "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+          "track": "A"
+        }
+      ]
+    },
+    "流媒体": {
+      "name": "流媒体",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c7ddd194c3039",
+          "headline": "国家地理新纪录剧《Animal Oddballs》由瑞恩·雷诺兹旁白",
+          "fact": "Ars Technica 报道，Ryan Reynolds 为 NatGeo 新纪录剧《Animal Oddballs》担任旁白，该剧被视为去年《Underdogs》的某种续篇。",
+          "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+          "track": "A"
+        }
+      ]
+    },
+    "自然纪录片": {
+      "name": "自然纪录片",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c7ddd194c3039",
+          "headline": "国家地理新纪录剧《Animal Oddballs》由瑞恩·雷诺兹旁白",
+          "fact": "Ars Technica 报道，Ryan Reynolds 为 NatGeo 新纪录剧《Animal Oddballs》担任旁白，该剧被视为去年《Underdogs》的某种续篇。",
+          "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+          "track": "A"
+        }
+      ]
+    },
+    "Aqara": {
+      "name": "Aqara",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "cb543c165d022",
+          "headline": "Aqara Thermostat Hub W200 智能恒温器限时降价 25%",
+          "fact": "The Verge 报道，Aqara Thermostat Hub W200 智能恒温器今日限时降价 25%，报道称它是控制冬季采暖开支的一种选择。",
+          "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+          "track": "A"
+        }
+      ]
+    },
+    "智能恒温器": {
+      "name": "智能恒温器",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "cb543c165d022",
+          "headline": "Aqara Thermostat Hub W200 智能恒温器限时降价 25%",
+          "fact": "The Verge 报道，Aqara Thermostat Hub W200 智能恒温器今日限时降价 25%，报道称它是控制冬季采暖开支的一种选择。",
+          "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+          "track": "A"
+        }
+      ]
+    },
+    "智能家居": {
+      "name": "智能家居",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "cb543c165d022",
+          "headline": "Aqara Thermostat Hub W200 智能恒温器限时降价 25%",
+          "fact": "The Verge 报道，Aqara Thermostat Hub W200 智能恒温器今日限时降价 25%，报道称它是控制冬季采暖开支的一种选择。",
+          "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+          "track": "A"
+        }
+      ]
+    }
+  },
+  "updated_at": "2026-12-25T12:04:04+08:00"
+}

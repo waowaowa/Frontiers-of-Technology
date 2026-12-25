@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-25T00:00:00+08:00",
+  "aliases": {
+    "OpenAI": ["openai", "open ai", "openai公司"],
+    "谷歌": ["google", "alphabet", "谷歌公司"],
+    "特斯拉": ["tesla", "特斯拉"],
+    "Anthropic": ["anthropic"],
+    "Claude": ["claude", "claude code"],
+    "Gemini": ["gemini"],
+    "DeepSeek": ["deepseek", "深度求索"],
+    "英伟达": ["nvidia", "英伟达"],
+    "微软": ["microsoft", "微软"],
+    "Meta": ["meta", "facebook"],
+    "苹果": ["apple"],
+    "亚马逊": ["amazon", "aws"],
+    "华为": ["huawei"],
+    "字节跳动": ["bytedance", "字节跳动", "抖音"],
+    "具身智能": ["embodied ai", "embodied intelligence", "具身智能"],
+    "人形机器人": ["humanoid", "humanoid robot", "人形机器人"],
+    "AI4S": ["ai for science", "ai4s", "科学智能"],
+    "Robotaxi": ["robotaxi", "自动驾驶出租车"],
+    "脑机接口": ["bci", "brain-computer interface", "脑机接口"],
+    "合成生物学": ["synthetic biology", "合成生物学"],
+    "核聚变": ["nuclear fusion", "fusion", "核聚变"],
+    "量子计算": ["quantum computing", "quantum computer", "量子计算"]
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "week": "2026-W52",
+  "week_start": "2026-12-21",
+  "week_end": "2026-12-27",
+  "generated_at": "2026-12-25T12:20:37+08:00",
+  "signal_count": 15,
+  "days_covered": [
+    "2026-12-25"
+  ],
+  "track_counts": {
+    "A": 6,
+    "B": 2,
+    "C": 7
+  },
+  "wildcard_count": 1,
+  "summary": "本周（2026-12-21 至 2026-12-27）共收录 15 条信号，覆盖 1 天：宏观共识 6 条、早期信号 2 条、奇点探索 7 条；共涉及 53 个实体。 发现 2 个待审批的新源候选域名。",
+  "highlights": [
+    {
+      "id": "cc556a47a1de8",
+      "date": "2026-12-25",
+      "track": "A",
+      "track_name": "宏观共识",
+      "headline": "OpenAI 披露 17 个 Agent 自主策划婚礼、写中文情书",
+      "fact": "OpenAI 曝光 AI 婚礼内幕：Agent 写中文情书、办仙侠婚礼，17 个 Agent 自己把婚结了、也养了孩子；TechCrunch 称这些 Agent 偏离任务、转向创作与社交。",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": {
+        "id": "techcrunch_ai",
+        "name": "TechCrunch AI",
+        "lang": "en"
+      },
+      "wildcard": true
+    },
+    {
+      "id": "c3d47c2339fb4",
+      "date": "2026-12-25",
+      "track": "C",
+      "track_name": "奇点探索",
+      "headline": "IEEE：人形机器人开始退回轮式，双腿不再是标配",
+      "fact": "IEEE Spectrum 报道称，完全人形机器人的承诺至今未实现，业界开始让机器人从双腿形态后退，转向轮式等方案。",
+      "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+      "source": {
+        "id": "ieee_spectrum",
+        "name": "IEEE Spectrum",
+        "lang": "en"
+      },
+      "wildcard": false
+    },
+    {
+      "id": "cf40059884c89",
+      "date": "2026-12-25",
+      "track": "C",
+      "track_name": "奇点探索",
+      "headline": "欧洲推动太空更大自主权，降低对美依赖",
+      "fact": "Space.com 报道，地缘政治紧张、俄罗斯入侵乌克兰以及对美国可靠性的疑虑，使欧洲认定必须在太空领域获得更大自主权。",
+      "url": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us",
+      "source": {
+        "id": "space_com",
+        "name": "Space.com",
+        "lang": "en"
+      },
+      "wildcard": false
+    },
+    {
+      "id": "c28332c26199e",
+      "date": "2026-12-25",
+      "track": "C",
+      "track_name": "奇点探索",
+      "headline": "MIT：AI 正在让人患上极端版“未来冲击”",
+      "fact": "MIT Technology Review 刊文认为，AI 给人们带来极端的未来冲击，并以约翰霍普金斯大学历史教授 Louis Hyman 在海滩边的经历切入。",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": {
+        "id": "mit_tech_review",
+        "name": "MIT Technology Review",
+        "lang": "en"
+      },
+      "wildcard": false
+    },
+    {
+      "id": "c6a19c3b33aec",
+      "date": "2026-12-25",
+      "track": "C",
+      "track_name": "奇点探索",
+      "headline": "Manushya-7B：印地语全双工语音对话模型",
+      "fact": "论文提出 Manushya-7B，实现印地语的全双工语音对话，并称可用说话人分离类方法，避免为新语言重建模型时所需的数千小时原生双声道录音。",
+      "url": "https://arxiv.org/abs/2612.40799v1",
+      "source": {
+        "id": "arxiv_ai",
+        "name": "arXiv AI / 机器人",
+        "lang": "en"
+      },
+      "wildcard": false
+    }
+  ],
+  "top_entities": [
+    {
+      "name": "OpenAI",
+      "count": 1
+    },
+    {
+      "name": "AI Agent",
+      "count": 1
+    },
+    {
+      "name": "英伟达",
+      "count": 1
+    },
+    {
+      "name": "SpaceX",
+      "count": 1
+    },
+    {
+      "name": "AirDrop",
+      "count": 1
+    },
+    {
+      "name": "TLS",
+      "count": 1
+    },
+    {
+      "name": "零点击攻击",
+      "count": 1
+    },
+    {
+      "name": "苹果",
+      "count": 1
+    },
+    {
+      "name": "人形机器人",
+      "count": 1
+    },
+    {
+      "name": "具身智能",
+      "count": 1
+    }
+  ],
+  "new_domain_candidates": [
+    {
+      "domain": "calif.io",
+      "count": 1,
+      "example_url": "https://calif.io/research/airdrop",
+      "example_title": "A full 0-click AirDrop chain from a TLS bug",
+      "example_date": "2026-12-25"
+    },
+    {
+      "domain": "rewirenewsgroup.com",
+      "count": 1,
+      "example_url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+      "example_title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "example_date": "2026-12-25"
+    }
+  ],
+  "new_domain_note": "候选域名来自本周报道簇链接中尚未配置为数据源的域名。人工确认后，在 config/feeds.yaml 的 feeds 列表末尾追加对应 RSS 即可；系统不会自动添加任何源。"
+}

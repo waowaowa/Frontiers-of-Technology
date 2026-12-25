@@ -1,0 +1,222 @@
+# ============================================================
+# 全球前沿科技与跨界情报系统 · 数据源配置（三轨分层）
+# ------------------------------------------------------------
+# track 说明：
+#   A = 宏观共识池（多源共振）    B = 早期信号池（社区斜率）
+#   C = 奇点与"不可能"信号池      （Moonshots & Wildcards）
+# type 说明：
+#   rss（默认）= 标准 RSS / Atom Feed；hn = Hacker News Algolia API（JSON）
+# kind 说明：
+#   media（默认）| policy（政策源，聚类报道簇里的链接会标 [政策]）
+# 新增数据源只需在 feeds 列表末尾追加一项，无需改代码；
+# 不需要的源把 enabled 改成 false 即可（失败源会被隔离并记入健康日志）。
+# ============================================================
+
+settings:
+  window_hours: 24          # 只处理过去 N 小时内发布的条目
+  summary_chars: 200        # 送入 LLM 的摘要最大字符数（控制 Token 成本）
+  max_items_for_llm: 15     # 每期送入 LLM 的候选事件上限（总蓝图：Top 15–20）
+  top_n: 3                  # 微信日报推送的 Top 标题数
+  fetch_timeout: 20         # 单源请求超时（秒）
+  fetch_retries: 2          # 单源失败重试次数
+  track_quota:              # 三轨候选配额：保证多轨平衡，避免单一轨道刷屏
+    A: 0.4
+    B: 0.3
+    C: 0.3
+  per_source_cap: 2         # 同一来源最多入选几条事件簇（避免 arXiv/HN 淹没其他源）
+
+tracks:
+  A:
+    name: 宏观共识
+    weight: 1.0
+  B:
+    name: 早期信号
+    weight: 1.1
+  C:
+    name: 奇点探索
+    weight: 1.2
+
+feeds:
+  # ================= 轨道 A：宏观共识池 =================
+  - id: qbitai
+    name: 量子位
+    url: https://www.qbitai.com/feed
+    track: A
+    lang: zh
+    weight: 0.9
+    enabled: true
+
+  - id: techcrunch_ai
+    name: TechCrunch AI
+    url: https://techcrunch.com/category/artificial-intelligence/feed/
+    track: A
+    lang: en
+    weight: 1.0
+    enabled: true
+
+  - id: the_verge
+    name: The Verge
+    url: https://www.theverge.com/rss/index.xml
+    track: A
+    lang: en
+    weight: 1.0
+    enabled: true
+
+  - id: ars_technica
+    name: Ars Technica
+    url: https://feeds.arstechnica.com/arstechnica/index
+    track: A
+    lang: en
+    weight: 1.0
+    enabled: true
+
+  - id: wired
+    name: WIRED
+    url: https://www.wired.com/feed/rss
+    track: A
+    lang: en
+    weight: 0.95
+    enabled: true
+
+  - id: ifanr
+    name: 爱范儿
+    url: https://www.ifanr.com/feed
+    track: A
+    lang: zh
+    weight: 0.85
+    enabled: true
+
+  - id: eu_press
+    name: 欧盟委员会新闻稿
+    url: https://ec.europa.eu/commission/presscorner/api/rss?language=en
+    track: A
+    lang: en
+    kind: policy
+    weight: 0.9
+    enabled: true
+
+  # ================= 轨道 B：早期信号池 =================
+  - id: hacker_news
+    name: Hacker News 热门
+    type: hn
+    url: https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=20
+    track: B
+    lang: en
+    weight: 1.0
+    enabled: true
+
+  - id: hacker_news_show
+    name: HN Show HN
+    type: hn
+    url: https://hn.algolia.com/api/v1/search?tags=show_hn&numericFilters=points%3E30&hitsPerPage=12
+    track: B
+    lang: en
+    weight: 0.9
+    enabled: true
+
+  - id: yc_blog
+    name: Y Combinator Blog
+    url: https://www.ycombinator.com/blog/rss/
+    track: B
+    lang: en
+    weight: 0.9
+    enabled: true
+
+  - id: sequoia
+    name: Sequoia Capital
+    url: https://www.sequoiacap.com/feed/
+    track: B
+    lang: en
+    weight: 0.9
+    enabled: true
+
+  - id: producthunt
+    name: Product Hunt
+    url: https://www.producthunt.com/feed
+    track: B
+    lang: en
+    weight: 0.85
+    enabled: true
+
+  # 可选：GitHub Trending 没有官方 RSS/API，第三方源条目只有「owner/repo」标题、无摘要无日期，
+  # 默认关闭以免稀释早期信号质量；需要时把 enabled 改 true。
+  - id: github_trending
+    name: GitHub Trending
+    url: https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml
+    track: B
+    lang: en
+    weight: 0.8
+    enabled: false
+
+  # ================= 轨道 C：奇点与"不可能"信号池 =================
+  - id: arxiv_ai
+    name: arXiv AI / 机器人
+    url: https://export.arxiv.org/api/query?search_query=cat:cs.AI+OR+cat:cs.RO+OR+cat:cs.LG&sortBy=submittedDate&sortOrder=descending&max_results=15
+    track: C
+    lang: en
+    weight: 1.0
+    enabled: true
+
+  - id: nature
+    name: Nature
+    url: https://www.nature.com/nature.rss
+    track: C
+    lang: en
+    weight: 1.0
+    enabled: true
+
+  - id: science_news
+    name: Science News
+    url: https://www.science.org/rss/news_current.xml
+    track: C
+    lang: en
+    weight: 1.0
+    enabled: true
+
+  - id: mit_tech_review
+    name: MIT Technology Review
+    url: https://www.technologyreview.com/feed/
+    track: C
+    lang: en
+    weight: 1.0
+    enabled: true
+
+  - id: ieee_spectrum
+    name: IEEE Spectrum
+    url: https://spectrum.ieee.org/feeds/feed.rss
+    track: C
+    lang: en
+    weight: 0.9
+    enabled: true
+
+  - id: space_com
+    name: Space.com
+    url: https://www.space.com/feeds/all
+    track: C
+    lang: en
+    weight: 0.85
+    enabled: true
+
+  # 可选：YouTube 官方频道 RSS（频道视频）。本机网络无法直连 YouTube，未能实测频道 ID；
+  # 在 GitHub Actions 上可把 enabled 改为 true 试跑，若健康页提示失败再核对 channel_id。
+  # - id: yt_openai
+  #   name: OpenAI (YouTube)
+  #   url: https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A
+  #   track: C
+  #   lang: en
+  #   weight: 0.9
+  #   enabled: true
+  # - id: yt_deepmind
+  #   name: Google DeepMind (YouTube)
+  #   url: https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A
+  #   track: C
+  #   lang: en
+  #   weight: 0.9
+  #   enabled: true
+  # - id: yt_two_minute_papers
+  #   name: Two Minute Papers (YouTube)
+  #   url: https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg
+  #   track: C
+  #   lang: en
+  #   weight: 0.85
+  #   enabled: true

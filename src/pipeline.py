@@ -1,0 +1,582 @@
+"""主流水线：抓取 -> 时间窗过滤/打分 -> 事件聚类 -> 实体历史检索 -> LLM 摘要
+-> 写入 JSONL 账本 -> 更新实体账本 -> 生成静态站 -> 微信推送。
+"""
+from __future__ import annotations
+
+import json
+import logging
+import os
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from typing import Any
+
+from src import entities as entity_ledger
+from src import llm, push
+from src.cluster import Cluster, cluster_items, merge_clusters
+from src.config import PROJECT_ROOT, env, load_config, load_env
+from src.fetch import Item, fetch_all
+
+logger = logging.getLogger(__name__)
+
+BEIJING_TZ = timezone(timedelta(hours=8))
+DATA_DIR = PROJECT_ROOT / "data"
+HEALTH_DIR = DATA_DIR / "health"
+MERGE_SUMMARY_CHARS = 400  # 聚类后送给 LLM 的合并摘要上限（单条摘要 ≤200 字）
+
+
+def beijing_now() -> datetime:
+    return datetime.now(BEIJING_TZ)
+
+
+def _fmt_beijing(iso: str | None) -> str:
+    """把 ISO 时间转成北京时间展示；解析失败则原样截断。"""
+    if not iso:
+        return "无时间"
+    try:
+        return datetime.fromisoformat(iso).astimezone(BEIJING_TZ).strftime("%m-%d %H:%M")
+    except ValueError:
+        return iso[:16]
+
+
+def filter_by_window(items: list[Item], window_hours: float, now_ts: float) -> list[Item]:
+    """只保留过去 window_hours 内的条目；没有发布时间的条目保留（无法判断新旧）。"""
+    kept: list[Item] = []
+    for item in items:
+        if item.published_ts is None:
+            kept.append(item)
+            continue
+        age = now_ts - item.published_ts
+        if age < -3600 or age <= window_hours * 3600:  # 未来时间（站点时区异常）也纳入
+            kept.append(item)
+    return kept
+
+
+def score_items(
+    items: list[Item],
+    tracks: dict[str, Any],
+    window_hours: float,
+    now_ts: float,
+) -> list[Item]:
+    """确定性打分：轨道权重 × 源权重 + 时效加成（0~0.3）。"""
+    for item in items:
+        track_weight = float((tracks.get(item.track) or {}).get("weight", 1.0))
+        feed_weight = float(item.extra.get("feed_weight", 1.0))
+        if item.published_ts is None:
+            recency = 0.15
+        else:
+            age_hours = max(0.0, (now_ts - item.published_ts) / 3600.0)
+            recency = max(0.0, 1.0 - age_hours / max(1.0, window_hours)) * 0.3
+        item.score = round(track_weight * feed_weight + recency, 3)
+    return items
+
+
+def select_clusters(
+    clusters: list[Cluster],
+    limit: int,
+    track_quota: dict[str, float] | None = None,
+    per_source_cap: int = 2,
+) -> list[Cluster]:
+    """按三轨配额 + 单源上限挑选候选，保证多源多轨都有位置，避免单一源刷屏。"""
+    if limit <= 0:
+        return []
+    quota_map = {str(k): float(v) for k, v in (track_quota or {"A": 0.4, "B": 0.3, "C": 0.3}).items()}
+    tracks = ("A", "B", "C")
+
+    quotas = {track: int(limit * quota_map.get(track, 0.0)) for track in tracks}
+    remainder = limit - sum(quotas.values())
+    if remainder > 0:
+        # 余数按小数部分从大到小补
+        order = sorted(tracks, key=lambda t: (-(limit * quota_map.get(t, 0.0) - quotas[t]), t))
+        for index in range(remainder):
+            quotas[order[index % len(order)]] += 1
+
+    selected: list[Cluster] = []
+    used_ids: set[str] = set()
+    source_counts: dict[str, int] = {}
+
+    def try_add(cluster: Cluster, cap: int) -> bool:
+        if cluster.id in used_ids:
+            return False
+        source_id = cluster.representative.source_id
+        if source_counts.get(source_id, 0) >= cap:
+            return False
+        used_ids.add(cluster.id)
+        source_counts[source_id] = source_counts.get(source_id, 0) + 1
+        selected.append(cluster)
+        return True
+
+    by_track = {track: [c for c in clusters if c.representative.track == track] for track in tracks}
+    for track in tracks:
+        picked = 0
+        for cluster in by_track[track]:
+            if picked >= quotas[track]:
+                break
+            if try_add(cluster, per_source_cap):
+                picked += 1
+
+    # 名额未用满（某轨候选不足）时：先按单源上限补齐，再放宽上限兜底
+    if len(selected) < limit:
+        for cluster in clusters:
+            if len(selected) >= limit:
+                break
+            try_add(cluster, per_source_cap)
+    if len(selected) < limit:
+        for cluster in clusters:
+            if len(selected) >= limit:
+                break
+            if cluster.id in used_ids:
+                continue
+            used_ids.add(cluster.id)
+            selected.append(cluster)
+
+    selected.sort(key=lambda cluster: (-cluster.score, cluster.id))
+    return selected
+
+
+def cluster_brief(cluster: Cluster) -> dict[str, Any]:
+    """送给 LLM 聚类步骤的精简描述。"""
+    rep = cluster.representative
+    return {
+        "id": cluster.id,
+        "track": rep.track,
+        "sources": [source["name"] for source in cluster.sources],
+        "titles": [item.title for item in cluster.items[:2]],
+        "summary": cluster.merged_summary(160),
+    }
+
+
+def llm_merge_clusters(clusters: list[Cluster]) -> list[Cluster]:
+    """LLM 辅助聚类：把跨语言/跨角度报道同一事件的确定性簇合并；任何失败都回退为原样返回。"""
+    if len(clusters) < 2:
+        return clusters
+    try:
+        groups = llm.group_events([cluster_brief(cluster) for cluster in clusters])
+    except llm.LLMUnavailable as exc:
+        logger.warning("LLM 辅助聚类不可用，沿用确定性聚类结果：%s", exc)
+        return clusters
+    except Exception as exc:  # noqa: BLE001 — 聚类是增强项，失败绝不阻断主流程
+        logger.warning("LLM 辅助聚类异常，沿用确定性聚类结果：%s", exc)
+        return clusters
+
+    by_id = {cluster.id: cluster for cluster in clusters}
+    merged: list[Cluster] = []
+    seen: set[str] = set()
+    for group in groups:
+        members = [by_id[cid] for cid in group if cid in by_id and cid not in seen]
+        for member in members:
+            seen.add(member.id)
+        if len(members) == 1:
+            merged.append(members[0])
+        elif members:
+            merged.append(merge_clusters(members))
+    for cluster in clusters:
+        if cluster.id not in seen:
+            merged.append(cluster)
+    merged.sort(key=lambda cluster: (-cluster.score, cluster.id))
+    if len(merged) < len(clusters):
+        logger.info("LLM 跨源合并：%d 个确定性事件 -> %d 个事件", len(clusters), len(merged))
+    return merged
+
+
+def prepare_clusters(
+    clusters: list[Cluster],
+    ledger: dict[str, Any],
+    alias_index: entity_ledger.AliasIndex,
+    today: Any,
+) -> None:
+    """LLM 调用前的确定性准备：别名匹配实体 + 从实体账本取过去 30 天的历史线索。"""
+    for cluster in clusters:
+        text = " ".join(f"{item.title} {item.summary}" for item in cluster.items[:3])
+        cluster.pre_entities = alias_index.find_in_text(text)[: entity_ledger.MAX_ENTITIES_PER_RECORD]
+        cluster.entity_history = entity_ledger.recent_history(
+            ledger, cluster.pre_entities, today=today, days=entity_ledger.LOOKBACK_DAYS
+        )
+
+
+def cluster_candidate(cluster: Cluster) -> dict[str, Any]:
+    """把事件簇转成送给 LLM 的候选（控制 Token：标题最多 3 条、合并摘要 ≤400 字）。"""
+    rep = cluster.representative
+    return {
+        "id": cluster.id,
+        "track": rep.track,
+        "sources": [source["name"] for source in cluster.sources],
+        "langs": [source["lang"] for source in cluster.sources],
+        "titles": [item.title for item in cluster.items[:3]],
+        "summary": cluster.merged_summary(MERGE_SUMMARY_CHARS),
+        "published": rep.published_at or "",
+        "links": [
+            {"url": link["url"], "source": link["source"], "title": link["title"]}
+            for link in cluster.links()
+        ],
+        "entity_hints": cluster.pre_entities,
+        "known_entities": cluster.entity_history,
+    }
+
+
+def build_fallback(selected: list[Cluster]) -> dict[str, Any]:
+    """LLM 不可用时的降级结果：仅标题 + 原文摘要，明确标注未经 LLM 解读。"""
+    out_items = [
+        {
+            "id": cluster.id,
+            "headline": cluster.representative.title[:80],
+            "fact": (cluster.merged_summary(160) or cluster.representative.title)[:160],
+            "insight": "",
+            "risk": f"{llm.RISK_TAG} 本次未经过 LLM 解读，仅提供标题与原文摘要。",
+            "concept": "",
+            "entities": list(cluster.pre_entities),
+            "trend": "",
+            "opposing_urls": [],
+        }
+        for cluster in selected
+    ]
+    wildcard = next((cluster for cluster in selected if cluster.representative.track == "C"), selected[0]) if selected else None
+    return {
+        "provider": "fallback",
+        "model": "none",
+        "items": out_items,
+        "wildcard_id": wildcard.id if wildcard else "",
+        "degraded": True,
+    }
+
+
+def build_records(
+    date_str: str,
+    clusters: list[Cluster],
+    result: dict[str, Any],
+    tracks: dict[str, Any],
+    alias_index: entity_ledger.AliasIndex,
+) -> list[dict[str, Any]]:
+    """把 LLM 输出与本地事件簇合并成落盘记录；URL 一律取自本地抓取结果，不信任模型给出的链接。"""
+    by_id = {cluster.id: cluster for cluster in clusters}
+    created_at = beijing_now().isoformat(timespec="seconds")
+    records: list[dict[str, Any]] = []
+
+    for index, llm_item in enumerate(result["items"]):
+        cluster = by_id.get(llm_item["id"])
+        if cluster is None:
+            continue
+        rep = cluster.representative
+        links = cluster.links()
+
+        # [反方] 链接：只接受报道簇里真实存在的 URL（且不是代表条目本身）
+        opposing_urls = {str(url).strip() for url in (llm_item.get("opposing_urls") or []) if str(url).strip()}
+        has_opposing_source = False
+        for link in links:
+            if link["url"] in opposing_urls and link["url"] != rep.url:
+                link["relation"] = "反方"
+                has_opposing_source = True
+
+        # 实体归一：LLM 返回的 + 确定性预识别的，按别名表映射到规范名
+        entities: list[str] = []
+        for raw_name in list(llm_item.get("entities") or []) + list(cluster.pre_entities):
+            canonical = alias_index.normalize(raw_name)
+            if canonical and canonical not in entities:
+                entities.append(canonical)
+        entities = entities[: entity_ledger.MAX_ENTITIES_PER_RECORD]
+
+        # 风险视角：有抓取池内的反方链接可引用，否则强制标注 [模型推断，未验证]
+        risk = str(llm_item.get("risk") or "").strip()
+        if not has_opposing_source and not risk.startswith(llm.RISK_TAG):
+            risk = f"{llm.RISK_TAG} {risk}"
+
+        # 线索追踪：只有确实带入了历史线索的候选才允许保留 trend，且强制以 🔗 线索追踪： 开头
+        trend = str(llm_item.get("trend") or "").strip()
+        if cluster.entity_history and trend:
+            if not trend.startswith(llm.TREND_TAG):
+                trend = f"{llm.TREND_TAG} {trend}"
+        else:
+            trend = ""
+
+        records.append(
+            {
+                "id": cluster.id,
+                "date": date_str,
+                "rank": index + 1,
+                "track": rep.track,
+                "track_name": str((tracks.get(rep.track) or {}).get("name", rep.track)),
+                "headline": llm_item["headline"].strip(),
+                "fact": llm_item["fact"].strip(),
+                "insight": llm_item["insight"].strip(),
+                "risk": risk,
+                "concept": llm_item["concept"].strip(),
+                "trend": trend,
+                "entities": entities,
+                "original_title": rep.title,
+                "summary_input": rep.summary,
+                "url": rep.url,
+                "source": {"id": rep.source_id, "name": rep.source_name, "lang": rep.lang},
+                "sources": cluster.sources,
+                "published_at": rep.published_at,
+                "links": links,
+                "wildcard": cluster.id == result["wildcard_id"],
+                "llm": {
+                    "provider": result["provider"],
+                    "model": result["model"],
+                    "degraded": bool(result["degraded"]),
+                },
+                "created_at": created_at,
+            }
+        )
+    return records
+
+
+def save_jsonl(date_str: str, records: list[dict[str, Any]]) -> Path:
+    """按日分片落盘 data/YYYY-MM-DD.jsonl；同日重跑按 id 合并（新结果覆盖旧结果）。"""
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    path = DATA_DIR / f"{date_str}.jsonl"
+
+    existing: dict[str, dict[str, Any]] = {}
+    if path.exists():
+        for line_no, line in enumerate(path.read_text(encoding="utf-8").splitlines(), start=1):
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                record = json.loads(line)
+            except json.JSONDecodeError:
+                logger.warning("忽略 %s 第 %d 行无法解析的内容", path.name, line_no)
+                continue
+            if isinstance(record, dict) and record.get("id"):
+                existing[record["id"]] = record
+
+    new_ids = {record["id"] for record in records}
+    ordered = list(records) + [record for rid, record in existing.items() if rid not in new_ids]
+
+    tmp_path = path.with_suffix(".jsonl.tmp")
+    tmp_path.write_text(
+        "\n".join(json.dumps(record, ensure_ascii=False) for record in ordered) + "\n",
+        encoding="utf-8",
+    )
+    os.replace(tmp_path, path)
+    return path
+
+
+def save_health(date_str: str, feed_health: list[dict[str, Any]], extra: dict[str, Any]) -> Path:
+    """写入 data/health/YYYY-MM-DD.json：各源抓取成功率与本次运行摘要。"""
+    HEALTH_DIR.mkdir(parents=True, exist_ok=True)
+    path = HEALTH_DIR / f"{date_str}.json"
+    payload = {
+        "date": date_str,
+        "generated_at": beijing_now().isoformat(timespec="seconds"),
+        "feeds": feed_health,
+        **extra,
+    }
+    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return path
+
+
+def _deep_link(site_url: str, date_str: str, signal_id: str) -> str:
+    """静态站里某条信号的直达地址（前端支持 #today/日期/信号id 深链定位）。"""
+    if not site_url or not signal_id:
+        return ""
+    return f"{site_url.rstrip('/')}/#today/{date_str}/{signal_id}"
+
+
+def _render_push_record(record: dict[str, Any], site_url: str, now: datetime) -> list[str]:
+    date_str = str(record.get("date") or now.date().isoformat())
+    link = _deep_link(site_url, date_str, str(record.get("id") or ""))
+    headline = str(record.get("headline") or "")
+    title_line = f"**[{headline}]({link})**" if link else f"**{headline}**"
+    lines = [title_line, f"   {record['fact']}"]
+    if record.get("trend"):
+        lines.append(f"   {record['trend']}")
+    return lines
+
+
+def render_brief(
+    records: list[dict[str, Any]],
+    top_n: int,
+    site_url: str,
+    now: datetime,
+) -> tuple[str, str]:
+    """生成微信推送用 (标题, Markdown 正文)。标题与奇点信号都带后台深链，点开即可在手机上看全文。"""
+    title = f"科技情报日报 {now.month}月{now.day}日"
+    if not records:
+        return title, "今日暂无新信号。"
+
+    top = records[:top_n]
+    wildcard = next((record for record in records if record.get("wildcard")), records[0])
+    lines = [
+        f"**{now.month}月{now.day}日 · 全球前沿科技情报日报**",
+        "",
+        f"**📌 今日必看 Top {len(top)}**（点标题直达该条完整解读）",
+        "",
+    ]
+    for index, record in enumerate(top, 1):
+        item_lines = _render_push_record(record, site_url, now)
+        lines.append(f"{index}. {item_lines[0]}")
+        lines.extend(item_lines[1:])
+    lines += [
+        "",
+        "**🛸 今日最不可思议的奇点信号**",
+        "",
+        *_render_push_record(wildcard, site_url, now),
+    ]
+    if site_url:
+        lines += ["", f"[👉 打开手机情报台查看全部信号、概念卡与原文链接]({site_url})"]
+        lines += ["", "提示：在手机浏览器打开后选择「添加到主屏幕」，即可像 App 一样随时查看。"]
+
+    push_title = f"{title}｜{top[0]['headline']}" if top else title
+    return push_title, "\n".join(lines)
+
+
+def run_pipeline(
+    dry_run: bool = False,
+    no_push: bool = False,
+    config_path: str | None = None,
+    build_site: bool = True,
+) -> bool:
+    """执行一次完整流水线。返回 False 仅表示"所有数据源均抓取失败"或"已配置推送全部失败"。"""
+    load_env()
+    config = load_config(config_path)
+    settings: dict[str, Any] = config["settings"]
+    tracks: dict[str, Any] = config["tracks"]
+    enabled_feeds = [feed for feed in config["feeds"] if feed.get("enabled", True)]
+
+    now = beijing_now()
+    date_str = now.date().isoformat()
+    now_ts = now.timestamp()
+    logger.info("=== 情报流水线启动 %s（北京时间 %s）===", date_str, now.strftime("%H:%M:%S"))
+    logger.info("数据源 %d 个：%s", len(enabled_feeds), ", ".join(feed["name"] for feed in enabled_feeds))
+
+    raw_items, feed_health = fetch_all(
+        enabled_feeds,
+        timeout=float(settings["fetch_timeout"]),
+        retries=int(settings["fetch_retries"]),
+        summary_chars=int(settings["summary_chars"]),
+    )
+    ok_feeds = [health for health in feed_health if health["ok"]]
+    for health in feed_health:
+        if health["ok"]:
+            logger.info("  [OK]   %-22s 抓取 %d 条（%d ms，尝试 %d 次）", health["name"], health["items_total"], health["duration_ms"], health["attempts"])
+        else:
+            logger.warning("  [FAIL] %-22s %s", health["name"], health["error"])
+
+    if not ok_feeds:
+        logger.error("所有数据源均抓取失败，终止本次运行")
+        if not dry_run:
+            save_health(date_str, feed_health, {"feeds_ok": 0, "feeds_total": len(enabled_feeds), "error": "all feeds failed"})
+        return False
+
+    fresh_items = filter_by_window(raw_items, float(settings["window_hours"]), now_ts)
+    score_items(fresh_items, tracks, float(settings["window_hours"]), now_ts)
+    clusters = cluster_items(fresh_items)
+
+    limit = int(settings["max_items_for_llm"])
+    quota = settings.get("track_quota") or {"A": 0.4, "B": 0.3, "C": 0.3}
+    per_source_cap = int(settings.get("per_source_cap", 2))
+
+    # 先按三轨配额 / 单源上限挑出候选池（多留几个给跨源合并后重选）
+    pool_limit = min(len(clusters), limit + 6)
+    pool = select_clusters(clusters, pool_limit, quota, per_source_cap)
+    if not dry_run:
+        pool = llm_merge_clusters(pool)
+    selected = select_clusters(pool, limit, quota, per_source_cap)
+    if not selected:
+        selected = pool[:limit]
+
+    # 确定性准备：别名匹配实体 + 从实体账本取过去 30 天历史（只对最终入选事件做）
+    aliases_data = entity_ledger.load_aliases()
+    ledger = entity_ledger.load_ledger()
+    alias_index = entity_ledger.AliasIndex(aliases_data, ledger)
+    prepare_clusters(selected, ledger, alias_index, today=now.date())
+
+    logger.info(
+        "过滤：抓取 %d 条 -> 近 %s 小时 %d 条 -> 确定性聚类 %d 个事件 -> 候选池 %d 个 -> 送入 LLM %d 个（候选池合并后 %d 个）",
+        len(raw_items),
+        settings["window_hours"],
+        len(fresh_items),
+        len(clusters),
+        pool_limit,
+        len(selected),
+        len(pool),
+    )
+
+    if dry_run:
+        logger.info("[dry-run] 仅展示事件簇候选：不调用 LLM、不写文件、不推送")
+        for index, cluster in enumerate(selected, 1):
+            rep = cluster.representative
+            sources = "+".join(source["name"] for source in cluster.sources)
+            entities_text = ",".join(cluster.pre_entities) if cluster.pre_entities else "无"
+            logger.info(
+                "%2d. [%s|%s|%s|score=%s|%d篇|实体: %s] %s",
+                index, rep.track, sources, _fmt_beijing(rep.published_at), cluster.score, len(cluster.items), entities_text, rep.title,
+            )
+        return True
+
+    if not selected:
+        logger.warning("过去 %s 小时内没有新条目，跳过 LLM 与推送", settings["window_hours"])
+        save_health(date_str, feed_health, {
+            "feeds_ok": len(ok_feeds),
+            "feeds_total": len(enabled_feeds),
+            "items_fetched": len(raw_items),
+            "items_after_window": len(fresh_items),
+            "clusters": len(clusters),
+            "items_selected": 0,
+            "entities_total": len(ledger.get("entities") or {}),
+            "llm": None,
+            "push": {},
+            "site_build": None,
+        })
+        return True
+
+    try:
+        result = llm.summarize([cluster_candidate(cluster) for cluster in selected], settings)
+    except llm.LLMUnavailable as exc:
+        logger.error("LLM 不可用，降级为标题速览：%s", exc)
+        result = build_fallback(selected)
+    except Exception as exc:  # noqa: BLE001 — 再兜一层，确保 LLM 永不拖垮流水线
+        logger.exception("LLM 处理出现意外错误，降级为标题速览：%s", exc)
+        result = build_fallback(selected)
+
+    records = build_records(date_str, selected, result, tracks, alias_index)
+    data_path = save_jsonl(date_str, records)
+    logger.info(
+        "已写入 %s（%d 条，LLM=%s/%s，降级=%s）",
+        data_path, len(records), result["provider"], result["model"], result["degraded"],
+    )
+
+    # 更新实体账本（幂等：同日重跑按 signal_id 去重）
+    ledger = entity_ledger.update_ledger(ledger, records)
+    entity_ledger.save_ledger(ledger)
+    if not entity_ledger.ALIASES_PATH.exists():
+        entity_ledger.save_aliases(aliases_data)
+    logger.info("实体账本已更新：%d 个实体（data/entities.json）", len(ledger.get("entities") or {}))
+
+    # 生成静态站（GitHub Pages 可直接托管 dist/）；失败不影响日报数据
+    site_result: dict[str, Any] | None = None
+    if build_site:
+        try:
+            from src import site  # 延迟导入，避免模块循环依赖
+
+            site_result = site.build_site(config_path=config_path)
+        except Exception as exc:  # noqa: BLE001
+            logger.exception("静态站生成失败（不影响日报数据与推送）：%s", exc)
+            site_result = {"ok": False, "error": f"{type(exc).__name__}: {exc}"[:300]}
+
+    push_title, push_markdown = render_brief(records, int(settings["top_n"]), env("SITE_URL"), now)
+    push_result: dict[str, str] = {}
+    if no_push:
+        logger.info("--no-push：跳过微信推送。预览：\n%s", push_markdown)
+    else:
+        push_result = push.push(push_title, push_markdown)
+
+    save_health(date_str, feed_health, {
+        "feeds_ok": len(ok_feeds),
+        "feeds_total": len(enabled_feeds),
+        "items_fetched": len(raw_items),
+        "items_after_window": len(fresh_items),
+        "clusters": len(clusters),
+        "items_selected": len(selected),
+        "items_written": len(records),
+        "entities_total": len(ledger.get("entities") or {}),
+        "llm": {"provider": result["provider"], "model": result["model"], "degraded": bool(result["degraded"])},
+        "push": push_result,
+        "site_build": site_result,
+    })
+
+    # 已配置推送渠道但全部失败 → 返回失败，便于 CI 触发重试/告警；未配置渠道不算失败
+    push_all_failed = bool(push_result) and not any(status == "ok" for status in push_result.values())
+    if push_all_failed:
+        logger.error("所有已配置的推送渠道均失败，本次运行标记为失败")
+    return not push_all_failed
