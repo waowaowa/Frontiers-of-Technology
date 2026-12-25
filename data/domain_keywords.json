@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "fields": {
+    "人工智能": {"en": "artificial intelligence", "aliases": ["AI", "通用人工智能", "AGI"]},
+    "大模型": {"en": "large language model", "aliases": ["LLM", "大语言模型", "基础模型"]},
+    "智能体": {"en": "AI agent", "aliases": ["Agent", "AI Agent", "智能体系统", "多智能体"]},
+    "具身智能": {"en": "embodied AI", "aliases": ["Embodied AI", "具身"]},
+    "人形机器人": {"en": "humanoid robot", "aliases": ["Humanoid Robot", "人形机器人"]},
+    "自动驾驶": {"en": "autonomous driving", "aliases": ["Robotaxi", "无人驾驶", "自动驾驶汽车"]},
+    "机器人": {"en": "robotics", "aliases": ["Robotics"]},
+    "芯片与半导体": {"en": "semiconductor chip", "aliases": ["半导体", "芯片", "GPU", "AI 芯片", "AI芯片"]},
+    "消费电子": {"en": "consumer electronics", "aliases": ["智能手机", "智能硬件", "AI 硬件", "智能家居"]},
+    "云计算": {"en": "cloud computing", "aliases": ["云服务", "Cloud Computing"]},
+    "网络安全": {"en": "cybersecurity", "aliases": ["信息安全", "网络攻击", "Cybersecurity"]},
+    "生物医药": {"en": "biotech drug discovery", "aliases": ["AI 制药", "AI制药", "药物发现", "新药研发", "生物技术", "Biotech"]},
+    "合成生物学": {"en": "synthetic biology", "aliases": ["合成生物", "Synthetic Biology"]},
+    "脑机接口": {"en": "brain computer interface", "aliases": ["BCI", "Brain-Computer Interface", "神经接口"]},
+    "航天与太空": {"en": "space exploration", "aliases": ["航天", "太空", "太空探索", "商业航天", "Space"]},
+    "能源与核聚变": {"en": "fusion energy", "aliases": ["核聚变", "可控核聚变", "新能源", "能源", "储能", "Fusion"]},
+    "材料科学": {"en": "materials science", "aliases": ["新材料", "材料"]},
+    "量子计算": {"en": "quantum computing", "aliases": ["量子技术", "Quantum Computing"]},
+    "科技政策与监管": {"en": "AI regulation policy", "aliases": ["政策", "监管", "AI 监管", "AI监管", "科技政策"]},
+    "创投与融资": {"en": "venture capital", "aliases": ["创投", "融资", "风险投资", "VC"]},
+    "社会与伦理": {"en": "AI ethics society", "aliases": ["AI 伦理", "AI伦理", "社会影响", "AI 社会影响", "科技与社会"]},
+    "AI 安全与对齐": {"en": "AI safety alignment", "aliases": ["AI 安全", "AI安全", "AI对齐", "AI 对齐", "对齐", "Alignment"]}
+  }
+}

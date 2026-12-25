@@ -1,0 +1,46 @@
+# 由 src/radar.py 自动维护的探索源（自迭代）；人工可改 feeds.yaml 或把某条提升为正式源。
+version: 1
+updated_at: '2026-12-25T15:31:53+08:00'
+feeds:
+- id: auto_gn_4b14b1
+  name: 探索·古生物学·Google News
+  url: https://news.google.com/rss/search?q=%E5%8F%A4%E7%94%9F%E7%89%A9%E5%AD%A6&hl=zh-CN&gl=CN&ceid=CN:zh-Hans
+  track: B
+  lang: zh
+  weight: 0.8
+  kind: media
+  type: rss
+  enabled: true
+  allow_empty: true
+  topic: 古生物学
+  auto: true
+  created_at: '2026-12-25'
+  expires_at: '2027-01-08'
+- id: auto_gn_79982b
+  name: 探索·演化生物学·Google News
+  url: https://news.google.com/rss/search?q=%E6%BC%94%E5%8C%96%E7%94%9F%E7%89%A9%E5%AD%A6&hl=zh-CN&gl=CN&ceid=CN:zh-Hans
+  track: B
+  lang: zh
+  weight: 0.8
+  kind: media
+  type: rss
+  enabled: true
+  allow_empty: true
+  topic: 演化生物学
+  auto: true
+  created_at: '2026-12-25'
+  expires_at: '2027-01-08'
+- id: auto_gn_890705
+  name: 探索·科学传播·Google News
+  url: https://news.google.com/rss/search?q=%E7%A7%91%E5%AD%A6%E4%BC%A0%E6%92%AD&hl=zh-CN&gl=CN&ceid=CN:zh-Hans
+  track: B
+  lang: zh
+  weight: 0.8
+  kind: media
+  type: rss
+  enabled: true
+  allow_empty: true
+  topic: 科学传播
+  auto: true
+  created_at: '2026-12-25'
+  expires_at: '2027-01-08'

@@ -241,7 +241,7 @@ def build_site(output_dir: str | Path | None = None, config_path: str | None = N
             "latest": latest,
             "tracks": {key: {"name": value.get("name", key)} for key, value in tracks_cfg.items()},
             "feeds": [
-                {"id": feed["id"], "name": feed["name"], "track": feed["track"], "lang": feed["lang"], "url": feed["url"]}
+                {"id": feed["id"], "name": feed["name"], "track": feed["track"], "lang": feed["lang"], "url": feed["url"], "auto": bool(feed.get("auto"))}
                 for feed in feeds_cfg
             ],
         },

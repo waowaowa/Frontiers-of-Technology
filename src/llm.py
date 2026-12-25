@@ -60,6 +60,12 @@ OUTPUT_SCHEMA: dict[str, Any] = {
                     },
                     "trend": {"type": "string"},
                     "opposing_urls": {"type": "array", "items": {"type": "string", "minLength": 1}},
+                    # fields：知识领域标签（可选；用于探索雷达发现新领域，缺失不影响校验）
+                    "fields": {
+                        "type": "array",
+                        "maxItems": 4,
+                        "items": {"type": "string", "minLength": 1},
+                    },
                 },
             },
         },
@@ -132,11 +138,17 @@ def configured_providers() -> list[Provider]:
     return providers
 
 
-def build_messages(candidates: list[dict[str, Any]]) -> list[dict[str, str]]:
+def build_messages(candidates: list[dict[str, Any]], focus_areas: list[str] | None = None) -> list[dict[str, str]]:
     """候选结构（每条=一个事件簇）：
     id / track / sources / titles / summary / published / links[{url,source,title}] /
     entity_hints（确定性别名匹配结果）/ known_entities（实体账本 30 天内历史）
     """
+    focus_text = "、".join(str(area) for area in (focus_areas or []) if str(area).strip())
+    fields_rule = (
+        "8. fields：每条给 1-3 个「知识领域」标签（用于拓宽知识面、发现新的探索方向）。"
+        + (f"若内容属于以下已跟踪领域之一，必须直接使用列表里的原写法：{focus_text}。" if focus_text else "")
+        + "若都不属于，再写一个新的领域名（2-8 个字，如“合成生物学”“量子传感”）。fields 不能为空数组。\n"
+    )
     instructions = (
         f"以下是过去 24 小时内抓取的 {len(candidates)} 条候选科技事件。每条是「一个事件」的聚类："
         "可能包含多家来源的报道（titles 为各篇标题），links 为报道簇链接，"
@@ -148,6 +160,7 @@ def build_messages(candidates: list[dict[str, Any]]) -> list[dict[str, str]]:
         '"risk":"反方/风险视角（1句，≤100字）",'
         '"concept":"可选：若涉及硬核术语，用1-2句大白话科普；无需解释则填空字符串",'
         '"entities":["2-5个规范实体名"],'
+        '"fields":["1-3个知识领域标签"],'
         '"trend":"线索追踪语句；候选没有 known_entities 时为空字符串 \\"\\"",'
         '"opposing_urls":["仅来自候选 links 的反方/质疑报道 URL，通常为空数组"]}],'
         '"wildcard_id":"最具奇点感/最不可思议的1条候选的 id"}\n'
@@ -164,7 +177,8 @@ def build_messages(candidates: list[dict[str, Any]]) -> list[dict[str, str]]:
         "通常为空数组 []。不得编造 URL。\n"
         f"6. risk：若 opposing_urls 非空，先引用该反方报道中的观点（仍不得编造）；否则 risk 必须以 {RISK_TAG} 开头，再写你的推断。\n"
         "7. 全部使用简体中文；不要输出 JSON 以外的任何文字。\n"
-        "候选列表：\n" + json.dumps(candidates, ensure_ascii=False)
+        + fields_rule
+        + "候选列表：\n" + json.dumps(candidates, ensure_ascii=False)
     )
     return [
         {"role": "system", "content": SYSTEM_PROMPT},
@@ -210,6 +224,8 @@ def validate_output(data: dict[str, Any], candidate_ids: set[str]) -> dict[str, 
         seen.add(item["id"])
         for key in ("headline", "fact", "insight", "risk", "concept", "trend"):
             item[key] = item[key].strip()
+        if isinstance(item.get("fields"), list):
+            item["fields"] = [str(label).strip() for label in item["fields"] if str(label).strip()]
 
     if len(seen) < len(candidate_ids):
         logger.warning("LLM 仅覆盖 %d/%d 条候选（其余不进入日报）", len(seen), len(candidate_ids))
@@ -350,8 +366,9 @@ def summarize(candidates: list[dict[str, Any]], settings: dict[str, Any] | None 
     """调用 LLM 生成结构化摘要。成功返回 {provider, model, items, wildcard_id, degraded}；全部失败抛 LLMUnavailable。"""
     settings = settings or {}
     candidate_ids = {str(candidate["id"]) for candidate in candidates}
+    focus_areas = settings.get("focus_areas") if isinstance(settings.get("focus_areas"), list) else None
     provider, data, attempt = _run_with_providers(
-        lambda: build_messages(candidates),
+        lambda: build_messages(candidates, focus_areas),
         lambda raw: validate_output(parse_json_object(raw), candidate_ids),
     )
     logger.info(

@@ -25,6 +25,40 @@ settings:
     C: 0.3
   per_source_cap: 2         # 同一来源最多入选几条事件簇（避免 arXiv/HN 淹没其他源）
 
+  # ---- 探索雷达 · 自迭代扩展（新领域自动加入探索源，详见 src/radar.py）----
+  focus_areas:              # 已覆盖的知识领域（LLM fields 命中即视为已跟踪；未命中的进入候选）
+    - 人工智能
+    - 大模型
+    - 智能体
+    - 具身智能
+    - 人形机器人
+    - 自动驾驶
+    - 机器人
+    - 芯片与半导体
+    - 消费电子
+    - 云计算
+    - 网络安全
+    - 生物医药
+    - 合成生物学
+    - 脑机接口
+    - 航天与太空
+    - 能源与核聚变
+    - 材料科学
+    - 量子计算
+    - 科技政策与监管
+    - 创投与融资
+    - 社会与伦理
+    - AI 安全与对齐
+  auto_expand:
+    enabled: true
+    max_active: 6           # 同时活跃的探索主题上限
+    ttl_days: 14            # 探索源存活天数，到期自动清理
+    min_mentions: 1         # 回看窗口内被提及多少次后自动加入探索
+    lookback_days: 14
+    google_news: true       # Google News RSS 主题搜索（本机网络可能连不上，GitHub Actions 节点可用）
+    arxiv: true             # 有英文关键词映射时追加 arXiv 关键词源
+    hacker_news: true       # 有英文关键词映射时追加 HN 搜索源
+
 tracks:
   A:
     name: 宏观共识

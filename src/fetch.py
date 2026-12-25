@@ -195,7 +195,7 @@ def _parse_rss(content: bytes, feed: dict[str, Any], summary_chars: int) -> list
         item = _to_item(raw, feed, summary_chars)
         if item is not None:
             items.append(item)
-    if not items:
+    if not items and not feed.get("allow_empty"):
         exc = parsed.get("bozo_exception")
         hint = f"{type(exc).__name__}: {exc}" if exc else "无条目，可能返回了 HTML 页面或空 Feed"
         raise ValueError(f"未解析到任何条目（{hint}）")
@@ -244,7 +244,7 @@ def _parse_hn(content: bytes, feed: dict[str, Any], summary_chars: int) -> list[
                 extra={"feed_weight": feed.get("weight", 1.0), "feed_kind": feed.get("kind", "media")},
             )
         )
-    if not items:
+    if not items and not feed.get("allow_empty"):
         raise ValueError("HN API 返回了空的 hits")
     return items
 

@@ -11,7 +11,7 @@ from pathlib import Path
 from typing import Any
 
 from src import entities as entity_ledger
-from src import llm, push
+from src import llm, push, radar
 from src.cluster import Cluster, cluster_items, merge_clusters
 from src.config import PROJECT_ROOT, env, load_config, load_env
 from src.fetch import Item, fetch_all
@@ -224,6 +224,7 @@ def build_fallback(selected: list[Cluster]) -> dict[str, Any]:
             "risk": f"{llm.RISK_TAG} 本次未经过 LLM 解读，仅提供标题与原文摘要。",
             "concept": "",
             "entities": list(cluster.pre_entities),
+            "fields": [],
             "trend": "",
             "opposing_urls": [],
         }
@@ -301,6 +302,7 @@ def build_records(
                 "concept": llm_item["concept"].strip(),
                 "trend": trend,
                 "entities": entities,
+                "fields": [str(label).strip() for label in (llm_item.get("fields") or []) if str(label).strip()][:4],
                 "original_title": rep.title,
                 "summary_input": rep.summary,
                 "url": rep.url,
@@ -412,9 +414,38 @@ def render_brief(
         "",
         *_render_push_record(wildcard, site_url, now),
     ]
+
+    # 完整日报：三轨全部信号（不只是 Top 3），让手机点开推送就能读完整个日报
+    lines += ["", "---", "", f"**📚 今日全部 {len(records)} 条信号**", ""]
+    for code, fallback_name in (("A", "宏观共识"), ("B", "早期信号"), ("C", "奇点探索")):
+        group = [record for record in records if record.get("track") == code]
+        if not group:
+            continue
+        track_label = group[0].get("track_name") or fallback_name
+        lines += [f"**◆ {track_label}（{len(group)} 条）**", ""]
+        for record in group:
+            date_str = str(record.get("date") or now.date().isoformat())
+            link = _deep_link(site_url, date_str, str(record.get("id") or ""))
+            headline = str(record.get("headline") or "")
+            title_text = f"[{headline}]({link})" if link else headline
+            lines.append(f"- {title_text}{' 🛸' if record.get('wildcard') else ''}")
+            lines.append(f"  {record.get('fact', '')}")
+            if record.get("insight"):
+                lines.append(f"  趋势：{record['insight']}")
+            if record.get("trend"):
+                lines.append(f"  {record['trend']}")
+            if record.get("concept"):
+                lines.append(f"  概念：{record['concept']}")
+        lines.append("")
+
     if site_url:
-        lines += ["", f"[👉 打开手机情报台查看全部信号、概念卡与原文链接]({site_url})"]
-        lines += ["", "提示：在手机浏览器打开后选择「添加到主屏幕」，即可像 App 一样随时查看。"]
+        lines += [
+            "---",
+            "",
+            f"[👉 打开手机情报台查看全部解读、反方视角、原文链接]({site_url})",
+            "",
+            "提示：在手机浏览器打开后选择「添加到主屏幕」，即可像 App 一样随时查看。",
+        ]
 
     push_title = f"{title}｜{top[0]['headline']}" if top else title
     return push_title, "\n".join(lines)
@@ -536,6 +567,26 @@ def run_pipeline(
         data_path, len(records), result["provider"], result["model"], result["degraded"],
     )
 
+    # 探索雷达（自迭代）：记录领域标签；达到阈值的新领域自动生成下一轮探索源（config/auto_feeds.yaml）
+    radar_info: dict[str, Any] | None = None
+    try:
+        focus_areas = settings.get("focus_areas") or radar.DEFAULT_FOCUS_AREAS
+        field_index = radar.FieldIndex(radar.load_keywords(), focus_areas)
+        radar_data = radar.load_radar()
+        radar.update_radar(radar_data, records, focus_areas, field_index)
+        expand_info = radar.expand_radar(radar_data, settings, today=now.date())
+        radar.save_radar(radar_data)
+        radar_info = {
+            "records_with_fields": sum(1 for record in records if record.get("fields")),
+            "added": [item["field"] for item in expand_info.get("added", [])],
+            "expired": expand_info.get("expired", []),
+            "active": expand_info.get("active", 0),
+        }
+        if radar_info["added"]:
+            logger.info("探索雷达：新领域已加入下一轮探索源 -> %s", ", ".join(radar_info["added"]))
+    except Exception as exc:  # noqa: BLE001 — 雷达是增强项，失败不阻断主流程
+        logger.exception("探索雷达更新失败（不影响日报数据）：%s", exc)
+
     # 更新实体账本（幂等：同日重跑按 signal_id 去重）
     ledger = entity_ledger.update_ledger(ledger, records)
     entity_ledger.save_ledger(ledger)
@@ -573,6 +624,7 @@ def run_pipeline(
         "llm": {"provider": result["provider"], "model": result["model"], "degraded": bool(result["degraded"])},
         "push": push_result,
         "site_build": site_result,
+        "radar": radar_info,
     })
 
     # 已配置推送渠道但全部失败 → 返回失败，便于 CI 触发重试/告警；未配置渠道不算失败

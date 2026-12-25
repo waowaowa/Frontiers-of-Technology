@@ -414,6 +414,34 @@
               '<p class="muted">本周报道簇引用的域名都已配置在 <code>config/feeds.yaml</code> 中。当后续出现未配置域名的链接时，这里会自动列出 Top 5 待你人工确认。</p>' +
             '</div>';
 
+        // 探索雷达：自迭代的新领域检测与自动探索源
+        var radarData = report.radar || {};
+        var radarActive = radarData.active_explorations || [];
+        var radarCandidates = radarData.candidates || [];
+        var feedNameById = {};
+        ((state.index && state.index.feeds) || []).forEach(function (feed) { feedNameById[feed.id] = feed.name; });
+        var radarActiveHtml = radarActive.length
+          ? radarActive.map(function (item) {
+              var feedNames = (item.auto_feeds || []).map(function (id) { return feedNameById[id] || id; }).join('、');
+              return '<div class="radar-item"><strong>' + esc(item.name) + '</strong>' +
+                '<span class="muted"> 提及 ' + esc(item.count) + ' 次 · 探索源：' + esc(feedNames || '—') +
+                ' · 到期 ' + esc(fmtDate(item.expires_at)) + '</span></div>';
+            }).join('')
+          : '<p class="empty-inline">暂无活跃的自动探索主题（新领域达到阈值后，下一轮会自动加入探索源）。</p>';
+        var radarCandidatesHtml = radarCandidates.length
+          ? radarCandidates.map(function (item) {
+              return '<div class="radar-item"><strong>' + esc(item.name) + '</strong>' +
+                '<span class="muted"> 提及 ' + esc(item.count) + ' 次 · 最近 ' + esc(fmtDate(item.last_seen)) + '</span>' +
+                (item.latest_headline ? ' <span class="muted">· ' + esc(item.latest_headline) + '</span>' : '') + '</div>';
+            }).join('')
+          : '<p class="empty-inline">暂无新领域候选。</p>';
+        var radarPanel = '<section class="panel">' +
+            '<h3 class="panel-title">探索雷达（自迭代）</h3>' +
+            '<p class="footnote" style="margin-top:0">系统记录每条信号的知识领域；不属于已跟踪领域的新领域达到阈值后，会自动在下一轮生成探索源（<code>data/radar.json</code> → <code>config/auto_feeds.yaml</code>），到期自动清理。</p>' +
+            '<div class="radar-block"><div class="block-label">活跃探索主题（' + radarActive.length + '）</div>' + radarActiveHtml + '</div>' +
+            '<div class="radar-block"><div class="block-label">新领域候选（' + radarCandidates.length + '）</div>' + radarCandidatesHtml + '</div>' +
+          '</section>';
+
         return '<section class="page-head">' +
             '<div>' +
               '<h2 class="page-title">每周复盘 <span class="page-date">' + esc(weekKey) + '</span></h2>' +
@@ -446,7 +474,8 @@
             '<h3 class="panel-title">新源候选（Human-in-the-loop）</h3>' +
             '<p class="footnote" style="margin-top:0">仅列出待人工审批的候选域名，系统不会自动添加数据源。</p>' +
             domainBlock +
-          '</section>';
+          '</section>' +
+          radarPanel;
       })();
     });
   }

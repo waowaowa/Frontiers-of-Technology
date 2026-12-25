@@ -20,6 +20,7 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import urlsplit
 
+from src import radar
 from src.config import PROJECT_ROOT, load_config
 
 logger = logging.getLogger(__name__)
@@ -207,6 +208,7 @@ def ensure_reports(
     reports: dict[str, dict[str, Any]] = {}
     for week_key in sorted(grouped.keys(), reverse=True):
         report = build_week_report(week_key, grouped[week_key], feed_domains)
+        report["radar"] = radar.radar_summary()   # 探索雷达快照（新领域候选 + 当前自动探索主题）
         reports[week_key] = report
         weeks_index.append(
             {
