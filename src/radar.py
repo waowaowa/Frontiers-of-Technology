@@ -178,6 +178,13 @@ def update_radar(
     focus_canonical.discard("")
     radar["focus_areas"] = sorted(focus_canonical)
 
+    # 以本次运行结果替换这些日期的提及记录（同日重跑幂等、无残留）
+    affected_dates = {str(record.get("date") or "") for record in records}
+    affected_dates.discard("")
+    if affected_dates:
+        for entry in fields.values():
+            entry["mentions"] = [m for m in entry.get("mentions", []) if str(m.get("date", "")) not in affected_dates]
+
     for record in records:
         date_str = str(record.get("date") or "")
         signal_id = str(record.get("id") or "")
@@ -218,6 +225,19 @@ def update_radar(
             entry["count"] = len(entry["mentions"])
             entry["first_seen"] = min(str(entry.get("first_seen") or date_str), date_str)
             entry["last_seen"] = max(str(entry.get("last_seen") or date_str), date_str)
+
+    # 清理：被替换后不再有任何提及的候选/已跟踪领域直接移除；活跃探索主题保留（用于到期管理）
+    for name in list(fields.keys()):
+        entry = fields[name]
+        mentions = entry.get("mentions") or []
+        entry["count"] = len(mentions)
+        if mentions:
+            dates = [str(m.get("date", "")) for m in mentions if m.get("date")]
+            if dates:
+                entry["first_seen"] = min(dates)
+                entry["last_seen"] = max(dates)
+        elif entry.get("status") != "active":
+            del fields[name]
 
     return radar
 

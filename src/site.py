@@ -215,7 +215,7 @@ def build_site(output_dir: str | Path | None = None, config_path: str | None = N
     """生成完整静态站到 dist/（每次全量重建），返回构建摘要。"""
     dist = Path(output_dir) if output_dir else DIST_DIR
     config = load_config(config_path)
-    feeds_cfg = config.get("feeds") or []
+    feeds_cfg = [feed for feed in (config.get("feeds") or []) if feed.get("enabled", True)]
     tracks_cfg = config.get("tracks") or {}
 
     daily = _load_daily_records()
@@ -266,7 +266,7 @@ def build_site(output_dir: str | Path | None = None, config_path: str | None = N
     _write_json(dist / "data" / "health.json", health_index)
 
     # 静态资源与首页
-    for asset_name in ("style.css", "app.js", "icon-192.png", "icon-512.png"):
+    for asset_name in ("style.css", "app.js", "bg.jpg", "icon-192.png", "icon-512.png"):
         asset_src = TEMPLATES_DIR / "assets" / asset_name
         if asset_src.exists():
             shutil.copyfile(asset_src, dist / "assets" / asset_name)

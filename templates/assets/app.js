@@ -1,40 +1,40 @@
-/* 前沿科技情报台 · 前端应用（纯原生 JS，无外部依赖）
- * 数据由 src/site.py 生成到 dist/data/，本文件只负责读取与渲染：
- *   data/index.json         日期与站点元数据
- *   data/daily/YYYY-MM-DD.json  每日事件信号（聚类后的记录）
- *   data/entities.json      实体账本 + 别名（实体时间线）
- *   data/weekly/index.json + data/weekly/YYYY-Www.json  每周复盘 + 新源候选
- *   data/health.json        各源抓取状态与运行记录
+/* HORIZON INTEL · 前沿科技情报台 — 前端应用（原生 JS，无外部依赖）
+ * 数据来自 dist/data/：
+ *   data/index.json                日期 / 信源 / 轨道元数据
+ *   data/daily/YYYY-MM-DD.json     当日事件簇信号（今日速览、搜索、深链抽屉）
+ *   data/entities.json             实体账本（实体账本时间线）
+ *   data/weekly/index.json + YYYY-Www.json  每周复盘、新源候选、探索雷达
+ *   data/health.json               各源抓取健康与运行记录
  */
 (function () {
   'use strict';
 
-  var app = document.getElementById('app');
-  var tabsEl = document.getElementById('tabs');
+  var TRACKS = {
+    A: { name: '宏观共识', label: 'A轨 · 宏观共识', code: 'MACRO CONSENSUS' },
+    B: { name: '早期信号', label: 'B轨 · 早期信号', code: 'EARLY SIGNAL' },
+    C: { name: '奇点探索', label: 'C轨 · 奇点探索', code: 'MOONSHOT' }
+  };
+  var TRACK_ORDER = ['A', 'B', 'C'];
+  var MONTHS = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
 
   var state = {
     index: null,
+    dates: [],
     daily: {},
+    allLoaded: false,
     entities: null,
     weeklyIndex: null,
     weekly: {},
     health: null,
-    tab: 'today',
     date: null,
-    week: null,
-    selectedEntity: null,
+    track: 'all',
+    activeEntity: null,
     entityQuery: '',
-    focusSignal: null
+    activeWeek: null,
+    currentSignal: null
   };
 
-  var TRACK_ORDER = ['A', 'B', 'C'];
-  var TRACK_FALLBACK = { A: '宏观共识', B: '早期信号', C: '奇点探索' };
-  var TRACK_CLASS = { A: 'track-a', B: 'track-b', C: 'track-c' };
-  var REL_CLASS = { '原始': 'rel-orig', '交叉印证': 'rel-cross', '反方': 'rel-oppose', '政策': 'rel-policy' };
-  var renderSeq = 0;
-  var renderers = null;
-
-  /* ---------- 基础工具 ---------- */
+  function $(id) { return document.getElementById(id); }
 
   function esc(value) {
     return String(value == null ? '' : value).replace(/[&<>"']/g, function (ch) {
@@ -42,20 +42,35 @@
     });
   }
 
-  function trackName(code) {
-    if (state.index && state.index.tracks && state.index.tracks[code] && state.index.tracks[code].name) {
-      return state.index.tracks[code].name;
-    }
-    return TRACK_FALLBACK[code] || code || '';
-  }
-
-  function fmtDate(value) {
-    return value ? String(value).slice(0, 10) : '—';
+  function fmtDateDot(value) {
+    return value ? String(value).slice(0, 10).replace(/-/g, '.') : '—';
   }
 
   function fmtDateTime(value) {
     if (!value) return '';
     return String(value).replace('T', ' ').slice(0, 16);
+  }
+
+  function fmtNavDate(value) {
+    if (!value) return '';
+    var parts = String(value).slice(0, 10).split('-');
+    if (parts.length !== 3) return value;
+    var month = MONTHS[parseInt(parts[1], 10) - 1] || parts[1];
+    return month + ' ' + parts[2] + ', ' + parts[0];
+  }
+
+  function trackOf(record) {
+    var base = TRACKS[record.track] || { name: record.track_name || record.track || '', label: (record.track || '') + '轨', code: '' };
+    return base;
+  }
+
+  function trackName(code) {
+    return (TRACKS[code] && TRACKS[code].name) || code || '';
+  }
+
+  function pad2(value) {
+    var text = String(value == null ? '' : value);
+    return text.length < 2 ? ('0' + text) : text;
   }
 
   function getJSON(url) {
@@ -65,496 +80,408 @@
     });
   }
 
-  function statTile(label, value, note) {
-    return '<div class="stat"><div class="stat-label">' + esc(label) + '</div>' +
-      '<div class="stat-value">' + esc(value) + '</div>' +
-      '<div class="stat-note">' + esc(note) + '</div></div>';
-  }
-
-  function emptyState(title, text) {
-    return '<div class="empty-state"><div class="empty-icon">◌</div><h3>' + esc(title) + '</h3>' +
-      '<p class="muted">' + esc(text) + '</p></div>';
-  }
-
-  function errorState(message) {
-    return '<div class="empty-state"><div class="empty-icon">⚠</div><h3>页面加载失败</h3>' +
-      '<p class="muted">' + esc(message) + '</p></div>';
-  }
-
   /* ---------- 数据加载 ---------- */
 
   function loadDaily(date) {
-    if (!state.daily[date]) {
-      return getJSON('data/daily/' + encodeURIComponent(date) + '.json').then(function (payload) {
-        state.daily[date] = payload.records || [];
-        return state.daily[date];
-      });
-    }
-    return Promise.resolve(state.daily[date]);
+    if (state.daily[date]) return Promise.resolve(state.daily[date]);
+    return getJSON('data/daily/' + encodeURIComponent(date) + '.json').then(function (payload) {
+      var records = (payload && payload.records) || [];
+      records.sort(function (a, b) { return (a.rank || 99) - (b.rank || 99); });
+      state.daily[date] = records;
+      return records;
+    });
   }
 
-  /* ---------- 标签页渲染：今日速览 ---------- */
+  function ensureAllDaily() {
+    if (state.allLoaded) return Promise.resolve();
+    var pending = (state.index.dates || []).filter(function (date) { return !state.daily[date]; });
+    return Promise.all(pending.map(loadDaily)).then(function () { state.allLoaded = true; });
+  }
 
-  function cardHTML(rec) {
-    var links = (rec.links || []).map(function (link) {
-      var rel = link.relation || '原始';
-      return '<li>' +
-        '<a href="' + esc(link.url) + '" target="_blank" rel="noopener noreferrer">' + esc(link.title) + '</a>' +
-        '<span class="rel ' + (REL_CLASS[rel] || '') + '">[' + esc(rel) + ']</span>' +
-        (link.source ? '<span class="link-meta">' + esc(link.source) + '</span>' : '') +
-        '</li>';
+  function allSignals() {
+    var out = [];
+    (state.index.dates || []).forEach(function (date) {
+      (state.daily[date] || []).forEach(function (record) { out.push(record); });
+    });
+    return out;
+  }
+
+  function loadWeek(weekKey) {
+    if (state.weekly[weekKey]) return Promise.resolve(state.weekly[weekKey]);
+    return getJSON('data/weekly/' + encodeURIComponent(weekKey) + '.json').then(function (report) {
+      state.weekly[weekKey] = report;
+      return report;
+    });
+  }
+
+  /* ---------- Hero ---------- */
+
+  function renderHero() {
+    var latest = state.index.latest;
+    var records = (latest && state.daily[latest]) || [];
+    var lead = records[0];
+    var days = (state.index.dates || []).length;
+    var issueNo = String(days).padStart(3, '0');
+
+    var navDate = $('nav-date');
+    if (navDate) navDate.textContent = fmtNavDate(latest) + ' · ISSUE #' + issueNo;
+    var heroIssue = $('hero-issue');
+    if (heroIssue) heroIssue.textContent = 'ISSUE NO. ' + issueNo + ' · ' + fmtDateDot(latest);
+    var heroDesc = $('hero-desc');
+    if (heroDesc) heroDesc.textContent = lead ? ('今日首要观测：' + lead.headline + '。' + lead.fact) : '今日暂无新信号，等待下一轮抓取。';
+    var cta = $('hero-cta');
+    if (cta) cta.textContent = '开始探索今日 ' + records.length + ' 条核心情报 →';
+
+    var feedCount = ((state.index.feeds) || []).length;
+    var entityCount = state.entities && state.entities.entities ? state.entities.entities.length : 0;
+    var stats = $('hero-stats');
+    if (stats) stats.textContent = '今日 ' + records.length + ' 条核心信号已聚类 · ' + feedCount + ' 个全球信源协同追踪 · ' + entityCount + ' 个实体入账';
+
+    var footerMeta = $('footer-meta');
+    if (footerMeta) footerMeta.textContent = '构建于 ' + fmtDateTime(state.index.generated_at) + ' · 数据自动生成';
+  }
+
+  /* ---------- 今日速览 ---------- */
+
+  function entityTagsHTML(record) {
+    return (record.entities || []).map(function (name) {
+      return '<span class="entity-tag">' + esc(name) + '</span>';
     }).join('');
+  }
 
-    var entityButtons = (rec.entities || []).map(function (name) {
-      return '<button type="button" class="chip" data-entity="' + esc(name) + '" title="查看实体时间线">' + esc(name) + '</button>';
-    }).join('');
+  function relationHint(record) {
+    var seen = [];
+    (record.links || []).forEach(function (link) {
+      var relation = link.relation || '原始';
+      if (seen.indexOf(relation) === -1) seen.push(relation);
+    });
+    return seen.map(function (relation) { return '[' + relation + ']'; }).join(' ');
+  }
 
-    var sources = (rec.sources && rec.sources.length > 1)
-      ? rec.sources.map(function (s) { return esc(s.name); }).join(' · ')
-      : esc((rec.source && rec.source.name) || '');
-
-    var focused = state.focusSignal && state.focusSignal === rec.id;
-    return '<article id="sig-' + esc(rec.id) + '" class="card' + (rec.wildcard ? ' card-wild' : '') + (focused ? ' is-focus' : '') + '">' +
-      '<div class="card-top">' +
-        '<span class="rank">#' + esc(rec.rank != null ? rec.rank : '') + '</span>' +
-        '<span class="track-badge ' + (TRACK_CLASS[rec.track] || '') + '">' + esc(rec.track_name || trackName(rec.track)) + '</span>' +
-        (rec.wildcard ? '<span class="wild-badge">🛸 奇点信号</span>' : '') +
-        (rec.llm && rec.llm.degraded ? '<span class="degraded-badge">未解读</span>' : '') +
-        '<span class="card-source">' + sources + '</span>' +
+  function leadCardHTML(record) {
+    var track = trackOf(record);
+    return '<article class="cosmic-glass cosmic-glass-interactive lead-card signal-card" data-open-signal="' + esc(record.id) + '" data-date="' + esc(record.date || state.date) + '">' +
+      '<div class="lead-meta-row">' +
+        '<div>' + esc(pad2(record.rank || 1)) + ' / ' + esc(track.label) + ' · ' + esc(track.code) +
+          (record.wildcard ? ' <span class="wildcard-chip">🛸 奇点信号</span>' : '') + '</div>' +
+        '<div class="muted">' + ((record.links || []).length) + ' 篇关联报道 · ' + esc(fmtDateDot(record.date || state.date)) + '</div>' +
       '</div>' +
-      '<h4 class="card-title">' + esc(rec.headline || rec.original_title) + '</h4>' +
-      '<p class="card-fact">' + esc(rec.fact) + '</p>' +
-      (rec.insight ? '<div class="block block-insight"><div class="block-label">价值与趋势</div><p>' + esc(rec.insight) + '</p></div>' : '') +
-      (rec.risk ? '<div class="block block-risk"><div class="block-label">反方 / 风险视角</div><p>' + esc(rec.risk) + '</p></div>' : '') +
-      (rec.trend ? '<div class="block block-trend"><p>' + esc(rec.trend) + '</p></div>' : '') +
-      (rec.concept ? '<div class="concept-card"><span class="concept-label">💡 概念卡</span><p>' + esc(rec.concept) + '</p></div>' : '') +
-      (entityButtons ? '<div class="entity-row"><span class="entity-row-label">实体</span>' + entityButtons + '</div>' : '') +
-      (links ? '<div class="links"><div class="block-label">相关报道</div><ul class="link-list">' + links + '</ul></div>' : '') +
-      '</article>';
+      '<h3 class="lead-title">' + esc(record.headline || record.original_title) + '</h3>' +
+      '<p class="lead-fact">' + esc(record.fact) + '</p>' +
+      '<div class="lead-footer">' +
+        '<div class="entity-tags">' + entityTagsHTML(record) +
+          (relationHint(record) ? '<span class="relation-hint">' + esc(relationHint(record)) + '</span>' : '') + '</div>' +
+        '<span class="read-more editorial-underline">阅读完整事件簇 →</span>' +
+      '</div>' +
+    '</article>';
   }
 
-  function renderToday() {
-    if (!state.index) return Promise.resolve(errorState('站点索引未加载'));
-
-    return Promise.resolve().then(function () {
-      var dates = state.index.dates || [];
-      if (!dates.length) {
-        return emptyState('暂无日报数据', '先运行 python -m src.main 生成一期日报，再运行 python -m src.site build。');
-      }
-      var date = state.date && dates.indexOf(state.date) !== -1 ? state.date : state.index.latest;
-      state.date = date;
-      return loadDaily(date);
-    }).then(function (records) {
-      if (typeof records === 'string') return records; // emptyState 的 HTML
-      if (!Array.isArray(records)) return records;
-
-      var dates = state.index.dates || [];
-      var date = state.date;
-      var sorted = records.slice().sort(function (a, b) { return (a.rank || 99) - (b.rank || 99); });
-
-      var counts = { A: 0, B: 0, C: 0 };
-      var sourceSet = {};
-      var wildcard = null;
-      var degraded = false;
-      var multiSourceCount = 0;
-
-      sorted.forEach(function (rec) {
-        counts[rec.track] = (counts[rec.track] || 0) + 1;
-        var sources = rec.sources && rec.sources.length ? rec.sources : (rec.source ? [rec.source] : []);
-        sources.forEach(function (source) { if (source && source.name) sourceSet[source.name] = true; });
-        if ((rec.links || []).length > 1) multiSourceCount += 1;
-        if (rec.wildcard) wildcard = rec;
-        if (rec.llm && rec.llm.degraded) degraded = true;
-      });
-
-      var options = dates.map(function (d) {
-        return '<option value="' + esc(d) + '"' + (d === date ? ' selected' : '') + '>' + esc(d) + '</option>';
-      }).join('');
-
-      var html = '<section class="page-head">' +
-        '<div>' +
-          '<h2 class="page-title">今日速览 <span class="page-date">' + esc(date) + '</span></h2>' +
-          '<p class="page-desc">按「宏观共识 / 早期信号 / 奇点探索」三轨展示当日核心信号；每条信号是一个事件簇，附全部相关报道链接。</p>' +
+  function storyCardHTML(record) {
+    var track = trackOf(record);
+    return '<article class="cosmic-glass cosmic-glass-interactive story-card signal-card" data-open-signal="' + esc(record.id) + '" data-date="' + esc(record.date || state.date) + '">' +
+      '<div>' +
+        '<div class="story-meta-row">' +
+          '<span>' + esc(pad2(record.rank || 1)) + ' / ' + esc(track.label) +
+            (record.wildcard ? ' <span class="wildcard-chip">🛸</span>' : '') + '</span>' +
+          '<span class="muted">' + ((record.links || []).length) + ' 篇信源</span>' +
         '</div>' +
-        '<label class="field">查看日期 <select id="date-select">' + options + '</select></label>' +
-        '</section>';
-
-      html += '<section class="stat-row">' +
-        statTile('今日信号', sorted.length, '事件聚类后的核心信号') +
-        statTile('宏观共识', counts.A || 0, 'A 轨') +
-        statTile('早期信号', counts.B || 0, 'B 轨') +
-        statTile('奇点探索', counts.C || 0, 'C 轨') +
-        statTile('引用来源', Object.keys(sourceSet).length, '不同来源数') +
-        '</section>';
-
-      if (degraded) {
-        html += '<div class="banner banner-warn"><span class="banner-icon">⚠</span><div><strong>本期内容已降级：</strong>LLM 不可用，部分信号只提供标题与原文摘要，未经解读。</div></div>';
-      }
-      if (wildcard) {
-        html += '<div class="banner banner-wild"><span class="banner-icon">🛸</span><div><strong>今日最不可思议的奇点信号：</strong>' + esc(wildcard.headline) + '</div></div>';
-      }
-      if (!sorted.length) {
-        html += emptyState('当日没有信号', '这一天没有通过 24 小时时间窗过滤的条目。');
-      }
-
-      TRACK_ORDER.forEach(function (track) {
-        var list = sorted.filter(function (rec) { return rec.track === track; });
-        html += '<section class="track-section">' +
-          '<div class="track-head">' +
-            '<h3><span class="track-badge ' + TRACK_CLASS[track] + '">' + esc(trackName(track)) + '</span>' +
-              '<span class="track-code">轨道 ' + esc(track) + '</span></h3>' +
-            '<span class="muted">' + list.length + ' 条</span>' +
-          '</div>' +
-          (list.length ? '<div class="card-grid">' + list.map(cardHTML).join('') + '</div>' : '<p class="empty-inline">本轨今日暂无信号。</p>') +
-          '</section>';
-      });
-
-      if (multiSourceCount) {
-        html += '<p class="footnote">有 ' + multiSourceCount + ' 条信号包含 2 篇及以上相关报道（已按事件聚类合并，见链接上的 [原始] / [交叉印证] / [政策] / [反方] 标签）。</p>';
-      }
-      return html;
-    });
+        '<h3 class="story-title">' + esc(record.headline || record.original_title) + '</h3>' +
+        '<p class="story-fact">' + esc(record.fact) + '</p>' +
+      '</div>' +
+      '<div class="story-footer">' +
+        '<div class="story-entities">' + esc((record.entities || []).join(' · ') || '—') + '</div>' +
+        '<span class="read-more editorial-underline">展开简报 →</span>' +
+      '</div>' +
+    '</article>';
   }
 
-  /* ---------- 标签页渲染：实体时间线 ---------- */
+  function renderDaily() {
+    var dates = state.index.dates || [];
+    var dateSelect = $('date-select');
+    var filtersEl = $('track-filters');
+    var leadSlot = $('lead-story-slot');
+    var gridSlot = $('stories-grid');
+    if (!dateSelect || !filtersEl || !leadSlot || !gridSlot) return;
 
-  function renderEntities() {
-    if (!state.entities) {
-      return getJSON('data/entities.json').then(function (payload) {
-        state.entities = payload;
-        return renderEntities();
-      });
-    }
-    var list = state.entities.entities || [];
-    if (!list.length) {
-      return Promise.resolve(emptyState('实体账本为空', '运行一次日报流水线后，系统会从信号中抽取出规范实体并记入 data/entities.json。'));
-    }
-    if (!state.selectedEntity || !list.some(function (e) { return e.name === state.selectedEntity; })) {
-      state.selectedEntity = list[0].name;
-    }
-
-    return Promise.resolve(
-      '<section class="page-head">' +
-        '<div>' +
-          '<h2 class="page-title">实体时间线</h2>' +
-          '<p class="page-desc">基于 data/entities.json 即时检索；点击任意公司 / 技术 / 政策标签，查看它跨天的演变脉络。</p>' +
-        '</div>' +
-      '</section>' +
-      '<section class="entity-layout">' +
-        '<aside class="entity-panel">' +
-          '<label class="field field-grow">搜索实体 <input id="entity-search" type="search" placeholder="公司 / 技术 / 政策，如 OpenAI、具身智能" value="' + esc(state.entityQuery) + '" autocomplete="off" /></label>' +
-          '<div id="entity-list" class="entity-list"></div>' +
-        '</aside>' +
-        '<div id="entity-detail" class="entity-detail"></div>' +
-      '</section>'
-    );
-  }
-
-  function entityMatches(entity, query) {
-    if (!query) return true;
-    var q = query.toLowerCase();
-    if (String(entity.name).toLowerCase().indexOf(q) !== -1) return true;
-    return (entity.aliases || []).some(function (alias) {
-      return String(alias).toLowerCase().indexOf(q) !== -1;
-    });
-  }
-
-  function renderEntityList() {
-    var container = document.getElementById('entity-list');
-    if (!container || !state.entities) return;
-
-    var all = state.entities.entities || [];
-    var filtered = all.filter(function (entity) { return entityMatches(entity, state.entityQuery); });
-
-    if (!filtered.length) {
-      container.innerHTML = '<p class="empty-inline">没有匹配「' + esc(state.entityQuery) + '」的实体。</p>';
-    } else {
-      container.innerHTML = filtered.map(function (entity) {
-        var selected = entity.name === state.selectedEntity;
-        return '<button type="button" class="entity-item' + (selected ? ' is-selected' : '') + '" data-entity="' + esc(entity.name) + '" aria-pressed="' + (selected ? 'true' : 'false') + '">' +
-          '<span class="entity-item-name">' + esc(entity.name) + '</span>' +
-          '<span class="entity-item-meta">' + esc(entity.mention_count) + ' 次 · 最近 ' + esc(fmtDate(entity.last_seen)) + '</span>' +
-          '</button>';
-      }).join('');
-    }
-    renderEntityDetail();
-  }
-
-  function renderEntityDetail() {
-    var container = document.getElementById('entity-detail');
-    if (!container || !state.entities) return;
-
-    var entity = (state.entities.entities || []).filter(function (item) {
-      return item.name === state.selectedEntity;
-    })[0];
-
-    if (!entity) {
-      container.innerHTML = '<div class="empty-state"><h3>选择一个实体</h3><p class="muted">在左侧列表点击任意实体，即可查看它的跨天时间线。</p></div>';
+    if (!dates.length) {
+      dateSelect.innerHTML = '';
+      filtersEl.innerHTML = '';
+      leadSlot.innerHTML = '<div class="cosmic-glass glass-empty">暂无日报数据：先运行 python -m src.main 生成一期，再部署。</div>';
+      gridSlot.innerHTML = '';
       return;
     }
 
-    var aliases = (entity.aliases || []).filter(Boolean);
+    var date = state.date && dates.indexOf(state.date) !== -1 ? state.date : state.index.latest;
+    state.date = date;
+    var records = state.daily[date] || [];
+    if (!state.daily[date]) {
+      loadDaily(date).then(function () { renderDaily(); });
+    }
+
+    dateSelect.innerHTML = dates.map(function (d) {
+      return '<option value="' + esc(d) + '"' + (d === date ? ' selected' : '') + '>' + esc(d) + '</option>';
+    }).join('');
+
+    var counts = { all: records.length, A: 0, B: 0, C: 0 };
+    records.forEach(function (record) { counts[record.track] = (counts[record.track] || 0) + 1; });
+    var pills = [{ key: 'all', label: '全部' }].concat(TRACK_ORDER.map(function (code) {
+      return { key: code, label: TRACKS[code].label };
+    }));
+    filtersEl.innerHTML = pills.map(function (pill) {
+      var active = state.track === pill.key;
+      return '<button type="button" class="track-pill' + (active ? ' active' : '') + '" data-track="' + esc(pill.key) + '" role="tab" aria-selected="' + (active ? 'true' : 'false') + '">' +
+        esc(pill.label) + ' (' + (counts[pill.key] || 0) + ')</button>';
+    }).join('');
+
+    var list = state.track === 'all' ? records : records.filter(function (record) { return record.track === state.track; });
+    if (!list.length) {
+      leadSlot.innerHTML = '<div class="cosmic-glass glass-empty">当前轨道当日暂无信号。</div>';
+      gridSlot.innerHTML = '';
+      return;
+    }
+    leadSlot.innerHTML = leadCardHTML(list[0]);
+    gridSlot.innerHTML = list.slice(1).map(storyCardHTML).join('');
+  }
+
+  /* ---------- 实体账本 ---------- */
+
+  function filteredEntities() {
+    var all = (state.entities && state.entities.entities) || [];
+    var query = state.entityQuery.toLowerCase();
+    if (!query) return all;
+    return all.filter(function (entity) {
+      if (String(entity.name).toLowerCase().indexOf(query) !== -1) return true;
+      return (entity.aliases || []).some(function (alias) {
+        return String(alias).toLowerCase().indexOf(query) !== -1;
+      });
+    });
+  }
+
+  function renderEntityTabs() {
+    var tabsEl = $('entity-tabs');
+    var timelineEl = $('entity-timeline-list');
+    if (!tabsEl || !timelineEl) return;
+    var all = (state.entities && state.entities.entities) || [];
+    if (!all.length) {
+      tabsEl.innerHTML = '';
+      timelineEl.innerHTML = '<div class="cosmic-glass glass-empty">实体账本为空：运行一期日报后，系统会从信号中抽取规范实体并记入 data/entities.json。</div>';
+      return;
+    }
+    var filtered = filteredEntities();
+    if (!filtered.length) {
+      tabsEl.innerHTML = '<p class="radar-empty">没有匹配「' + esc(state.entityQuery) + '」的实体。</p>';
+      timelineEl.innerHTML = '';
+      return;
+    }
+    if (!state.activeEntity || !filtered.some(function (entity) { return entity.name === state.activeEntity; })) {
+      state.activeEntity = filtered[0].name;
+    }
+    tabsEl.innerHTML = filtered.map(function (entity) {
+      var active = entity.name === state.activeEntity;
+      return '<button type="button" class="track-pill' + (active ? ' active' : '') + '" data-entity-tab="' + esc(entity.name) + '">' +
+        esc(entity.name) + '<span class="pill-count">' + esc(entity.mention_count) + '</span></button>';
+    }).join('');
+    renderEntityTimeline();
+  }
+
+  function renderEntityTimeline() {
+    var timelineEl = $('entity-timeline-list');
+    if (!timelineEl) return;
+    var all = (state.entities && state.entities.entities) || [];
+    var entity = all.filter(function (item) { return item.name === state.activeEntity; })[0];
+    if (!entity) {
+      timelineEl.innerHTML = '';
+      return;
+    }
     var history = (entity.history || []).slice().sort(function (a, b) {
       return String(b.date).localeCompare(String(a.date));
     });
-
-    var timeline = history.map(function (entry) {
-      return '<li class="timeline-item">' +
-        '<div class="timeline-meta">' +
-          '<span class="timeline-date">' + esc(fmtDate(entry.date)) + '</span>' +
-          '<span class="track-badge ' + (TRACK_CLASS[entry.track] || '') + '">' + esc(trackName(entry.track)) + '</span>' +
-        '</div>' +
-        (entry.url
-          ? '<a class="timeline-headline" href="' + esc(entry.url) + '" target="_blank" rel="noopener noreferrer">' + esc(entry.headline) + '</a>'
-          : '<span class="timeline-headline">' + esc(entry.headline) + '</span>') +
-        (entry.fact ? '<p class="timeline-fact">' + esc(entry.fact) + '</p>' : '') +
-        '</li>';
-    }).join('');
-
-    container.innerHTML = '<div class="entity-detail-head">' +
-        '<div>' +
-          '<h3 class="entity-detail-name">' + esc(entity.name) + '</h3>' +
-          '<p class="entity-detail-meta">提及 ' + esc(entity.mention_count) + ' 次 · 首次 ' + esc(fmtDate(entity.first_seen)) + ' · 最近 ' + esc(fmtDate(entity.last_seen)) + '</p>' +
-        '</div>' +
-        '<span class="entity-detail-badge">' + history.length + ' 条信号</span>' +
-      '</div>' +
-      (aliases.length ? '<p class="entity-aliases">别名：' + aliases.map(function (a) { return '<span class="alias-tag">' + esc(a) + '</span>'; }).join('') + '</p>' : '') +
-      (timeline ? '<ol class="timeline">' + timeline + '</ol>' : '<p class="empty-inline">暂无时间线记录。</p>');
-  }
-
-  function selectEntity(name) {
-    state.selectedEntity = name;
-    if (state.tab === 'entities') {
-      renderEntityList();
-    } else {
-      state.entityQuery = '';
-      showTab('entities');
+    if (!history.length) {
+      timelineEl.innerHTML = '<div class="cosmic-glass glass-empty">该实体暂无历史记录。</div>';
+      return;
     }
+    timelineEl.innerHTML = history.map(function (entry, index) {
+      var titleHtml = entry.url
+        ? '<a class="timeline-title" href="' + esc(entry.url) + '" target="_blank" rel="noopener noreferrer">' + esc(entry.headline) + '</a>'
+        : '<h3 class="timeline-title">' + esc(entry.headline) + '</h3>';
+      return '<article class="cosmic-glass timeline-card">' +
+        '<div class="timeline-meta-row"><span>' + esc(fmtDateDot(entry.date)) + '</span>' +
+          '<span class="muted">NODE ' + pad2(history.length - index) + ' · ' + esc(trackName(entry.track)) + '</span></div>' +
+        titleHtml +
+        (entry.fact ? '<p class="timeline-fact">' + esc(entry.fact) + '</p>' : '') +
+        '</article>';
+    }).join('');
   }
 
-  /* ---------- 标签页渲染：每周复盘 ---------- */
+  /* ---------- 每周复盘 ---------- */
 
   function renderWeekly() {
-    var ensureIndex = state.weeklyIndex
-      ? Promise.resolve(state.weeklyIndex)
-      : getJSON('data/weekly/index.json').then(function (payload) { state.weeklyIndex = payload; return payload; });
-
-    return ensureIndex.then(function (index) {
-      var weeks = (index && index.weeks) || [];
-      if (!weeks.length) {
-        return emptyState('暂无周报', '有日报数据后，系统会按 ISO 周自动生成复盘与新源候选。');
-      }
-      var weekKey = state.week && weeks.some(function (w) { return w.week === state.week; }) ? state.week : weeks[0].week;
-      state.week = weekKey;
-      if (state.weekly[weekKey]) return state.weekly[weekKey];
-      return getJSON('data/weekly/' + encodeURIComponent(weekKey) + '.json').then(function (report) {
-        state.weekly[weekKey] = report;
-        return report;
-      });
-    }).then(function (maybeReport) {
-      if (typeof maybeReport === 'string') return maybeReport;
-      return (function () {
-        var report = maybeReport;
-        var weeks = (state.weeklyIndex && state.weeklyIndex.weeks) || [];
-        var weekKey = report.week || state.week;
-
-        var options = weeks.map(function (w) {
-          return '<option value="' + esc(w.week) + '"' + (w.week === weekKey ? ' selected' : '') + '>' +
-            esc(w.week) + '（' + esc(w.week_start) + ' ~ ' + esc(w.week_end) + '）</option>';
-        }).join('');
-
-        var trackCounts = report.track_counts || {};
-        var total = report.signal_count || 0;
-        var bars = TRACK_ORDER.map(function (track) {
-          var value = trackCounts[track] || 0;
-          var pct = total ? Math.round((value / total) * 100) : 0;
-          return '<div class="bar-row">' +
-            '<span class="track-badge ' + TRACK_CLASS[track] + '">' + esc(trackName(track)) + '</span>' +
-            '<div class="bar-track" role="img" aria-label="' + esc(trackName(track)) + ' ' + value + ' 条，占 ' + pct + '%">' +
-              '<div class="bar-fill ' + TRACK_CLASS[track] + '" style="width:' + pct + '%"></div>' +
-            '</div>' +
-            '<span class="bar-value">' + value + ' 条 <span class="muted">' + pct + '%</span></span>' +
-            '</div>';
-        }).join('');
-
-        var highlights = (report.highlights || []).map(function (rec) {
-          return '<li class="highlight-item">' +
-            '<div class="highlight-meta">' +
-              '<span class="timeline-date">' + esc(fmtDate(rec.date)) + '</span>' +
-              '<span class="track-badge ' + (TRACK_CLASS[rec.track] || '') + '">' + esc(rec.track_name || trackName(rec.track)) + '</span>' +
-              (rec.wildcard ? '<span class="wild-badge">🛸 奇点信号</span>' : '') +
-            '</div>' +
-            (rec.url
-              ? '<a class="timeline-headline" href="' + esc(rec.url) + '" target="_blank" rel="noopener noreferrer">' + esc(rec.headline) + '</a>'
-              : '<span class="timeline-headline">' + esc(rec.headline) + '</span>') +
-            '<p class="timeline-fact">' + esc(rec.fact) + '</p>' +
-            '</li>';
-        }).join('');
-
-        var entityChips = (report.top_entities || []).map(function (item) {
-          return '<button type="button" class="chip" data-entity="' + esc(item.name) + '">' +
-            esc(item.name) + ' <span class="chip-count">' + esc(item.count) + '</span></button>';
-        }).join('');
-
-        var domains = report.new_domain_candidates || [];
-        var domainBlock = domains.length
-          ? '<div class="table-wrap"><table class="table">' +
-              '<thead><tr><th>候选域名</th><th>本周被引</th><th>示例链接</th></tr></thead>' +
-              '<tbody>' + domains.map(function (item) {
-                return '<tr>' +
-                  '<td><code>' + esc(item.domain) + '</code></td>' +
-                  '<td>' + esc(item.count) + ' 次</td>' +
-                  '<td><a href="' + esc(item.example_url) + '" target="_blank" rel="noopener noreferrer">' + esc(item.example_title || item.example_url) + '</a>' +
-                    '<span class="muted"> · ' + esc(fmtDate(item.example_date)) + '</span></td>' +
-                  '</tr>';
-              }).join('') + '</tbody></table></div>' +
-            '<p class="footnote">' + esc(report.new_domain_note || '') + '</p>'
-          : '<div class="empty-state compact">' +
-              '<h3>本周暂无待审批的新源候选</h3>' +
-              '<p class="muted">本周报道簇引用的域名都已配置在 <code>config/feeds.yaml</code> 中。当后续出现未配置域名的链接时，这里会自动列出 Top 5 待你人工确认。</p>' +
-            '</div>';
-
-        // 探索雷达：自迭代的新领域检测与自动探索源
-        var radarData = report.radar || {};
-        var radarActive = radarData.active_explorations || [];
-        var radarCandidates = radarData.candidates || [];
-        var feedNameById = {};
-        ((state.index && state.index.feeds) || []).forEach(function (feed) { feedNameById[feed.id] = feed.name; });
-        var radarActiveHtml = radarActive.length
-          ? radarActive.map(function (item) {
-              var feedNames = (item.auto_feeds || []).map(function (id) { return feedNameById[id] || id; }).join('、');
-              return '<div class="radar-item"><strong>' + esc(item.name) + '</strong>' +
-                '<span class="muted"> 提及 ' + esc(item.count) + ' 次 · 探索源：' + esc(feedNames || '—') +
-                ' · 到期 ' + esc(fmtDate(item.expires_at)) + '</span></div>';
-            }).join('')
-          : '<p class="empty-inline">暂无活跃的自动探索主题（新领域达到阈值后，下一轮会自动加入探索源）。</p>';
-        var radarCandidatesHtml = radarCandidates.length
-          ? radarCandidates.map(function (item) {
-              return '<div class="radar-item"><strong>' + esc(item.name) + '</strong>' +
-                '<span class="muted"> 提及 ' + esc(item.count) + ' 次 · 最近 ' + esc(fmtDate(item.last_seen)) + '</span>' +
-                (item.latest_headline ? ' <span class="muted">· ' + esc(item.latest_headline) + '</span>' : '') + '</div>';
-            }).join('')
-          : '<p class="empty-inline">暂无新领域候选。</p>';
-        var radarPanel = '<section class="panel">' +
-            '<h3 class="panel-title">探索雷达（自迭代）</h3>' +
-            '<p class="footnote" style="margin-top:0">系统记录每条信号的知识领域；不属于已跟踪领域的新领域达到阈值后，会自动在下一轮生成探索源（<code>data/radar.json</code> → <code>config/auto_feeds.yaml</code>），到期自动清理。</p>' +
-            '<div class="radar-block"><div class="block-label">活跃探索主题（' + radarActive.length + '）</div>' + radarActiveHtml + '</div>' +
-            '<div class="radar-block"><div class="block-label">新领域候选（' + radarCandidates.length + '）</div>' + radarCandidatesHtml + '</div>' +
-          '</section>';
-
-        return '<section class="page-head">' +
-            '<div>' +
-              '<h2 class="page-title">每周复盘 <span class="page-date">' + esc(weekKey) + '</span></h2>' +
-              '<p class="page-desc">' + esc(report.summary || '') + '</p>' +
-            '</div>' +
-            '<label class="field">选择周 <select id="week-select">' + options + '</select></label>' +
-          '</section>' +
-          '<section class="stat-row">' +
-            statTile('本周信号', total, ((report.days_covered || []).length) + ' 天有数据') +
-            statTile('奇点信号', report.wildcard_count || 0, '最不可思议 / 最具奇点感') +
-            statTile('高频实体', (report.top_entities || []).length, '按本周提及次数') +
-            statTile('新源候选', domains.length, '待人工审批') +
-          '</section>' +
-          '<div class="two-col">' +
-            '<section class="panel">' +
-              '<h3 class="panel-title">三轨信号分布</h3>' +
-              '<div class="bars">' + bars + '</div>' +
-            '</section>' +
-            '<section class="panel">' +
-              '<h3 class="panel-title">本周高频实体</h3>' +
-              '<div class="chips">' + (entityChips || '<span class="muted">本周信号未抽出实体。</span>') + '</div>' +
-              '<p class="footnote">点击实体跳转「实体时间线」查看跨天演变。</p>' +
-            '</section>' +
-          '</div>' +
-          '<section class="panel">' +
-            '<h3 class="panel-title">本周亮点信号</h3>' +
-            (highlights ? '<ol class="highlight-list">' + highlights + '</ol>' : '<p class="empty-inline">本周暂无亮点记录。</p>') +
-          '</section>' +
-          '<section class="panel">' +
-            '<h3 class="panel-title">新源候选（Human-in-the-loop）</h3>' +
-            '<p class="footnote" style="margin-top:0">仅列出待人工审批的候选域名，系统不会自动添加数据源。</p>' +
-            domainBlock +
-          '</section>' +
-          radarPanel;
-      })();
+    var weekSelect = $('week-select');
+    var content = $('weekly-content');
+    if (!weekSelect || !content) return Promise.resolve();
+    var weeks = (state.weeklyIndex && state.weeklyIndex.weeks) || [];
+    if (!weeks.length) {
+      weekSelect.innerHTML = '';
+      weekSelect.disabled = true;
+      content.innerHTML = '<div class="cosmic-glass glass-empty">暂无周报：有日报数据后会按 ISO 周自动生成复盘、新源候选与探索雷达。</div>';
+      return Promise.resolve();
+    }
+    var active = state.activeWeek && weeks.some(function (week) { return week.week === state.activeWeek; }) ? state.activeWeek : weeks[0].week;
+    state.activeWeek = active;
+    weekSelect.disabled = false;
+    weekSelect.innerHTML = weeks.map(function (week) {
+      return '<option value="' + esc(week.week) + '"' + (week.week === active ? ' selected' : '') + '>' +
+        esc(week.week) + '（' + esc(week.week_start) + ' ~ ' + esc(week.week_end) + '）</option>';
+    }).join('');
+    return loadWeek(active).then(function (report) {
+      renderWeeklyContent(report);
+    }).catch(function (err) {
+      content.innerHTML = '<div class="cosmic-glass glass-empty">周报加载失败：' + esc(err && err.message ? err.message : err) + '</div>';
     });
   }
 
-  /* ---------- 标签页渲染：系统健康 ---------- */
+  function renderWeeklyContent(report) {
+    var content = $('weekly-content');
+    if (!content) return;
+    var highlights = (report.highlights || []).slice(0, 3);
+    var highlightHTML = highlights.map(function (item, index) {
+      var track = trackOf(item);
+      var kicker = index === 0 ? '01 / 升温叙事 · MOMENTUM' : pad2(index + 1) + ' / 亮点信号 · HIGHLIGHT';
+      var titleHtml = item.url
+        ? '<a class="highlight-title" href="' + esc(item.url) + '" target="_blank" rel="noopener noreferrer">' + esc(item.headline) + '</a>'
+        : '<h3 class="highlight-title">' + esc(item.headline) + '</h3>';
+      return '<div class="highlight-block">' +
+        '<div class="highlight-kicker">' + kicker + '</div>' +
+        titleHtml +
+        '<p class="highlight-fact">' + esc(item.fact) + '</p>' +
+        '<div class="highlight-meta">' + esc(fmtDateDot(item.date)) + ' · ' + esc(track.label) + (item.wildcard ? ' · 🛸 奇点信号' : '') + '</div>' +
+        '</div>';
+    }).join('');
+
+    var domains = report.new_domain_candidates || [];
+    var domainHTML = domains.length
+      ? domains.map(function (item) {
+          return '<div class="candidate-row">' +
+            '<div class="candidate-main">' +
+              '<div><span class="candidate-name">' + esc(item.domain) + '</span>' +
+                '<span class="candidate-meta">本周被引 ' + esc(item.count) + ' 次</span></div>' +
+              (item.example_url
+                ? '<p class="candidate-desc"><a class="editorial-underline" href="' + esc(item.example_url) + '" target="_blank" rel="noopener noreferrer">' +
+                    esc(item.example_title || item.example_url) + '</a>' +
+                    (item.example_date ? ' · ' + esc(fmtDateDot(item.example_date)) : '') + '</p>'
+                : '') +
+            '</div>' +
+            '<span class="candidate-badge">待审批</span>' +
+          '</div>';
+        }).join('')
+      : '<p class="radar-empty">本周报道簇引用的域名都已在 config/feeds.yaml 中，暂无待审批的新源候选。</p>';
+
+    var radar = report.radar || {};
+    var activeExplorations = radar.active_explorations || [];
+    var candidates = radar.candidates || [];
+    var feedNames = {};
+    ((state.index && state.index.feeds) || []).forEach(function (feed) { feedNames[feed.id] = feed.name; });
+    var activeHTML = activeExplorations.length
+      ? activeExplorations.map(function (item) {
+          var names = (item.auto_feeds || []).map(function (id) { return feedNames[id] || id; }).join('、');
+          return '<div class="radar-row"><span class="radar-name">' + esc(item.name) + '</span>' +
+            '<span class="radar-meta">提及 ' + esc(item.count) + ' 次 · 探索源 ' + (item.auto_feeds || []).length + ' 个' +
+            (names ? '（' + esc(names) + '）' : '') + ' · 到期 ' + esc(fmtDateDot(item.expires_at)) + '</span></div>';
+        }).join('')
+      : '<p class="radar-empty">暂无活跃的自动探索主题：新领域达到阈值后，下一轮会自动加入探索源。</p>';
+    var candidatesHTML = candidates.length
+      ? candidates.map(function (item) {
+          return '<div class="radar-row"><span class="radar-name">' + esc(item.name) + '</span>' +
+            '<span class="radar-meta">提及 ' + esc(item.count) + ' 次 · 最近 ' + esc(fmtDateDot(item.last_seen)) +
+            (item.latest_headline ? ' · ' + esc(item.latest_headline) : '') + '</span></div>';
+        }).join('')
+      : '<p class="radar-empty">暂无新领域候选。</p>';
+
+    var topEntities = report.top_entities || [];
+    var entityChips = topEntities.map(function (item) {
+      return '<button type="button" class="track-pill" data-entity-jump="' + esc(item.name) + '">' +
+        esc(item.name) + '<span class="pill-count">' + esc(item.count) + '</span></button>';
+    }).join('');
+
+    content.innerHTML =
+      '<div class="weekly-grid">' +
+        '<div class="cosmic-glass weekly-panel weekly-span-7">' +
+          '<div class="eyebrow">SECTION 03 · WEEKLY DIGEST · ' + esc(report.week || '') + '</div>' +
+          '<h3 class="weekly-title">每周复盘与叙事证伪</h3>' +
+          '<p class="weekly-summary">' + esc(report.summary || '') + '</p>' +
+          (highlightHTML || '<p class="radar-empty">本周暂无亮点记录。</p>') +
+        '</div>' +
+        '<div class="cosmic-glass weekly-panel weekly-span-5">' +
+          '<div class="eyebrow">HUMAN-IN-THE-LOOP</div>' +
+          '<h3 class="sub-panel-title">高频被引新源审批</h3>' +
+          '<p class="panel-copy">系统从本周报道簇引用链接中自动发现未配置域名。需人工确认后写入 <code>config/feeds.yaml</code>；系统不会自动添加。</p>' +
+          '<div class="candidate-list">' + domainHTML + '</div>' +
+        '</div>' +
+        '<div class="cosmic-glass weekly-panel weekly-span-12">' +
+          '<div class="eyebrow">EXPLORATION RADAR · SELF-ITERATING</div>' +
+          '<h3 class="sub-panel-title">探索雷达（自迭代）</h3>' +
+          '<p class="panel-copy">系统会记录每条信号的知识领域；不属于已跟踪领域的新领域达到阈值后，会自动在下一轮生成探索源（<code>data/radar.json</code> → <code>config/auto_feeds.yaml</code>），到期自动清理。</p>' +
+          '<div class="radar-block">' +
+            '<div class="radar-title">活跃探索主题（' + activeExplorations.length + '）</div>' + activeHTML +
+          '</div>' +
+          '<div class="radar-block">' +
+            '<div class="radar-title">新领域候选（' + candidates.length + '）</div>' + candidatesHTML +
+          '</div>' +
+          (entityChips ? '<div class="radar-block"><div class="radar-title">本周高频实体（点击查看实体账本）</div><div class="entity-tabs">' + entityChips + '</div></div>' : '') +
+        '</div>' +
+      '</div>';
+  }
+
+  /* ---------- 系统健康 ---------- */
 
   function formatPushCell(push) {
     if (!push || typeof push !== 'object' || !Object.keys(push).length) return '—';
-    return Object.keys(push).map(function (key) {
-      return '<div>' + esc(key) + ': ' + esc(push[key]) + '</div>';
-    }).join('');
+    return Object.keys(push).map(function (key) { return esc(key) + ': ' + esc(push[key]); }).join('<br>');
   }
 
   function renderHealth() {
-    var ensure = state.health
-      ? Promise.resolve(state.health)
-      : getJSON('data/health.json').then(function (payload) { state.health = payload; return payload; });
-
-    return ensure.then(function (health) {
-      var feeds = health.feeds || [];
-      var runs = health.runs || [];
-      var alerts = health.alerts || [];
-
-      var html = '<section class="page-head">' +
-        '<div>' +
-          '<h2 class="page-title">系统健康状态</h2>' +
-          '<p class="page-desc">各 RSS 源抓取成功率与最近运行记录。' + esc(health.alert_rule || '') + '。</p>' +
-        '</div>' +
-        '</section>';
-
-      if (alerts.length) {
-        html += '<div class="banner banner-alert"><span class="banner-icon">⛔</span><div><strong>抓取告警：</strong>' +
+    var content = $('health-content');
+    if (!content) return;
+    var health = state.health;
+    if (!health) {
+      content.innerHTML = '<div class="cosmic-glass glass-empty">暂无健康数据。</div>';
+      return;
+    }
+    var alerts = health.alerts || [];
+    var banner = alerts.length
+      ? '<div class="health-banner alert"><span class="banner-icon">⛔</span><div><strong>抓取告警：</strong>' +
           alerts.map(function (name) { return esc(name); }).join('、') +
-          ' 已连续 3 天及以上抓取失败，请检查源地址或在 config/feeds.yaml 中停用。</div></div>';
-      } else {
-        html += '<div class="banner banner-ok"><span class="banner-icon">✓</span><div>当前没有连续 3 天及以上失败的源。</div></div>';
-      }
+          ' 已连续 3 天及以上抓取失败，请检查源地址或在 config/feeds.yaml 中停用。</div></div>'
+      : '<div class="health-banner"><span class="banner-icon">✓</span><div>当前没有连续 3 天及以上失败的源。' + esc(health.alert_rule || '') + '</div></div>';
 
-      var sampleDays = feeds.length ? feeds[0].sample_days : 0;
-      html += '<section class="panel"><h3 class="panel-title">数据源状态（近 ' + esc(sampleDays) + ' 天有记录）</h3><div class="feed-grid">';
+    var feeds = (health.feeds || []).map(function (feed) {
+      var todayText = feed.today_ok === true ? '✓ 今日正常' : (feed.today_ok === false ? '✕ 今日失败' : '· 今日无记录');
+      var statusClass = feed.today_ok === true ? 'ok' : (feed.today_ok === false ? 'fail' : 'none');
+      var dots = (feed.history || []).map(function (item) {
+        var dotClass = item.ok === true ? 'ok' : (item.ok === false ? 'fail' : 'none');
+        var label = item.ok === true ? '成功' : (item.ok === false ? '失败' : '无记录');
+        return '<span class="dot ' + dotClass + '" title="' + esc(item.date + ' ' + label + (item.error ? '：' + item.error : '')) + '"></span>';
+      }).join('');
+      return '<article class="cosmic-glass feed-card' + (feed.alert ? ' feed-alert' : '') + '">' +
+        '<div class="feed-head"><div><h4 class="feed-name">' + esc(feed.name) + '</h4><span class="feed-url">' + esc(feed.url) + '</span></div>' +
+          '<span class="status-pill ' + statusClass + '">' + todayText + '</span></div>' +
+        '<div class="feed-metrics">' +
+          '<div><span class="metric-label">近 ' + esc(feed.sample_days) + ' 天成功率</span><span class="metric-value">' +
+            (feed.success_rate == null ? '—' : esc(feed.success_rate) + '%') + '</span></div>' +
+          '<div><span class="metric-label">连续失败</span><span class="metric-value' + (feed.alert ? ' metric-alert' : '') + '">' +
+            esc(feed.consecutive_failures) + ' 天' + (feed.alert ? ' ⛔' : '') + '</span></div>' +
+        '</div>' +
+        '<div class="dots">' + dots + '</div>' +
+        (feed.today_error ? '<p class="feed-error">' + esc(feed.today_error) + '</p>' : '') +
+        '</article>';
+    }).join('');
 
-      feeds.forEach(function (feed) {
-        var todayText = feed.today_ok === true ? '✓ 今日正常' : (feed.today_ok === false ? '✕ 今日失败' : '· 今日无记录');
-        var statusClass = feed.today_ok === true ? 'status-ok' : (feed.today_ok === false ? 'status-fail' : 'status-none');
-        var dots = (feed.history || []).map(function (h) {
-          var okCls = h.ok === true ? 'dot-ok' : (h.ok === false ? 'dot-fail' : 'dot-none');
-          var label = h.ok === true ? '成功' : (h.ok === false ? '失败' : '无记录');
-          var titleText = h.date + ' ' + label + (h.error ? '：' + h.error : '');
-          return '<span class="dot ' + okCls + '" title="' + esc(titleText) + '" aria-label="' + esc(titleText) + '"></span>';
-        }).join('');
-
-        html += '<article class="feed-card' + (feed.alert ? ' feed-alert' : '') + '">' +
-          '<div class="feed-head">' +
-            '<div><h4 class="feed-name">' + esc(feed.name) + '</h4><span class="muted small">' + esc(feed.url) + '</span></div>' +
-            '<span class="status-pill ' + statusClass + '">' + todayText + '</span>' +
-          '</div>' +
-          '<div class="feed-metrics">' +
-            '<div><span class="metric-label">近 ' + esc(feed.sample_days) + ' 天成功率</span>' +
-              '<span class="metric-value">' + (feed.success_rate == null ? '—' : esc(feed.success_rate) + '%') + '</span></div>' +
-            '<div><span class="metric-label">连续失败</span>' +
-              '<span class="metric-value' + (feed.alert ? ' metric-alert' : '') + '">' + esc(feed.consecutive_failures) + ' 天' + (feed.alert ? ' ⛔' : '') + '</span></div>' +
-          '</div>' +
-          '<div class="dots">' + (dots || '<span class="muted small">暂无抓取记录</span>') + '</div>' +
-          (feed.today_error ? '<p class="feed-error">' + esc(feed.today_error) + '</p>' : '') +
-          '</article>';
-      });
-
-      html += '</div></section>';
-
-      html += '<section class="panel"><h3 class="panel-title">最近运行记录</h3>';
-      if (!runs.length) {
-        html += '<p class="empty-inline">暂无运行记录。</p>';
-      } else {
-        html += '<div class="table-wrap"><table class="table">' +
-          '<thead><tr><th>日期</th><th>源成功</th><th>抓取条目</th><th>窗内</th><th>事件簇</th><th>入选</th><th>写入</th><th>LLM</th><th>推送</th></tr></thead><tbody>' +
+    var runs = health.runs || [];
+    var runsHTML = runs.length
+      ? '<div class="table-wrap"><table class="data-table">' +
+          '<thead><tr><th>日期</th><th>源成功</th><th>抓取</th><th>窗内</th><th>事件簇</th><th>入选</th><th>写入</th><th>LLM</th><th>推送</th></tr></thead><tbody>' +
           runs.map(function (run) {
-            var llm = run.llm
-              ? esc(run.llm.provider) + '/' + esc(run.llm.model) + (run.llm.degraded ? ' <span class="degraded-badge">降级</span>' : '')
-              : '—';
+            var llm = run.llm ? esc(run.llm.provider) + '/' + esc(run.llm.model) + (run.llm.degraded ? '（降级）' : '') : '—';
             return '<tr>' +
               '<td>' + esc(run.date) + '</td>' +
               '<td>' + esc(run.feeds_ok != null ? run.feeds_ok : '—') + '/' + esc(run.feeds_total != null ? run.feeds_total : '—') + '</td>' +
@@ -564,149 +491,331 @@
               '<td>' + esc(run.items_selected != null ? run.items_selected : '—') + '</td>' +
               '<td>' + esc(run.items_written != null ? run.items_written : '—') + '</td>' +
               '<td>' + llm + '</td>' +
-              '<td class="push-cell">' + formatPushCell(run.push) + '</td>' +
+              '<td class="wrap">' + formatPushCell(run.push) + '</td>' +
               '</tr>';
           }).join('') +
-          '</tbody></table></div>';
+        '</tbody></table></div>'
+      : '<p class="radar-empty">暂无运行记录。</p>';
+
+    content.innerHTML = banner +
+      '<div class="feed-grid">' + feeds + '</div>' +
+      '<div class="cosmic-glass runs-panel"><div class="eyebrow">RECENT RUNS · 最近运行记录</div>' + runsHTML + '</div>';
+  }
+
+  /* ---------- 阅读抽屉 ---------- */
+
+  function findSignal(signalId, date) {
+    var candidatesDates = date ? [date] : (state.index.dates || []);
+    for (var i = 0; i < candidatesDates.length; i++) {
+      var records = state.daily[candidatesDates[i]] || [];
+      for (var j = 0; j < records.length; j++) {
+        if (records[j].id === signalId) return records[j];
       }
-      html += '</section>';
-      return html;
+    }
+    return null;
+  }
+
+  function openDrawer(signalId, date) {
+    var record = findSignal(signalId, date);
+    if (!record) return;
+    state.currentSignal = record;
+    var track = trackOf(record);
+    var meta = $('drawer-meta');
+    if (meta) meta.textContent = '#' + pad2(record.rank || '') + ' / ' + track.label + ' · ' + track.code + ' · ' + fmtDateDot(record.date || date || state.date);
+
+    var risk = record.risk || '';
+    var inferred = risk.indexOf('[模型推断，未验证]') === 0;
+    var riskTag = inferred ? '[模型推断，未验证]' : '见报道簇';
+    var riskBody = inferred ? risk.replace(/^\[模型推断，未验证\]\s*/, '') : risk;
+    var sources = (record.links || []).map(function (link) {
+      return '<a class="source-link" href="' + esc(link.url) + '" target="_blank" rel="noopener noreferrer">' +
+        '<span class="source-title">' + esc(link.title) + '</span>' +
+        '<span class="source-tag' + (link.relation === '反方' ? ' oppose' : '') + '">' + esc(link.relation || '原始') +
+          (link.source ? ' · ' + esc(link.source) : '') + '</span></a>';
+    }).join('');
+
+    var body = $('drawer-body');
+    if (!body) return;
+    body.innerHTML =
+      '<h2 class="drawer-title">' + esc(record.headline || record.original_title) + '</h2>' +
+      '<div class="drawer-entities">' + entityTagsHTML(record) + (record.wildcard ? '<span class="wildcard-chip">🛸 奇点信号</span>' : '') + '</div>' +
+      (record.trend ? '<div class="clue-box"><div class="section-label">线索追踪 · LEDGER UPDATE</div><p>' + esc(record.trend) + '</p></div>' : '') +
+      '<div class="drawer-section"><div class="section-label">核心事实 · CORE FACT</div><p class="drawer-text">' + esc(record.fact) + '</p></div>' +
+      (record.insight ? '<div class="drawer-section"><div class="section-label">价值与趋势解读 · STRATEGIC IMPACT</div><p class="drawer-text">' + esc(record.insight) + '</p></div>' : '') +
+      (risk ? '<div class="risk-box"><div class="risk-box-head"><span class="label">反方 / 风险视角 · COUNTER-VIEW</span>' +
+        '<span class="tag">' + esc(riskTag) + '</span></div><p>' + esc(riskBody) + '</p></div>' : '') +
+      (record.concept ? '<div class="concept-box"><div class="section-label">大白话概念卡 · CONCEPT</div><p>' + esc(record.concept) + '</p></div>' : '') +
+      (sources ? '<div class="drawer-section"><div class="section-label">相关报道簇 · SOURCE CLUSTER</div><div class="source-list">' + sources + '</div></div>' : '') +
+      '<div class="drawer-section"><div class="section-label">SOURCE · 信源</div><p class="drawer-text">' +
+        esc((record.source && record.source.name) || '—') + ' · ' + esc(fmtDateDot(record.date || '')) +
+        (record.source && record.source.lang ? ' · ' + esc(record.source.lang) : '') + '</p></div>';
+
+    var drawer = $('reading-drawer');
+    if (drawer) drawer.classList.remove('hidden');
+    document.body.classList.add('no-scroll');
+  }
+
+  function closeDrawer() {
+    var drawer = $('reading-drawer');
+    if (drawer) drawer.classList.add('hidden');
+    var searchOpen = $('search-modal') && !$('search-modal').classList.contains('hidden');
+    if (!searchOpen) document.body.classList.remove('no-scroll');
+    if ((window.location.hash || '').indexOf('#today/') === 0) {
+      try { window.history.replaceState(null, '', '#daily-brief'); } catch (err) { /* ignore */ }
+    }
+    state.currentSignal = null;
+  }
+
+  /* ---------- 全局搜索 ---------- */
+
+  function openSearch() {
+    var modal = $('search-modal');
+    var input = $('global-search-input');
+    if (!modal) return;
+    modal.classList.remove('hidden');
+    document.body.classList.add('no-scroll');
+    ensureAllDaily().then(function () {
+      if (input) input.value = '';
+      renderSearchResults();
+      if (input) setTimeout(function () { input.focus(); }, 40);
+    }).catch(function () {
+      if (input) input.value = '';
+      renderSearchResults();
     });
   }
 
-  /* ---------- 标签页切换 ---------- */
+  function closeSearch() {
+    var modal = $('search-modal');
+    if (modal) modal.classList.add('hidden');
+    var drawerOpen = $('reading-drawer') && !$('reading-drawer').classList.contains('hidden');
+    if (!drawerOpen) document.body.classList.remove('no-scroll');
+  }
+
+  function renderSearchResults() {
+    var input = $('global-search-input');
+    var box = $('search-results');
+    if (!box) return;
+    var query = (input ? input.value : '').trim().toLowerCase();
+    var items = allSignals().filter(function (record) {
+      if (!query) return true;
+      var haystack = [
+        record.headline, record.fact, record.insight, record.risk, record.concept,
+        (record.entities || []).join(' '), (record.fields || []).join(' '), record.original_title || ''
+      ].join(' ').toLowerCase();
+      return haystack.indexOf(query) !== -1;
+    });
+    if (!items.length) {
+      box.innerHTML = '<div class="search-empty">未找到匹配「' + esc(query) + '」的情报或实体。</div>';
+      return;
+    }
+    box.innerHTML = items.slice(0, 40).map(function (record) {
+      var track = trackOf(record);
+      return '<button type="button" class="search-result" data-search-result="' + esc(record.id) + '" data-search-date="' + esc(record.date) + '">' +
+        '<div class="search-result-meta">' + esc(fmtDateDot(record.date)) + ' · ' + esc(track.label) + ' · ' + esc((record.entities || []).join(' / ')) + '</div>' +
+        '<div class="search-result-title">' + esc(record.headline || record.original_title) + '</div>' +
+        '</button>';
+    }).join('');
+  }
+
+  /* ---------- 深链（推送直达：#today/YYYY-MM-DD/<signalId>） ---------- */
 
   function parseHash() {
     var raw = (window.location.hash || '').replace(/^#/, '');
-    var parts = raw.split('/').filter(Boolean).map(function (part) {
-      try {
-        return decodeURIComponent(part);
-      } catch (err) {
-        return part;
-      }
-    });
-    var tab = parts[0] && renderers && renderers[parts[0]] ? parts[0] : 'today';
-    var datePart = parts[1] && /^\d{4}-\d{2}-\d{2}$/.test(parts[1]) ? parts[1] : null;
-    var signalPart = parts[2] ? parts[2] : null;
-    return { tab: tab, date: datePart, signal: signalPart };
-  }
-
-  function currentTabFromHash() {
-    return parseHash().tab;
-  }
-
-  function bindTab(tab) {
-    if (tab === 'today') {
-      var dateSelect = document.getElementById('date-select');
-      if (dateSelect) {
-        dateSelect.addEventListener('change', function (event) {
-          state.focusSignal = null;
-          showTab('today', { date: event.target.value });
-        });
-      }
-      if (state.focusSignal) {
-        var focusEl = document.getElementById('sig-' + state.focusSignal);
-        if (focusEl) {
-          window.requestAnimationFrame(function () {
-            focusEl.scrollIntoView({ block: 'start' });
-          });
-        }
-      }
-    } else if (tab === 'entities') {
-      var input = document.getElementById('entity-search');
-      if (input) {
-        input.addEventListener('input', function () {
-          state.entityQuery = input.value.trim();
-          renderEntityList();
-        });
-      }
-      renderEntityList();
-    } else if (tab === 'weekly') {
-      var weekSelect = document.getElementById('week-select');
-      if (weekSelect) {
-        weekSelect.addEventListener('change', function (event) {
-          showTab('weekly', { week: event.target.value });
-        });
-      }
+    try { raw = decodeURIComponent(raw); } catch (err) { /* ignore */ }
+    var parts = raw.split('/').filter(Boolean);
+    if (parts[0] === 'today') {
+      return {
+        section: 'daily-brief',
+        date: /^\d{4}-\d{2}-\d{2}$/.test(parts[1] || '') ? parts[1] : null,
+        signalId: parts[2] || null
+      };
     }
+    return { section: parts[0] || null, date: null, signalId: null };
   }
 
-  function showTab(tab, opts) {
-    if (!renderers[tab]) tab = 'today';
-    state.tab = tab;
-    if (opts && opts.date) state.date = opts.date;
-    if (opts && opts.week) state.week = opts.week;
-
-    Array.prototype.forEach.call(tabsEl.querySelectorAll('.tab'), function (btn) {
-      var active = btn.getAttribute('data-tab') === tab;
-      btn.classList.toggle('is-active', active);
-      btn.setAttribute('aria-selected', active ? 'true' : 'false');
-    });
-
-    var seq = ++renderSeq;
-    app.innerHTML = '<div class="loading">正在加载…</div>';
-    Promise.resolve()
-      .then(function () { return renderers[tab](); })
-      .then(function (html) {
-        if (seq !== renderSeq) return;
-        app.innerHTML = html;
-        bindTab(tab);
-      })
-      .catch(function (err) {
-        if (seq !== renderSeq) return;
-        app.innerHTML = errorState(err && err.message ? err.message : String(err));
-      });
-  }
-
-  /* ---------- 事件绑定与初始化 ---------- */
-
-  app.addEventListener('click', function (event) {
-    var target = event.target && event.target.closest ? event.target.closest('[data-entity]') : null;
-    if (!target) return;
-    var name = target.getAttribute('data-entity');
-    if (name) selectEntity(name);
-  });
-
-  tabsEl.addEventListener('click', function (event) {
-    var btn = event.target && event.target.closest ? event.target.closest('.tab') : null;
-    if (!btn) return;
-    var tab = btn.getAttribute('data-tab');
-    if (window.location.hash === '#' + tab) {
-      if (state.tab !== tab) showTab(tab);
-    } else {
-      window.location.hash = tab;
-    }
-  });
-
-  window.addEventListener('hashchange', function () {
+  function handleDeepLink() {
     var target = parseHash();
-    state.focusSignal = target.signal;
-    if (state.tab !== target.tab || target.signal || target.date) {
-      showTab(target.tab, { date: target.date || undefined });
+    if (target.section !== 'daily-brief') return;
+    if (!target.signalId) {
+      var brief = $('daily-brief');
+      if (brief) brief.scrollIntoView({ block: 'start' });
+      return;
     }
-  });
+    var date = target.date && state.index.dates.indexOf(target.date) !== -1 ? target.date : state.index.latest;
+    loadDaily(date).then(function () {
+      state.date = date;
+      renderDaily();
+      openDrawer(target.signalId, date);
+    }).catch(function () { /* ignore */ });
+  }
 
-  renderers = { today: renderToday, entities: renderEntities, weekly: renderWeekly, health: renderHealth };
+  /* ---------- 背景滚动渐进模糊 ---------- */
+
+  function initBackground() {
+    var img = $('bg-image');
+    var fallback = $('bg-fallback');
+    if (img) {
+      img.addEventListener('error', function () {
+        img.style.display = 'none';
+        if (fallback) fallback.classList.remove('hidden');
+      });
+    }
+    var ticking = false;
+    function applyScroll() {
+      var p = Math.min(Math.max(window.scrollY / (window.innerHeight * 0.85), 0), 1);
+      var active = img && img.style.display !== 'none' ? img : fallback;
+      if (active) {
+        active.style.filter = 'blur(' + (p * 16).toFixed(2) + 'px) brightness(' + (1 - p * 0.25).toFixed(3) + ')';
+        active.style.transform = 'scale(' + (1 + p * 0.06).toFixed(4) + ')';
+      }
+      var nav = $('top-nav');
+      if (nav) nav.classList.toggle('scrolled', window.scrollY > 24);
+      ticking = false;
+    }
+    window.addEventListener('scroll', function () {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(applyScroll);
+      }
+    }, { passive: true });
+    applyScroll();
+  }
+
+  /* ---------- 事件绑定 ---------- */
+
+  function bindEvents() {
+    document.addEventListener('click', function (event) {
+      var target = event.target;
+      if (!target || !target.closest) return;
+      var openSignal = target.closest('[data-open-signal]');
+      if (openSignal) {
+        openDrawer(openSignal.getAttribute('data-open-signal'), openSignal.getAttribute('data-date'));
+        return;
+      }
+      var trackBtn = target.closest('[data-track]');
+      if (trackBtn) {
+        state.track = trackBtn.getAttribute('data-track');
+        renderDaily();
+        return;
+      }
+      var entityTab = target.closest('[data-entity-tab]');
+      if (entityTab) {
+        state.activeEntity = entityTab.getAttribute('data-entity-tab');
+        renderEntityTabs();
+        return;
+      }
+      var entityJump = target.closest('[data-entity-jump]');
+      if (entityJump) {
+        state.activeEntity = entityJump.getAttribute('data-entity-jump');
+        state.entityQuery = '';
+        var entityInput = $('entity-search');
+        if (entityInput) entityInput.value = '';
+        renderEntityTabs();
+        var ledger = $('entity-ledger');
+        if (ledger) ledger.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        return;
+      }
+      var searchResult = target.closest('[data-search-result]');
+      if (searchResult) {
+        var signalId = searchResult.getAttribute('data-search-result');
+        var signalDate = searchResult.getAttribute('data-search-date');
+        closeSearch();
+        openDrawer(signalId, signalDate);
+        return;
+      }
+      if (target.closest('[data-close-drawer]')) { closeDrawer(); return; }
+      if (target.closest('[data-close-search]')) { closeSearch(); return; }
+      if (target.closest('[data-open-search]')) { openSearch(); return; }
+    });
+
+    var dateSelect = $('date-select');
+    if (dateSelect) {
+      dateSelect.addEventListener('change', function () {
+        state.date = dateSelect.value;
+        loadDaily(state.date).then(function () { renderDaily(); });
+      });
+    }
+    var entitySearch = $('entity-search');
+    if (entitySearch) {
+      entitySearch.addEventListener('input', function () {
+        state.entityQuery = entitySearch.value.trim();
+        renderEntityTabs();
+      });
+    }
+    var weekSelect = $('week-select');
+    if (weekSelect) {
+      weekSelect.addEventListener('change', function () {
+        state.activeWeek = weekSelect.value;
+        renderWeekly();
+      });
+    }
+    var searchInput = $('global-search-input');
+    if (searchInput) searchInput.addEventListener('input', renderSearchResults);
+
+    window.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') {
+        closeSearch();
+        closeDrawer();
+      } else if (event.key === '/' && document.activeElement && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA') {
+        event.preventDefault();
+        openSearch();
+      }
+    });
+
+    window.addEventListener('hashchange', handleDeepLink);
+  }
+
+  /* ---------- 初始化 ---------- */
 
   function init() {
+    bindEvents();
+    initBackground();
     getJSON('data/index.json').then(function (index) {
       state.index = index;
-      var titleEl = document.getElementById('site-title');
-      if (titleEl && index.site_title) titleEl.textContent = index.site_title;
-      var timeEl = document.getElementById('build-time');
-      if (timeEl) timeEl.textContent = '更新于 ' + fmtDateTime(index.generated_at);
-      var target = parseHash();
-      state.focusSignal = target.signal;
-      return showTab(target.tab, { date: target.date || undefined });
+      state.dates = index.dates || [];
+      state.date = index.latest || state.dates[0] || null;
+      var latest = state.date;
+      var weekPromise = getJSON('data/weekly/index.json').then(function (payload) {
+        state.weeklyIndex = payload;
+        var weeks = (payload && payload.weeks) || [];
+        state.activeWeek = weeks.length ? weeks[0].week : null;
+        if (state.activeWeek) return loadWeek(state.activeWeek);
+      }).catch(function () { state.weeklyIndex = { weeks: [] }; });
+      var entitiesPromise = getJSON('data/entities.json').then(function (payload) {
+        state.entities = payload;
+      }).catch(function () { state.entities = { entities: [] }; });
+      var healthPromise = getJSON('data/health.json').then(function (payload) {
+        state.health = payload;
+      }).catch(function () { state.health = null; });
+
+      return Promise.all([
+        latest ? loadDaily(latest) : Promise.resolve([]),
+        entitiesPromise,
+        weekPromise,
+        healthPromise
+      ]).then(function () {
+        renderHero();
+        renderDaily();
+        renderEntityTabs();
+        renderWeekly();
+        renderHealth();
+        handleDeepLink();
+      });
     }).catch(function (err) {
-      app.innerHTML = errorState(err && err.message ? err.message : String(err));
+      var desc = $('hero-desc');
+      if (desc) desc.textContent = '数据加载失败：' + (err && err.message ? err.message : err);
+      var leadSlot = $('lead-story-slot');
+      if (leadSlot) {
+        leadSlot.innerHTML = '<div class="fatal-error">无法加载情报数据：' + esc(err && err.message ? err.message : err) +
+          '<br />请确认已运行 python -m src.main 与 python -m src.site build，并通过 HTTP 服务器访问（本地预览：python -m src.site serve）。</div>';
+      }
     });
   }
 
-  // PWA：支持「添加到主屏幕」后离线/全屏启动（仅 https 或 localhost 生效，本地预览 127.0.0.1 也可）
+  // PWA：添加到主屏幕后可全屏启动、离线翻看已读数据
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function () {
-      navigator.serviceWorker.register('sw.js').catch(function () { /* 注册失败不影响页面使用 */ });
+      navigator.serviceWorker.register('sw.js').catch(function () { /* 注册失败不影响页面 */ });
     });
   }
 

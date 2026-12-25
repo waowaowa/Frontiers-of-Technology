@@ -203,13 +203,15 @@ def recent_history(
 
 
 def update_ledger(ledger: dict[str, Any], records: list[dict[str, Any]]) -> dict[str, Any]:
-    """把当日记录合入实体账本；同日重跑按 signal_id 去重，保证幂等。"""
+    """把当日记录合入实体账本：以本次运行结果替换这些日期（date）的全部历史记录，保证同日重跑幂等且无残留。"""
     entities = ledger.setdefault("entities", {})
-    signal_ids = {record["id"] for record in records}
-    if signal_ids:
+    affected_dates = {str(record.get("date") or "") for record in records}
+    affected_dates.discard("")
+    # 先移除这些日期的旧历史（上次同日运行留下的旧 signal_id 不应残留）
+    if affected_dates:
         for entity in entities.values():
             entity["history"] = [
-                entry for entry in (entity.get("history") or []) if entry.get("signal_id") not in signal_ids
+                entry for entry in (entity.get("history") or []) if str(entry.get("date", "")) not in affected_dates
             ]
 
     for record in records:

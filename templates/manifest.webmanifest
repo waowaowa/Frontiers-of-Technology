@@ -1,14 +1,14 @@
 {
-  "name": "前沿科技情报台",
+  "name": "HORIZON INTEL · 前沿科技情报台",
   "short_name": "情报台",
-  "description": "个人维护的全球前沿科技与跨界情报：每日速览、实体时间线、每周复盘、系统健康。",
+  "description": "个人维护的全球前沿科技与跨界情报：每日速览、实体账本、每周复盘、系统健康。",
   "lang": "zh-CN",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#0e1116",
-  "theme_color": "#161a21",
+  "background_color": "#030406",
+  "theme_color": "#030406",
   "icons": [
     {
       "src": "assets/icon-192.png",

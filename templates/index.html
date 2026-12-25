@@ -3,49 +3,169 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="color-scheme" content="light dark" />
-  <meta name="description" content="个人维护的全球前沿科技与跨界情报后台：每日速览、实体时间线、每周复盘、系统健康。" />
-  <meta name="theme-color" content="#161a21" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="description" content="HORIZON INTEL · 前沿科技情报台：每日速览、实体账本、每周复盘、系统健康。" />
+  <meta name="theme-color" content="#030406" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="情报台" />
-  <title>前沿科技情报台</title>
+  <title>HORIZON INTEL · 前沿科技情报台</title>
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="icon" type="image/png" href="assets/icon-192.png" />
   <link rel="apple-touch-icon" href="assets/icon-192.png" />
   <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <div class="brand">
-        <span class="brand-mark" aria-hidden="true">◈</span>
-        <div class="brand-text">
-          <h1 id="site-title">前沿科技情报台</h1>
-          <p class="brand-sub">全球前沿科技与跨界情报 · 每日自动抓取 / 聚类 / 摘要</p>
-        </div>
-      </div>
-      <nav class="tabs" id="tabs" role="tablist" aria-label="主导航">
-        <button type="button" class="tab is-active" role="tab" data-tab="today" aria-selected="true">今日速览</button>
-        <button type="button" class="tab" role="tab" data-tab="entities" aria-selected="false">实体时间线</button>
-        <button type="button" class="tab" role="tab" data-tab="weekly" aria-selected="false">每周复盘</button>
-        <button type="button" class="tab" role="tab" data-tab="health" aria-selected="false">系统健康</button>
+
+  <!-- 固定全屏背景：用户自己的黑洞图片，随滚动渐进模糊 -->
+  <div id="bg-stage" aria-hidden="true">
+    <img id="bg-image" src="assets/bg.jpg" alt="" />
+    <div id="bg-fallback" class="hidden"></div>
+    <div class="hero-readability"></div>
+  </div>
+
+  <!-- 顶部导航 -->
+  <header id="top-nav" class="top-nav-bar">
+    <div class="nav-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-dot"></span>
+        <span class="brand-en font-display">HORIZON INTEL</span>
+        <span class="brand-cn">前沿科技情报台</span>
+      </a>
+      <nav class="nav-links" aria-label="页面导航">
+        <a href="#daily-brief">DAILY BRIEF <span>今日速览</span></a>
+        <a href="#entity-ledger">ENTITY LEDGER <span>实体账本</span></a>
+        <a href="#weekly-digest">WEEKLY DIGEST <span>每周复盘</span></a>
+        <a href="#health-status">SYSTEM HEALTH <span>系统健康</span></a>
       </nav>
-      <div class="build-time" id="build-time"></div>
+      <div class="nav-right">
+        <span class="nav-date" id="nav-date"></span>
+        <button type="button" class="nav-search-btn" data-open-search>SEARCH</button>
+      </div>
     </div>
   </header>
 
-  <main id="app" class="container">
-    <div class="loading">正在加载数据…</div>
+  <!-- SECTION 00 · HERO -->
+  <section id="hero" class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <h1 class="hero-title poster-shadow">
+          <span class="hero-line font-display">THE</span>
+          <span class="hero-line font-display">HORIZON</span>
+          <span class="hero-line font-display">INTEL</span>
+          <span class="hero-cn">前沿科技</span>
+          <span class="hero-cn">情报台</span>
+        </h1>
+        <div class="hero-meta poster-shadow">
+          <div class="hero-issue" id="hero-issue">LOADING…</div>
+          <p class="hero-desc" id="hero-desc">正在加载今日情报…</p>
+          <div class="hero-cta-row">
+            <a href="#daily-brief" class="editorial-underline" id="hero-cta">开始探索今日情报 →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-strip">
+      <div class="hero-strip-inner">
+        <div class="hero-live">
+          <span class="live-dot"></span>
+          <span class="hero-live-strong">LIVE UPDATED</span>
+          <span class="hero-live-sep">·</span>
+          <span id="hero-stats">今日情报自动抓取中…</span>
+        </div>
+        <a href="#daily-brief" class="hero-scroll">↓ 向下滑动浏览今日完整情报 · SCROLL DOWN</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- SECTION 01 · 今日速览 -->
+    <section id="daily-brief" class="section">
+      <div class="section-head">
+        <div class="poster-shadow">
+          <div class="eyebrow">SECTION 01 · DAILY BRIEFING</div>
+          <h2 class="section-title">今日速览</h2>
+        </div>
+        <div class="section-tools">
+          <label class="day-picker">日期 <select id="date-select" aria-label="选择日期"></select></label>
+          <div id="track-filters" class="track-filters" role="tablist" aria-label="按轨道筛选"></div>
+        </div>
+      </div>
+      <div id="lead-story-slot"></div>
+      <div id="stories-grid" class="stories-grid"></div>
+    </section>
+
+    <!-- SECTION 02 · 实体账本 -->
+    <section id="entity-ledger" class="section">
+      <div class="section-head">
+        <div class="poster-shadow">
+          <div class="eyebrow">SECTION 02 · ENTITY LEDGER</div>
+          <h2 class="section-title">实体账本</h2>
+        </div>
+        <div class="section-tools">
+          <input id="entity-search" class="glass-input" type="search" placeholder="搜索实体 / 别名…" autocomplete="off" aria-label="搜索实体" />
+        </div>
+      </div>
+      <div id="entity-tabs" class="entity-tabs"></div>
+      <div id="entity-timeline-list" class="entity-timeline"></div>
+    </section>
+
+    <!-- SECTION 03 · 每周复盘与新源审批 -->
+    <section id="weekly-digest" class="section">
+      <div class="section-head">
+        <div class="poster-shadow">
+          <div class="eyebrow">SECTION 03 · WEEKLY DIGEST</div>
+          <h2 class="section-title">每周复盘与新源审批</h2>
+        </div>
+        <div class="section-tools">
+          <label class="day-picker">周次 <select id="week-select" aria-label="选择周"></select></label>
+        </div>
+      </div>
+      <div id="weekly-content"></div>
+    </section>
+
+    <!-- SECTION 04 · 系统健康 -->
+    <section id="health-status" class="section">
+      <div class="section-head">
+        <div class="poster-shadow">
+          <div class="eyebrow">SECTION 04 · SYSTEM HEALTH</div>
+          <h2 class="section-title">系统健康</h2>
+        </div>
+      </div>
+      <div id="health-content"></div>
+    </section>
+
+    <footer class="site-footer">
+      <div>HORIZON INTEL · 前沿科技情报台 · JSONL 实体账本驱动</div>
+      <div id="footer-meta"></div>
+    </footer>
   </main>
 
-  <footer class="footer">
-    <div class="footer-inner">
-      <span>静态站点 · 由每日流水线自动生成 · 数据源见 <code>config/feeds.yaml</code></span>
-      <span>构建于 {{BUILD_TIME}}</span>
-    </div>
-  </footer>
+  <!-- 右侧阅读抽屉 -->
+  <div id="reading-drawer" class="drawer hidden" role="dialog" aria-modal="true" aria-label="情报详情">
+    <div class="drawer-backdrop" data-close-drawer></div>
+    <aside class="drawer-panel">
+      <div class="drawer-head">
+        <span id="drawer-meta" class="drawer-meta"></span>
+        <button type="button" class="drawer-close" data-close-drawer>关闭 [ESC]</button>
+      </div>
+      <div id="drawer-body" class="drawer-body"></div>
+    </aside>
+  </div>
 
+  <!-- 全局搜索 -->
+  <div id="search-modal" class="search-modal hidden" role="dialog" aria-modal="true" aria-label="全局搜索">
+    <div class="search-backdrop" data-close-search></div>
+    <div class="search-panel">
+      <div class="search-input-row">
+        <input id="global-search-input" type="text" placeholder="搜索全部情报、实体、概念或关键词（按 / 快捷呼出）…" autocomplete="off" />
+        <button type="button" class="search-close" data-close-search>ESC</button>
+      </div>
+      <div id="search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <noscript><div class="noscript">需要启用 JavaScript 才能查看情报数据。</div></noscript>
   <script src="assets/app.js"></script>
 </body>
 </html>

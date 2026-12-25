@@ -323,30 +323,16 @@ def build_records(
 
 
 def save_jsonl(date_str: str, records: list[dict[str, Any]]) -> Path:
-    """按日分片落盘 data/YYYY-MM-DD.jsonl；同日重跑按 id 合并（新结果覆盖旧结果）。"""
+    """按日分片落盘 data/YYYY-MM-DD.jsonl：以本次运行为准整体覆盖（同日重跑 = 最新一次运行胜出）。
+
+    说明：每次运行都会从过去 24h 重新聚类、重选 Top N，若改为按 id 合并会把上一次运行的旧记录/旧排名
+    残留在当日文件里（重复信号、rank 冲突）；因此同一天重跑直接替换当日文件，保证日报与站点只反映最新一轮结果。
+    """
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     path = DATA_DIR / f"{date_str}.jsonl"
-
-    existing: dict[str, dict[str, Any]] = {}
-    if path.exists():
-        for line_no, line in enumerate(path.read_text(encoding="utf-8").splitlines(), start=1):
-            line = line.strip()
-            if not line:
-                continue
-            try:
-                record = json.loads(line)
-            except json.JSONDecodeError:
-                logger.warning("忽略 %s 第 %d 行无法解析的内容", path.name, line_no)
-                continue
-            if isinstance(record, dict) and record.get("id"):
-                existing[record["id"]] = record
-
-    new_ids = {record["id"] for record in records}
-    ordered = list(records) + [record for rid, record in existing.items() if rid not in new_ids]
-
     tmp_path = path.with_suffix(".jsonl.tmp")
     tmp_path.write_text(
-        "\n".join(json.dumps(record, ensure_ascii=False) for record in ordered) + "\n",
+        "\n".join(json.dumps(record, ensure_ascii=False) for record in records) + "\n",
         encoding="utf-8",
     )
     os.replace(tmp_path, path)

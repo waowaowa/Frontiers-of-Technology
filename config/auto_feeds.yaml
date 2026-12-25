@@ -1,6 +1,6 @@
 # 由 src/radar.py 自动维护的探索源（自迭代）；人工可改 feeds.yaml 或把某条提升为正式源。
 version: 1
-updated_at: '2026-12-25T16:15:57+08:00'
+updated_at: '2026-12-25T17:13:11+08:00'
 feeds:
 - id: auto_gn_4b14b1
   name: 探索·古生物学·Google News
@@ -16,9 +16,9 @@ feeds:
   auto: true
   created_at: '2026-12-25'
   expires_at: '2027-01-08'
-- id: auto_gn_79982b
-  name: 探索·演化生物学·Google News
-  url: https://news.google.com/rss/search?q=%E6%BC%94%E5%8C%96%E7%94%9F%E7%89%A9%E5%AD%A6&hl=zh-CN&gl=CN&ceid=CN:zh-Hans
+- id: auto_gn_53cb4a
+  name: 探索·科普与传媒·Google News
+  url: https://news.google.com/rss/search?q=%E7%A7%91%E6%99%AE%E4%B8%8E%E4%BC%A0%E5%AA%92&hl=zh-CN&gl=CN&ceid=CN:zh-Hans
   track: B
   lang: zh
   weight: 0.8
@@ -26,13 +26,13 @@ feeds:
   type: rss
   enabled: true
   allow_empty: true
-  topic: 演化生物学
+  topic: 科普与传媒
   auto: true
   created_at: '2026-12-25'
   expires_at: '2027-01-08'
-- id: auto_gn_890705
-  name: 探索·科学传播·Google News
-  url: https://news.google.com/rss/search?q=%E7%A7%91%E5%AD%A6%E4%BC%A0%E6%92%AD&hl=zh-CN&gl=CN&ceid=CN:zh-Hans
+- id: auto_gn_a41622
+  name: 探索·软件开发·Google News
+  url: https://news.google.com/rss/search?q=%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91&hl=zh-CN&gl=CN&ceid=CN:zh-Hans
   track: B
   lang: zh
   weight: 0.8
@@ -40,49 +40,7 @@ feeds:
   type: rss
   enabled: true
   allow_empty: true
-  topic: 科学传播
-  auto: true
-  created_at: '2026-12-25'
-  expires_at: '2027-01-08'
-- id: auto_gn_0f4aae
-  name: 探索·智能制造·Google News
-  url: https://news.google.com/rss/search?q=%E6%99%BA%E8%83%BD%E5%88%B6%E9%80%A0&hl=zh-CN&gl=CN&ceid=CN:zh-Hans
-  track: B
-  lang: zh
-  weight: 0.8
-  kind: media
-  type: rss
-  enabled: true
-  allow_empty: true
-  topic: 智能制造
-  auto: true
-  created_at: '2026-12-25'
-  expires_at: '2027-01-08'
-- id: auto_gn_c473f5
-  name: 探索·神经科学·Google News
-  url: https://news.google.com/rss/search?q=%E7%A5%9E%E7%BB%8F%E7%A7%91%E5%AD%A6&hl=zh-CN&gl=CN&ceid=CN:zh-Hans
-  track: B
-  lang: zh
-  weight: 0.8
-  kind: media
-  type: rss
-  enabled: true
-  allow_empty: true
-  topic: 神经科学
-  auto: true
-  created_at: '2026-12-25'
-  expires_at: '2027-01-08'
-- id: auto_gn_7304cf
-  name: 探索·科普与纪录片·Google News
-  url: https://news.google.com/rss/search?q=%E7%A7%91%E6%99%AE%E4%B8%8E%E7%BA%AA%E5%BD%95%E7%89%87&hl=zh-CN&gl=CN&ceid=CN:zh-Hans
-  track: B
-  lang: zh
-  weight: 0.8
-  kind: media
-  type: rss
-  enabled: true
-  allow_empty: true
-  topic: 科普与纪录片
+  topic: 软件开发
   auto: true
   created_at: '2026-12-25'
   expires_at: '2027-01-08'
