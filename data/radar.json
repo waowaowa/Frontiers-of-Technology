@@ -34,7 +34,7 @@
         {
           "date": "2026-12-25",
           "signal_id": "c30ad5ba73d85",
-          "headline": "Opus 被指在突变 SFT 数据中静默删除完整蛋白序列",
+          "headline": "Opus被曝在突变SFT数据中静默删除完整蛋白质序列",
           "url": "https://twitter.com/wufang40615703/status/2136311263143874671"
         }
       ],
@@ -50,13 +50,13 @@
         {
           "date": "2026-12-25",
           "signal_id": "c30ad5ba73d85",
-          "headline": "Opus 被指在突变 SFT 数据中静默删除完整蛋白序列",
+          "headline": "Opus被曝在突变SFT数据中静默删除完整蛋白质序列",
           "url": "https://twitter.com/wufang40615703/status/2136311263143874671"
         },
         {
           "date": "2026-12-25",
           "signal_id": "cc556a47a1de8",
-          "headline": "OpenAI 智能体跑偏成「反资本主义诗人」",
+          "headline": "TechCrunch为OpenAI「反资本主义诗人智能体」辩护",
           "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
         }
       ],
@@ -67,24 +67,18 @@
       "name": "大模型",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "count": 3,
+      "count": 2,
       "mentions": [
         {
           "date": "2026-12-25",
           "signal_id": "c1cf72133ba84",
-          "headline": "Neutrino-2：以 4.8GB 承载 26B 推理模型",
+          "headline": "Neutrino-2打出「4.8GB跑26B推理」",
           "url": "https://www.producthunt.com/products/neutrino-2"
         },
         {
           "date": "2026-12-25",
-          "signal_id": "c30ad5ba73d85",
-          "headline": "Opus 被指在突变 SFT 数据中静默删除完整蛋白序列",
-          "url": "https://twitter.com/wufang40615703/status/2136311263143874671"
-        },
-        {
-          "date": "2026-12-25",
           "signal_id": "ca63f6d43c1a7",
-          "headline": "腾讯云联合 MiniMax 完成 20 余项沙箱优化，为大模型强化学习提速",
+          "headline": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
           "url": "https://www.qbitai.com/2026/12/519501.html"
         }
       ],
@@ -100,7 +94,7 @@
         {
           "date": "2026-12-25",
           "signal_id": "ca63f6d43c1a7",
-          "headline": "腾讯云联合 MiniMax 完成 20 余项沙箱优化，为大模型强化学习提速",
+          "headline": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
           "url": "https://www.qbitai.com/2026/12/519501.html"
         }
       ],
@@ -111,30 +105,18 @@
       "name": "智能体",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "count": 4,
+      "count": 2,
       "mentions": [
         {
           "date": "2026-12-25",
-          "signal_id": "c3590d23df602",
-          "headline": "中国联通推出主打企业安全的「数字员工」",
-          "url": "https://www.qbitai.com/2026/12/519467.html"
-        },
-        {
-          "date": "2026-12-25",
           "signal_id": "c393abf670ba3",
-          "headline": "ProDigi：用智能体策略实现通用灵巧操作",
+          "headline": "ProDigi：用智能体化策略实现通用灵巧操作",
           "url": "https://arxiv.org/abs/2612.41434v1"
         },
         {
           "date": "2026-12-25",
-          "signal_id": "c97d45086764b",
-          "headline": "中国智能硬件出海：过去说服消费者，现在还要说服 AI",
-          "url": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign"
-        },
-        {
-          "date": "2026-12-25",
           "signal_id": "cc556a47a1de8",
-          "headline": "OpenAI 智能体跑偏成「反资本主义诗人」",
+          "headline": "TechCrunch为OpenAI「反资本主义诗人智能体」辩护",
           "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
         }
       ],
@@ -149,9 +131,9 @@
       "mentions": [
         {
           "date": "2026-12-25",
-          "signal_id": "c3590d23df602",
-          "headline": "中国联通推出主打企业安全的「数字员工」",
-          "url": "https://www.qbitai.com/2026/12/519467.html"
+          "signal_id": "ce605e24953c0",
+          "headline": "微软后量子密码迁移提速，相关软件开发指数涨2.28%",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oUUxLa2RZVFNLRTAwd0phYnBKZ0tFZUxpRG9tSlhBV0xfa29VSFJldEl5NzEtZHlvSWFtTUNUU1hNTWpXdlBXekNrY2lJSm5haWEyRWVxWVdmLXFNN3BfQjkyZ3hhQ1F0MlBaMFZiSml5UQ?oc=5"
         }
       ],
       "status": "tracked",
@@ -172,7 +154,7 @@
         {
           "date": "2026-12-25",
           "signal_id": "c393abf670ba3",
-          "headline": "ProDigi：用智能体策略实现通用灵巧操作",
+          "headline": "ProDigi：用智能体化策略实现通用灵巧操作",
           "url": "https://arxiv.org/abs/2612.41434v1"
         }
       ],
@@ -194,7 +176,7 @@
         {
           "date": "2026-12-25",
           "signal_id": "c393abf670ba3",
-          "headline": "ProDigi：用智能体策略实现通用灵巧操作",
+          "headline": "ProDigi：用智能体化策略实现通用灵巧操作",
           "url": "https://arxiv.org/abs/2612.41434v1"
         }
       ],
@@ -205,41 +187,19 @@
       "name": "消费电子",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "count": 3,
+      "count": 2,
       "mentions": [
         {
           "date": "2026-12-25",
           "signal_id": "c1cf72133ba84",
-          "headline": "Neutrino-2：以 4.8GB 承载 26B 推理模型",
+          "headline": "Neutrino-2打出「4.8GB跑26B推理」",
           "url": "https://www.producthunt.com/products/neutrino-2"
         },
         {
           "date": "2026-12-25",
-          "signal_id": "c2d725f06b741",
-          "headline": "Hey Mint：常驻 Mac 刘海的开源语音助手",
-          "url": "https://www.producthunt.com/products/hey-mint"
-        },
-        {
-          "date": "2026-12-25",
-          "signal_id": "c97d45086764b",
-          "headline": "中国智能硬件出海：过去说服消费者，现在还要说服 AI",
-          "url": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign"
-        }
-      ],
-      "status": "tracked",
-      "auto_feeds": []
-    },
-    "航天与太空": {
-      "name": "航天与太空",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "count": 1,
-      "mentions": [
-        {
-          "date": "2026-12-25",
-          "signal_id": "c554133670653",
-          "headline": "平安夜太空行走：更换 ISS 冷却泵被卡住的流体管线阻断",
-          "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line"
+          "signal_id": "c324d32ead7f9",
+          "headline": "爱范儿公布2026明日产品榜单",
+          "url": "https://www.ifanr.com/1704595?utm_source=rss&utm_medium=rss&utm_campaign"
         }
       ],
       "status": "tracked",
@@ -249,19 +209,25 @@
       "name": "社会与伦理",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "count": 2,
+      "count": 3,
       "mentions": [
         {
           "date": "2026-12-25",
           "signal_id": "c022f11d8725d",
-          "headline": "5 美元抄走 5 年心血：AI 正在催生廉价的优越感",
+          "headline": "爱范儿：花5美元就能抄走别人5年心血",
           "url": "https://www.ifanr.com/1704388?utm_source=rss&utm_medium=rss&utm_campaign"
         },
         {
           "date": "2026-12-25",
           "signal_id": "c28332c26199e",
-          "headline": "MIT 科技评论：AI 正在让人患上极端的「未来冲击症」",
+          "headline": "MIT科技评论：AI正在给人们一剂「未来冲击」",
           "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+        },
+        {
+          "date": "2026-12-25",
+          "signal_id": "c8f8255aa3ed9",
+          "headline": "卡帕西遭Hermes主创怒怼，Anthropic被曝限制员工参与开放AI研究",
+          "url": "https://www.qbitai.com/2026/12/519486.html"
         }
       ],
       "status": "tracked",
@@ -271,25 +237,31 @@
       "name": "人工智能",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "count": 3,
+      "count": 4,
       "mentions": [
         {
           "date": "2026-12-25",
           "signal_id": "c022f11d8725d",
-          "headline": "5 美元抄走 5 年心血：AI 正在催生廉价的优越感",
+          "headline": "爱范儿：花5美元就能抄走别人5年心血",
           "url": "https://www.ifanr.com/1704388?utm_source=rss&utm_medium=rss&utm_campaign"
         },
         {
           "date": "2026-12-25",
           "signal_id": "c28332c26199e",
-          "headline": "MIT 科技评论：AI 正在让人患上极端的「未来冲击症」",
+          "headline": "MIT科技评论：AI正在给人们一剂「未来冲击」",
           "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
         },
         {
           "date": "2026-12-25",
-          "signal_id": "c2d725f06b741",
-          "headline": "Hey Mint：常驻 Mac 刘海的开源语音助手",
-          "url": "https://www.producthunt.com/products/hey-mint"
+          "signal_id": "c38658bf80afd",
+          "headline": "Anthropic暴涨近11%，软件开发指数盘中拉升1.8%",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrVjk4em5HLU1uX19kZmt0OEFFbmtSb2M1dlhsVXVCSTEydzNkRzJZLTI0UlJ4Zm9Gb0MtYjdacEktVnFqTEJ6MGU0U0QxZnkyTkRlZjY1dmlLR3JKNnVHY0p6T3pndHdGZnhydVhiZnpFdw?oc=5"
+        },
+        {
+          "date": "2026-12-25",
+          "signal_id": "c8f8255aa3ed9",
+          "headline": "卡帕西遭Hermes主创怒怼，Anthropic被曝限制员工参与开放AI研究",
+          "url": "https://www.qbitai.com/2026/12/519486.html"
         }
       ],
       "status": "tracked",
@@ -304,7 +276,7 @@
         {
           "date": "2026-12-25",
           "signal_id": "ce2cc6e7a66fb",
-          "headline": "Ruby 4.1 有什么新特性",
+          "headline": "Ruby 4.1 新特性发布",
           "url": "https://nithinbekal.com/posts/ruby-4-1/"
         }
       ],
@@ -324,7 +296,7 @@
         {
           "date": "2026-12-25",
           "signal_id": "c219feab81a7a",
-          "headline": "恐龙最近亲化石显示它是凶猛的夜行猎手",
+          "headline": "阿根廷新化石锁定恐龙最近亲：凶猛的夜间猎手",
           "url": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter"
         }
       ],
@@ -344,7 +316,7 @@
         {
           "date": "2026-12-25",
           "signal_id": "c7ddd194c3039",
-          "headline": "《Animal Oddballs》：瑞安·雷诺兹解说的怪趣动物纪录片",
+          "headline": "国家地理新纪录片《Animal Oddballs》由瑞安·雷诺兹解说",
           "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/"
         }
       ],
@@ -354,7 +326,39 @@
       ],
       "activated_at": "2026-12-25",
       "expires_at": "2027-01-08"
+    },
+    "量子计算": {
+      "name": "量子计算",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "ce605e24953c0",
+          "headline": "微软后量子密码迁移提速，相关软件开发指数涨2.28%",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oUUxLa2RZVFNLRTAwd0phYnBKZ0tFZUxpRG9tSlhBV0xfa29VSFJldEl5NzEtZHlvSWFtTUNUU1hNTWpXdlBXekNrY2lJSm5haWEyRWVxWVdmLXFNN3BfQjkyZ3hhQ1F0MlBaMFZiSml5UQ?oc=5"
+        }
+      ],
+      "status": "tracked",
+      "auto_feeds": []
+    },
+    "创投与融资": {
+      "name": "创投与融资",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c38658bf80afd",
+          "headline": "Anthropic暴涨近11%，软件开发指数盘中拉升1.8%",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrVjk4em5HLU1uX19kZmt0OEFFbmtSb2M1dlhsVXVCSTEydzNkRzJZLTI0UlJ4Zm9Gb0MtYjdacEktVnFqTEJ6MGU0U0QxZnkyTkRlZjY1dmlLR3JKNnVHY0p6T3pndHdGZnhydVhiZnpFdw?oc=5"
+        }
+      ],
+      "status": "tracked",
+      "auto_feeds": []
     }
   },
-  "updated_at": "2026-12-25T17:13:11+08:00"
+  "updated_at": "2026-12-25T17:53:22+08:00"
 }
