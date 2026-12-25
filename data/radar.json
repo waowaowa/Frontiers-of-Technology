@@ -29,13 +29,19 @@
       "name": "大模型",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "count": 6,
+      "count": 8,
       "mentions": [
         {
           "date": "2026-12-25",
           "signal_id": "c152991c09f64",
           "headline": "范式智能开源 4B 端侧机器人规划模型 Phai-E1",
           "url": "https://www.qbitai.com/2026/12/519396.html"
+        },
+        {
+          "date": "2026-12-25",
+          "signal_id": "c1cf72133ba84",
+          "headline": "Neutrino-2 称 4.8GB 内跑 26B 推理模型",
+          "url": "https://www.producthunt.com/products/neutrino-2"
         },
         {
           "date": "2026-12-25",
@@ -60,6 +66,12 @@
           "signal_id": "c97d45086764b",
           "headline": "中国智能硬件出海：除了说服消费者，还要说服 AI",
           "url": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "date": "2026-12-25",
+          "signal_id": "ca63f6d43c1a7",
+          "headline": "腾讯云与 MiniMax 完成 20 余项沙箱优化提速强化学习",
+          "url": "https://www.qbitai.com/2026/12/519501.html"
         },
         {
           "date": "2026-12-25",
@@ -113,8 +125,14 @@
       "name": "网络安全",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "count": 1,
+      "count": 2,
       "mentions": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c3590d23df602",
+          "headline": "中国联通推出面向企业安全的数字员工",
+          "url": "https://www.qbitai.com/2026/12/519467.html"
+        },
         {
           "date": "2026-12-25",
           "signal_id": "ca2c3e55d182c",
@@ -225,8 +243,14 @@
       "name": "消费电子",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "count": 4,
+      "count": 5,
       "mentions": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c2d725f06b741",
+          "headline": "Hey Mint：常驻 Mac 刘海的开源语音助手",
+          "url": "https://www.producthunt.com/products/hey-mint"
+        },
         {
           "date": "2026-12-25",
           "signal_id": "c97d45086764b",
@@ -259,13 +283,25 @@
       "name": "智能体",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "count": 4,
+      "count": 6,
       "mentions": [
         {
           "date": "2026-12-25",
           "signal_id": "c30dc218e5319",
           "headline": "腾讯云新版 AI 网关发布，模型/MCP/Agent 三网关合一",
           "url": "https://www.qbitai.com/2026/12/519436.html"
+        },
+        {
+          "date": "2026-12-25",
+          "signal_id": "c3590d23df602",
+          "headline": "中国联通推出面向企业安全的数字员工",
+          "url": "https://www.qbitai.com/2026/12/519467.html"
+        },
+        {
+          "date": "2026-12-25",
+          "signal_id": "c393abf670ba3",
+          "headline": "ProDigi：用智能体策略做泛化灵巧操作",
+          "url": "https://arxiv.org/abs/2612.41434v1"
         },
         {
           "date": "2026-12-25",
@@ -315,13 +351,25 @@
       "name": "人工智能",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "count": 3,
+      "count": 9,
       "mentions": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c1cf72133ba84",
+          "headline": "Neutrino-2 称 4.8GB 内跑 26B 推理模型",
+          "url": "https://www.producthunt.com/products/neutrino-2"
+        },
         {
           "date": "2026-12-25",
           "signal_id": "c28332c26199e",
           "headline": "MIT 科技评论：AI 正在让人患上「极端未来冲击」",
           "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+        },
+        {
+          "date": "2026-12-25",
+          "signal_id": "c2d725f06b741",
+          "headline": "Hey Mint：常驻 Mac 刘海的开源语音助手",
+          "url": "https://www.producthunt.com/products/hey-mint"
         },
         {
           "date": "2026-12-25",
@@ -331,9 +379,33 @@
         },
         {
           "date": "2026-12-25",
+          "signal_id": "c3590d23df602",
+          "headline": "中国联通推出面向企业安全的数字员工",
+          "url": "https://www.qbitai.com/2026/12/519467.html"
+        },
+        {
+          "date": "2026-12-25",
           "signal_id": "c44b23370a0b8",
           "headline": "arXiv：动作世界模型 MWMs 用于语言条件机器人控制",
           "url": "https://arxiv.org/abs/2612.41448v1"
+        },
+        {
+          "date": "2026-12-25",
+          "signal_id": "c97d45086764b",
+          "headline": "中国智能硬件出海：现在还要说服 AI",
+          "url": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "date": "2026-12-25",
+          "signal_id": "ca63f6d43c1a7",
+          "headline": "腾讯云与 MiniMax 完成 20 余项沙箱优化提速强化学习",
+          "url": "https://www.qbitai.com/2026/12/519501.html"
+        },
+        {
+          "date": "2026-12-25",
+          "signal_id": "cdd87d41dc2fa",
+          "headline": "Rabbit R1 推 OS3 软件大改版，官方称之为重生",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
         }
       ],
       "status": "tracked",
@@ -501,13 +573,19 @@
       "name": "云计算",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "count": 1,
+      "count": 2,
       "mentions": [
         {
           "date": "2026-12-25",
           "signal_id": "c30dc218e5319",
           "headline": "腾讯云新版 AI 网关发布，模型/MCP/Agent 三网关合一",
           "url": "https://www.qbitai.com/2026/12/519436.html"
+        },
+        {
+          "date": "2026-12-25",
+          "signal_id": "ca63f6d43c1a7",
+          "headline": "腾讯云与 MiniMax 完成 20 余项沙箱优化提速强化学习",
+          "url": "https://www.qbitai.com/2026/12/519501.html"
         }
       ],
       "status": "tracked",
@@ -552,7 +630,39 @@
       ],
       "activated_at": "2026-12-25",
       "expires_at": "2027-01-08"
+    },
+    "进化生物学": {
+      "name": "进化生物学",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c219feab81a7a",
+          "headline": "阿根廷新化石：恐龙最近亲属是凶猛夜行猎手",
+          "url": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter"
+        }
+      ],
+      "status": "candidate",
+      "auto_feeds": []
+    },
+    "编程语言": {
+      "name": "编程语言",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "ce2cc6e7a66fb",
+          "headline": "Ruby 4.1 更新内容盘点",
+          "url": "https://nithinbekal.com/posts/ruby-4-1/"
+        }
+      ],
+      "status": "candidate",
+      "auto_feeds": []
     }
   },
-  "updated_at": "2026-12-25T15:49:08+08:00"
+  "updated_at": "2026-12-25T16:15:57+08:00"
 }

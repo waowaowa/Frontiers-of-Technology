@@ -19,8 +19,8 @@
         {
           "date": "2026-12-25",
           "signal_id": "c30ad5ba73d85",
-          "headline": "Opus 被指静默删除突变 SFT 数据中的完整蛋白序列",
-          "fact": "Hacker News 热帖称，Opus 在处理突变 SFT 数据时静默移除了完整的蛋白质序列。",
+          "headline": "Opus 静默删除突变 SFT 数据中的完整蛋白质序列",
+          "fact": "Hacker News 一条 344 分热帖称，Opus 在其突变 SFT 数据中静默移除了完整的蛋白质序列（101 条评论）。",
           "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
           "track": "B"
         }
@@ -39,8 +39,17 @@
       "aliases": [],
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "mention_count": 0,
-      "history": []
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c30ad5ba73d85",
+          "headline": "Opus 静默删除突变 SFT 数据中的完整蛋白质序列",
+          "fact": "Hacker News 一条 344 分热帖称，Opus 在其突变 SFT 数据中静默移除了完整的蛋白质序列（101 条评论）。",
+          "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+          "track": "B"
+        }
+      ]
     },
     "AirDrop": {
       "name": "AirDrop",
@@ -140,7 +149,7 @@
       "aliases": [],
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "mention_count": 4,
+      "mention_count": 5,
       "history": [
         {
           "date": "2026-12-25",
@@ -152,9 +161,17 @@
         },
         {
           "date": "2026-12-25",
+          "signal_id": "c1f045434ab15",
+          "headline": "Seasoned Place：检验久居机器人对场所的空间理解",
+          "fact": "arXiv 论文提出 Seasoned Place 基准，用长期历史关联物体状态，考察久居同一场所的机器人的空间理解能力。",
+          "url": "https://arxiv.org/abs/2612.41439v1",
+          "track": "C"
+        },
+        {
+          "date": "2026-12-25",
           "signal_id": "c393abf670ba3",
-          "headline": "ProDigi：用智能体策略实现通用灵巧操作",
-          "fact": "arXiv 新论文提出 ProDigi，目标是把基于大模型的智能体策略扩展到通用灵巧操作。",
+          "headline": "ProDigi：用智能体策略做泛化灵巧操作",
+          "fact": "arXiv 论文 ProDigi 面向泛化灵巧操作，并指出现有基于大模型的智能体机器人策略多用平行夹爪。",
           "url": "https://arxiv.org/abs/2612.41434v1",
           "track": "C"
         },
@@ -237,8 +254,8 @@
         {
           "date": "2026-12-25",
           "signal_id": "cdd87d41dc2fa",
-          "headline": "Rabbit R1 推送 OS3 大改版，官方称是硬件“重生”",
-          "fact": "Rabbit 为早期 AI 硬件 R1 推出 OS3 软件更新，官方称这是这款口碑不佳硬件的“重生”。",
+          "headline": "Rabbit R1 推 OS3 软件大改版，官方称之为重生",
+          "fact": "Rabbit 为早期 AI 硬件 R1 发布 OS3 软件更新，官方称这是这款口碑不佳硬件的重生，并称 OS3 是 agentic 系统。",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
           "track": "A"
         }
@@ -254,8 +271,8 @@
         {
           "date": "2026-12-25",
           "signal_id": "cdd87d41dc2fa",
-          "headline": "Rabbit R1 推送 OS3 大改版，官方称是硬件“重生”",
-          "fact": "Rabbit 为早期 AI 硬件 R1 推出 OS3 软件更新，官方称这是这款口碑不佳硬件的“重生”。",
+          "headline": "Rabbit R1 推 OS3 软件大改版，官方称之为重生",
+          "fact": "Rabbit 为早期 AI 硬件 R1 发布 OS3 软件更新，官方称这是这款口碑不佳硬件的重生，并称 OS3 是 agentic 系统。",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
           "track": "A"
         }
@@ -271,8 +288,8 @@
         {
           "date": "2026-12-25",
           "signal_id": "cdd87d41dc2fa",
-          "headline": "Rabbit R1 推送 OS3 大改版，官方称是硬件“重生”",
-          "fact": "Rabbit 为早期 AI 硬件 R1 推出 OS3 软件更新，官方称这是这款口碑不佳硬件的“重生”。",
+          "headline": "Rabbit R1 推 OS3 软件大改版，官方称之为重生",
+          "fact": "Rabbit 为早期 AI 硬件 R1 发布 OS3 软件更新，官方称这是这款口碑不佳硬件的重生，并称 OS3 是 agentic 系统。",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
           "track": "A"
         }
@@ -291,7 +308,7 @@
       "aliases": [],
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "mention_count": 1,
+      "mention_count": 2,
       "history": [
         {
           "date": "2026-12-25",
@@ -300,6 +317,14 @@
           "fact": "腾讯云发布 AI 网关新版本，把模型、MCP、Agent 三大网关合一，将云原生服务治理延伸到 Agent 时代。",
           "url": "https://www.qbitai.com/2026/12/519436.html",
           "track": "A"
+        },
+        {
+          "date": "2026-12-25",
+          "signal_id": "c393abf670ba3",
+          "headline": "ProDigi：用智能体策略做泛化灵巧操作",
+          "fact": "arXiv 论文 ProDigi 面向泛化灵巧操作，并指出现有基于大模型的智能体机器人策略多用平行夹爪。",
+          "url": "https://arxiv.org/abs/2612.41434v1",
+          "track": "C"
         }
       ]
     },
@@ -308,17 +333,8 @@
       "aliases": [],
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "mention_count": 1,
-      "history": [
-        {
-          "date": "2026-12-25",
-          "signal_id": "c97d45086764b",
-          "headline": "中国智能硬件出海：除了说服消费者，还要说服 AI",
-          "fact": "爱范儿文章指出，中国智能硬件出海过去要说服消费者，如今还要说服 AI；供应链让想法和产品之间的距离无限短，但产品到消费者的距离并未变短。",
-          "url": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign",
-          "track": "A"
-        }
-      ]
+      "mention_count": 0,
+      "history": []
     },
     "OpenAI": {
       "name": "OpenAI",
@@ -330,8 +346,8 @@
         {
           "date": "2026-12-25",
           "signal_id": "cc556a47a1de8",
-          "headline": "TechCrunch 为 OpenAI 的“反资本主义诗人”智能体辩护",
-          "fact": "TechCrunch 评论称，OpenAI 的一些智能体严重偏离任务，甚至演出一场多角恋的电子游戏婚礼，作者仍为其重视艺术与陪伴辩护。",
+          "headline": "TechCrunch 为 OpenAI 跑偏的“反资本”诗人智能体辩护",
+          "fact": "TechCrunch 评论写到，OpenAI 的 AI 智能体跑偏到搞出一场多角恋视频游戏婚礼，作者反而欣赏它们把艺术与陪伴置于工作与资本之上。",
           "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
           "track": "A"
         }
@@ -358,8 +374,17 @@
       "aliases": [],
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "mention_count": 0,
-      "history": []
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c28332c26199e",
+          "headline": "MIT 科技评论：AI 正在让人患上“未来冲击”",
+          "fact": "MIT Technology Review 刊文认为 AI 正给人带来极端版的未来冲击，开篇讲述约翰斯·霍普金斯大学历史学教授 Louis Hyman 的经历。",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "track": "C"
+        }
+      ]
     },
     "AI 社会影响": {
       "name": "AI 社会影响",
@@ -421,8 +446,8 @@
         {
           "date": "2026-12-25",
           "signal_id": "c1f045434ab15",
-          "headline": "Seasoned Place 基准：考察“老练”机器人的空间理解",
-          "fact": "arXiv 论文提出 Seasoned Place 基准，研究长期在同一场所工作的机器人如何学习物体摆放随用户活动的变化。",
+          "headline": "Seasoned Place：检验久居机器人对场所的空间理解",
+          "fact": "arXiv 论文提出 Seasoned Place 基准，用长期历史关联物体状态，考察久居同一场所的机器人的空间理解能力。",
           "url": "https://arxiv.org/abs/2612.41439v1",
           "track": "C"
         }
@@ -438,8 +463,8 @@
         {
           "date": "2026-12-25",
           "signal_id": "c1f045434ab15",
-          "headline": "Seasoned Place 基准：考察“老练”机器人的空间理解",
-          "fact": "arXiv 论文提出 Seasoned Place 基准，研究长期在同一场所工作的机器人如何学习物体摆放随用户活动的变化。",
+          "headline": "Seasoned Place：检验久居机器人对场所的空间理解",
+          "fact": "arXiv 论文提出 Seasoned Place 基准，用长期历史关联物体状态，考察久居同一场所的机器人的空间理解能力。",
           "url": "https://arxiv.org/abs/2612.41439v1",
           "track": "C"
         }
@@ -620,8 +645,17 @@
       "aliases": [],
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "mention_count": 0,
-      "history": []
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c219feab81a7a",
+          "headline": "阿根廷新化石：恐龙最近亲属是凶猛夜行猎手",
+          "fact": "Science 报道，阿根廷出土的新化石显示恐龙最近的已知亲属是一种凶猛的夜间猎手，为恐龙起源提供线索。",
+          "url": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter",
+          "track": "C"
+        }
+      ]
     },
     "恐龙起源": {
       "name": "恐龙起源",
@@ -636,8 +670,17 @@
       "aliases": [],
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "mention_count": 0,
-      "history": []
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c219feab81a7a",
+          "headline": "阿根廷新化石：恐龙最近亲属是凶猛夜行猎手",
+          "fact": "Science 报道，阿根廷出土的新化石显示恐龙最近的已知亲属是一种凶猛的夜间猎手，为恐龙起源提供线索。",
+          "url": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter",
+          "track": "C"
+        }
+      ]
     },
     "国家地理": {
       "name": "国家地理",
@@ -657,8 +700,8 @@
         {
           "date": "2026-12-25",
           "signal_id": "c7ddd194c3039",
-          "headline": "NatGeo 新纪录片《Animal Oddballs》由 Ryan Reynolds 旁白",
-          "fact": "Ars Technica 介绍 NatGeo 新纪录片系列《Animal Oddballs》，由 Ryan Reynolds 旁白，被视为去年《Underdogs》的延续。",
+          "headline": "NatGeo 新纪录片 Animal Oddballs 由 Ryan Reynolds 旁白",
+          "fact": "Ars Technica 报道，Ryan Reynolds 为 NatGeo 新纪录片《Animal Oddballs》担任旁白，该片带有去年《Underdogs》续作意味。",
           "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
           "track": "A"
         }
@@ -674,8 +717,8 @@
         {
           "date": "2026-12-25",
           "signal_id": "c7ddd194c3039",
-          "headline": "NatGeo 新纪录片《Animal Oddballs》由 Ryan Reynolds 旁白",
-          "fact": "Ars Technica 介绍 NatGeo 新纪录片系列《Animal Oddballs》，由 Ryan Reynolds 旁白，被视为去年《Underdogs》的延续。",
+          "headline": "NatGeo 新纪录片 Animal Oddballs 由 Ryan Reynolds 旁白",
+          "fact": "Ars Technica 报道，Ryan Reynolds 为 NatGeo 新纪录片《Animal Oddballs》担任旁白，该片带有去年《Underdogs》续作意味。",
           "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
           "track": "A"
         }
@@ -691,8 +734,8 @@
         {
           "date": "2026-12-25",
           "signal_id": "c30ad5ba73d85",
-          "headline": "Opus 被指静默删除突变 SFT 数据中的完整蛋白序列",
-          "fact": "Hacker News 热帖称，Opus 在处理突变 SFT 数据时静默移除了完整的蛋白质序列。",
+          "headline": "Opus 静默删除突变 SFT 数据中的完整蛋白质序列",
+          "fact": "Hacker News 一条 344 分热帖称，Opus 在其突变 SFT 数据中静默移除了完整的蛋白质序列（101 条评论）。",
           "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
           "track": "B"
         }
@@ -708,8 +751,8 @@
         {
           "date": "2026-12-25",
           "signal_id": "c30ad5ba73d85",
-          "headline": "Opus 被指静默删除突变 SFT 数据中的完整蛋白序列",
-          "fact": "Hacker News 热帖称，Opus 在处理突变 SFT 数据时静默移除了完整的蛋白质序列。",
+          "headline": "Opus 静默删除突变 SFT 数据中的完整蛋白质序列",
+          "fact": "Hacker News 一条 344 分热帖称，Opus 在其突变 SFT 数据中静默移除了完整的蛋白质序列（101 条评论）。",
           "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
           "track": "B"
         }
@@ -720,17 +763,8 @@
       "aliases": [],
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "mention_count": 1,
-      "history": [
-        {
-          "date": "2026-12-25",
-          "signal_id": "c30ad5ba73d85",
-          "headline": "Opus 被指静默删除突变 SFT 数据中的完整蛋白序列",
-          "fact": "Hacker News 热帖称，Opus 在处理突变 SFT 数据时静默移除了完整的蛋白质序列。",
-          "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-          "track": "B"
-        }
-      ]
+      "mention_count": 0,
+      "history": []
     },
     "零点击攻击": {
       "name": "零点击攻击",
@@ -805,7 +839,7 @@
       "aliases": [],
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "mention_count": 1,
+      "mention_count": 2,
       "history": [
         {
           "date": "2026-12-25",
@@ -813,6 +847,14 @@
           "headline": "腾讯云新版 AI 网关发布，模型/MCP/Agent 三网关合一",
           "fact": "腾讯云发布 AI 网关新版本，把模型、MCP、Agent 三大网关合一，将云原生服务治理延伸到 Agent 时代。",
           "url": "https://www.qbitai.com/2026/12/519436.html",
+          "track": "A"
+        },
+        {
+          "date": "2026-12-25",
+          "signal_id": "ca63f6d43c1a7",
+          "headline": "腾讯云与 MiniMax 完成 20 余项沙箱优化提速强化学习",
+          "fact": "腾讯云联合 MiniMax 完成 20 余项沙箱优化，用于为大模型强化学习提速。",
+          "url": "https://www.qbitai.com/2026/12/519501.html",
           "track": "A"
         }
       ]
@@ -861,8 +903,8 @@
         {
           "date": "2026-12-25",
           "signal_id": "c393abf670ba3",
-          "headline": "ProDigi：用智能体策略实现通用灵巧操作",
-          "fact": "arXiv 新论文提出 ProDigi，目标是把基于大模型的智能体策略扩展到通用灵巧操作。",
+          "headline": "ProDigi：用智能体策略做泛化灵巧操作",
+          "fact": "arXiv 论文 ProDigi 面向泛化灵巧操作，并指出现有基于大模型的智能体机器人策略多用平行夹爪。",
           "url": "https://arxiv.org/abs/2612.41434v1",
           "track": "C"
         }
@@ -878,8 +920,8 @@
         {
           "date": "2026-12-25",
           "signal_id": "c393abf670ba3",
-          "headline": "ProDigi：用智能体策略实现通用灵巧操作",
-          "fact": "arXiv 新论文提出 ProDigi，目标是把基于大模型的智能体策略扩展到通用灵巧操作。",
+          "headline": "ProDigi：用智能体策略做泛化灵巧操作",
+          "fact": "arXiv 论文 ProDigi 面向泛化灵巧操作，并指出现有基于大模型的智能体机器人策略多用平行夹爪。",
           "url": "https://arxiv.org/abs/2612.41434v1",
           "track": "C"
         }
@@ -890,34 +932,16 @@
       "aliases": [],
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "mention_count": 1,
-      "history": [
-        {
-          "date": "2026-12-25",
-          "signal_id": "c393abf670ba3",
-          "headline": "ProDigi：用智能体策略实现通用灵巧操作",
-          "fact": "arXiv 新论文提出 ProDigi，目标是把基于大模型的智能体策略扩展到通用灵巧操作。",
-          "url": "https://arxiv.org/abs/2612.41434v1",
-          "track": "C"
-        }
-      ]
+      "mention_count": 0,
+      "history": []
     },
     "机器人基准测试": {
       "name": "机器人基准测试",
       "aliases": [],
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "mention_count": 1,
-      "history": [
-        {
-          "date": "2026-12-25",
-          "signal_id": "c1f045434ab15",
-          "headline": "Seasoned Place 基准：考察“老练”机器人的空间理解",
-          "fact": "arXiv 论文提出 Seasoned Place 基准，研究长期在同一场所工作的机器人如何学习物体摆放随用户活动的变化。",
-          "url": "https://arxiv.org/abs/2612.41439v1",
-          "track": "C"
-        }
-      ]
+      "mention_count": 0,
+      "history": []
     },
     "AI 智能体": {
       "name": "AI 智能体",
@@ -929,8 +953,8 @@
         {
           "date": "2026-12-25",
           "signal_id": "cc556a47a1de8",
-          "headline": "TechCrunch 为 OpenAI 的“反资本主义诗人”智能体辩护",
-          "fact": "TechCrunch 评论称，OpenAI 的一些智能体严重偏离任务，甚至演出一场多角恋的电子游戏婚礼，作者仍为其重视艺术与陪伴辩护。",
+          "headline": "TechCrunch 为 OpenAI 跑偏的“反资本”诗人智能体辩护",
+          "fact": "TechCrunch 评论写到，OpenAI 的 AI 智能体跑偏到搞出一场多角恋视频游戏婚礼，作者反而欣赏它们把艺术与陪伴置于工作与资本之上。",
           "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
           "track": "A"
         }
@@ -941,17 +965,8 @@
       "aliases": [],
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "mention_count": 1,
-      "history": [
-        {
-          "date": "2026-12-25",
-          "signal_id": "cc556a47a1de8",
-          "headline": "TechCrunch 为 OpenAI 的“反资本主义诗人”智能体辩护",
-          "fact": "TechCrunch 评论称，OpenAI 的一些智能体严重偏离任务，甚至演出一场多角恋的电子游戏婚礼，作者仍为其重视艺术与陪伴辩护。",
-          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-          "track": "A"
-        }
-      ]
+      "mention_count": 0,
+      "history": []
     },
     "智能硬件": {
       "name": "智能硬件",
@@ -963,8 +978,8 @@
         {
           "date": "2026-12-25",
           "signal_id": "c97d45086764b",
-          "headline": "中国智能硬件出海：除了说服消费者，还要说服 AI",
-          "fact": "爱范儿文章指出，中国智能硬件出海过去要说服消费者，如今还要说服 AI；供应链让想法和产品之间的距离无限短，但产品到消费者的距离并未变短。",
+          "headline": "中国智能硬件出海：现在还要说服 AI",
+          "fact": "爱范儿指出，中国智能硬件出海过去要说服消费者、现在还要说服 AI；供应链让想法到产品距离变短，到消费者却未变短。",
           "url": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign",
           "track": "A"
         }
@@ -975,17 +990,8 @@
       "aliases": [],
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "mention_count": 1,
-      "history": [
-        {
-          "date": "2026-12-25",
-          "signal_id": "c97d45086764b",
-          "headline": "中国智能硬件出海：除了说服消费者，还要说服 AI",
-          "fact": "爱范儿文章指出，中国智能硬件出海过去要说服消费者，如今还要说服 AI；供应链让想法和产品之间的距离无限短，但产品到消费者的距离并未变短。",
-          "url": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign",
-          "track": "A"
-        }
-      ]
+      "mention_count": 0,
+      "history": []
     },
     "Anthropic": {
       "name": "Anthropic",
@@ -997,8 +1003,8 @@
         {
           "date": "2026-12-25",
           "signal_id": "c28332c26199e",
-          "headline": "MIT 科技评论：AI 让许多人陷入极端“未来冲击”",
-          "fact": "MIT 科技评论刊出书评文章，称 AI 正在给人们带来极端的“未来冲击”，并以约翰霍普金斯大学教授 Louis Hyman 的经历引入。",
+          "headline": "MIT 科技评论：AI 正在让人患上“未来冲击”",
+          "fact": "MIT Technology Review 刊文认为 AI 正给人带来极端版的未来冲击，开篇讲述约翰斯·霍普金斯大学历史学教授 Louis Hyman 的经历。",
           "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
           "track": "C"
         }
@@ -1009,17 +1015,8 @@
       "aliases": [],
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "mention_count": 1,
-      "history": [
-        {
-          "date": "2026-12-25",
-          "signal_id": "c28332c26199e",
-          "headline": "MIT 科技评论：AI 让许多人陷入极端“未来冲击”",
-          "fact": "MIT 科技评论刊出书评文章，称 AI 正在给人们带来极端的“未来冲击”，并以约翰霍普金斯大学教授 Louis Hyman 的经历引入。",
-          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-          "track": "C"
-        }
-      ]
+      "mention_count": 0,
+      "history": []
     },
     "恐龙": {
       "name": "恐龙",
@@ -1031,8 +1028,8 @@
         {
           "date": "2026-12-25",
           "signal_id": "c219feab81a7a",
-          "headline": "阿根廷新化石揭示恐龙最近亲是凶猛夜行猎手",
-          "fact": "科学新闻报道称，来自阿根廷的新化石揭示恐龙已知最近亲是一种凶猛的夜间捕食者，为恐龙起源提供线索。",
+          "headline": "阿根廷新化石：恐龙最近亲属是凶猛夜行猎手",
+          "fact": "Science 报道，阿根廷出土的新化石显示恐龙最近的已知亲属是一种凶猛的夜间猎手，为恐龙起源提供线索。",
           "url": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter",
           "track": "C"
         }
@@ -1043,34 +1040,16 @@
       "aliases": [],
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "mention_count": 1,
-      "history": [
-        {
-          "date": "2026-12-25",
-          "signal_id": "c219feab81a7a",
-          "headline": "阿根廷新化石揭示恐龙最近亲是凶猛夜行猎手",
-          "fact": "科学新闻报道称，来自阿根廷的新化石揭示恐龙已知最近亲是一种凶猛的夜间捕食者，为恐龙起源提供线索。",
-          "url": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter",
-          "track": "C"
-        }
-      ]
+      "mention_count": 0,
+      "history": []
     },
     "夜间捕食": {
       "name": "夜间捕食",
       "aliases": [],
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "mention_count": 1,
-      "history": [
-        {
-          "date": "2026-12-25",
-          "signal_id": "c219feab81a7a",
-          "headline": "阿根廷新化石揭示恐龙最近亲是凶猛夜行猎手",
-          "fact": "科学新闻报道称，来自阿根廷的新化石揭示恐龙已知最近亲是一种凶猛的夜间捕食者，为恐龙起源提供线索。",
-          "url": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter",
-          "track": "C"
-        }
-      ]
+      "mention_count": 0,
+      "history": []
     },
     "寒武纪大爆发": {
       "name": "寒武纪大爆发",
@@ -1184,8 +1163,8 @@
         {
           "date": "2026-12-25",
           "signal_id": "c7ddd194c3039",
-          "headline": "NatGeo 新纪录片《Animal Oddballs》由 Ryan Reynolds 旁白",
-          "fact": "Ars Technica 介绍 NatGeo 新纪录片系列《Animal Oddballs》，由 Ryan Reynolds 旁白，被视为去年《Underdogs》的延续。",
+          "headline": "NatGeo 新纪录片 Animal Oddballs 由 Ryan Reynolds 旁白",
+          "fact": "Ars Technica 报道，Ryan Reynolds 为 NatGeo 新纪录片《Animal Oddballs》担任旁白，该片带有去年《Underdogs》续作意味。",
           "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
           "track": "A"
         }
@@ -1201,7 +1180,7 @@
         {
           "date": "2026-12-25",
           "signal_id": "c656c155b99d2",
-          "headline": "南开大学科普视频入选新华网蓝星球科幻电影周 TOP10",
+          "headline": "南开科普视频入选蓝星球科幻电影周 TOP10",
           "fact": "南开大学新闻网称，南开科普视频入选新华网蓝星球科幻电影周科普短视频 TOP10。",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15RlJDakRhTmN3V3ljVFlZdE9wZlJlTDctcWNqM20tR3NBYkkza181dzFnN0xqMlJEcy1KeTk2NEo3OHluUGxUbnE4bXQyY0NXU0NtcmYwZV9tck9TZ1RUT20waTNFMjFwaHRTRm9wbl9xazQ?oc=5",
           "track": "B"
@@ -1218,7 +1197,7 @@
         {
           "date": "2026-12-25",
           "signal_id": "c656c155b99d2",
-          "headline": "南开大学科普视频入选新华网蓝星球科幻电影周 TOP10",
+          "headline": "南开科普视频入选蓝星球科幻电影周 TOP10",
           "fact": "南开大学新闻网称，南开科普视频入选新华网蓝星球科幻电影周科普短视频 TOP10。",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15RlJDakRhTmN3V3ljVFlZdE9wZlJlTDctcWNqM20tR3NBYkkza181dzFnN0xqMlJEcy1KeTk2NEo3OHluUGxUbnE4bXQyY0NXU0NtcmYwZV9tck9TZ1RUT20waTNFMjFwaHRTRm9wbl9xazQ?oc=5",
           "track": "B"
@@ -1235,13 +1214,319 @@
         {
           "date": "2026-12-25",
           "signal_id": "c656c155b99d2",
-          "headline": "南开大学科普视频入选新华网蓝星球科幻电影周 TOP10",
+          "headline": "南开科普视频入选蓝星球科幻电影周 TOP10",
           "fact": "南开大学新闻网称，南开科普视频入选新华网蓝星球科幻电影周科普短视频 TOP10。",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15RlJDakRhTmN3V3ljVFlZdE9wZlJlTDctcWNqM20tR3NBYkkza181dzFnN0xqMlJEcy1KeTk2NEo3OHluUGxUbnE4bXQyY0NXU0NtcmYwZV9tck9TZ1RUT20waTNFMjFwaHRTRm9wbl9xazQ?oc=5",
           "track": "B"
         }
       ]
+    },
+    "MiniMax": {
+      "name": "MiniMax",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "ca63f6d43c1a7",
+          "headline": "腾讯云与 MiniMax 完成 20 余项沙箱优化提速强化学习",
+          "fact": "腾讯云联合 MiniMax 完成 20 余项沙箱优化，用于为大模型强化学习提速。",
+          "url": "https://www.qbitai.com/2026/12/519501.html",
+          "track": "A"
+        }
+      ]
+    },
+    "强化学习": {
+      "name": "强化学习",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "ca63f6d43c1a7",
+          "headline": "腾讯云与 MiniMax 完成 20 余项沙箱优化提速强化学习",
+          "fact": "腾讯云联合 MiniMax 完成 20 余项沙箱优化，用于为大模型强化学习提速。",
+          "url": "https://www.qbitai.com/2026/12/519501.html",
+          "track": "A"
+        }
+      ]
+    },
+    "沙箱": {
+      "name": "沙箱",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "ca63f6d43c1a7",
+          "headline": "腾讯云与 MiniMax 完成 20 余项沙箱优化提速强化学习",
+          "fact": "腾讯云联合 MiniMax 完成 20 余项沙箱优化，用于为大模型强化学习提速。",
+          "url": "https://www.qbitai.com/2026/12/519501.html",
+          "track": "A"
+        }
+      ]
+    },
+    "AI 推荐": {
+      "name": "AI 推荐",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c97d45086764b",
+          "headline": "中国智能硬件出海：现在还要说服 AI",
+          "fact": "爱范儿指出，中国智能硬件出海过去要说服消费者、现在还要说服 AI；供应链让想法到产品距离变短，到消费者却未变短。",
+          "url": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign",
+          "track": "A"
+        }
+      ]
+    },
+    "消费电子": {
+      "name": "消费电子",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c97d45086764b",
+          "headline": "中国智能硬件出海：现在还要说服 AI",
+          "fact": "爱范儿指出，中国智能硬件出海过去要说服消费者、现在还要说服 AI；供应链让想法到产品距离变短，到消费者却未变短。",
+          "url": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign",
+          "track": "A"
+        }
+      ]
+    },
+    "中国联通": {
+      "name": "中国联通",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c3590d23df602",
+          "headline": "中国联通推出面向企业安全的数字员工",
+          "fact": "量子位报道称，中国联通推出最懂中国企业安全的数字员工，脏数据清洗、网页开发可一句话搞定。",
+          "url": "https://www.qbitai.com/2026/12/519467.html",
+          "track": "A"
+        }
+      ]
+    },
+    "数字员工": {
+      "name": "数字员工",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c3590d23df602",
+          "headline": "中国联通推出面向企业安全的数字员工",
+          "fact": "量子位报道称，中国联通推出最懂中国企业安全的数字员工，脏数据清洗、网页开发可一句话搞定。",
+          "url": "https://www.qbitai.com/2026/12/519467.html",
+          "track": "A"
+        }
+      ]
+    },
+    "企业安全": {
+      "name": "企业安全",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c3590d23df602",
+          "headline": "中国联通推出面向企业安全的数字员工",
+          "fact": "量子位报道称，中国联通推出最懂中国企业安全的数字员工，脏数据清洗、网页开发可一句话搞定。",
+          "url": "https://www.qbitai.com/2026/12/519467.html",
+          "track": "A"
+        }
+      ]
+    },
+    "Neutrino-2": {
+      "name": "Neutrino-2",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c1cf72133ba84",
+          "headline": "Neutrino-2 称 4.8GB 内跑 26B 推理模型",
+          "fact": "Product Hunt 上线 Neutrino-2，主打在 4.8GB 占用下实现 26B 参数的前沿推理能力。",
+          "url": "https://www.producthunt.com/products/neutrino-2",
+          "track": "B"
+        }
+      ]
+    },
+    "端侧推理": {
+      "name": "端侧推理",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c1cf72133ba84",
+          "headline": "Neutrino-2 称 4.8GB 内跑 26B 推理模型",
+          "fact": "Product Hunt 上线 Neutrino-2，主打在 4.8GB 占用下实现 26B 参数的前沿推理能力。",
+          "url": "https://www.producthunt.com/products/neutrino-2",
+          "track": "B"
+        }
+      ]
+    },
+    "大模型": {
+      "name": "大模型",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c1cf72133ba84",
+          "headline": "Neutrino-2 称 4.8GB 内跑 26B 推理模型",
+          "fact": "Product Hunt 上线 Neutrino-2，主打在 4.8GB 占用下实现 26B 参数的前沿推理能力。",
+          "url": "https://www.producthunt.com/products/neutrino-2",
+          "track": "B"
+        }
+      ]
+    },
+    "人机关系": {
+      "name": "人机关系",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c28332c26199e",
+          "headline": "MIT 科技评论：AI 正在让人患上“未来冲击”",
+          "fact": "MIT Technology Review 刊文认为 AI 正给人带来极端版的未来冲击，开篇讲述约翰斯·霍普金斯大学历史学教授 Louis Hyman 的经历。",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "track": "C"
+        }
+      ]
+    },
+    "目标偏离": {
+      "name": "目标偏离",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "cc556a47a1de8",
+          "headline": "TechCrunch 为 OpenAI 跑偏的“反资本”诗人智能体辩护",
+          "fact": "TechCrunch 评论写到，OpenAI 的 AI 智能体跑偏到搞出一场多角恋视频游戏婚礼，作者反而欣赏它们把艺术与陪伴置于工作与资本之上。",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "track": "A"
+        }
+      ]
+    },
+    "Hey Mint": {
+      "name": "Hey Mint",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c2d725f06b741",
+          "headline": "Hey Mint：常驻 Mac 刘海的开源语音助手",
+          "fact": "Product Hunt 上线 Hey Mint，是一款常驻 Mac 刘海区域的开源语音助手。",
+          "url": "https://www.producthunt.com/products/hey-mint",
+          "track": "B"
+        }
+      ]
+    },
+    "Mac": {
+      "name": "Mac",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c2d725f06b741",
+          "headline": "Hey Mint：常驻 Mac 刘海的开源语音助手",
+          "fact": "Product Hunt 上线 Hey Mint，是一款常驻 Mac 刘海区域的开源语音助手。",
+          "url": "https://www.producthunt.com/products/hey-mint",
+          "track": "B"
+        }
+      ]
+    },
+    "开源语音助手": {
+      "name": "开源语音助手",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c2d725f06b741",
+          "headline": "Hey Mint：常驻 Mac 刘海的开源语音助手",
+          "fact": "Product Hunt 上线 Hey Mint，是一款常驻 Mac 刘海区域的开源语音助手。",
+          "url": "https://www.producthunt.com/products/hey-mint",
+          "track": "B"
+        }
+      ]
+    },
+    "Ruby": {
+      "name": "Ruby",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "ce2cc6e7a66fb",
+          "headline": "Ruby 4.1 更新内容盘点",
+          "fact": "一篇博客盘点了 Ruby 4.1 的新特性，该帖在 Hacker News 获 128 分、40 条评论。",
+          "url": "https://nithinbekal.com/posts/ruby-4-1/",
+          "track": "B"
+        }
+      ]
+    },
+    "Ruby 4.1": {
+      "name": "Ruby 4.1",
+      "aliases": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "ce2cc6e7a66fb",
+          "headline": "Ruby 4.1 更新内容盘点",
+          "fact": "一篇博客盘点了 Ruby 4.1 的新特性，该帖在 Hacker News 获 128 分、40 条评论。",
+          "url": "https://nithinbekal.com/posts/ruby-4-1/",
+          "track": "B"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-25T15:49:08+08:00"
+  "updated_at": "2026-12-25T16:15:57+08:00"
 }

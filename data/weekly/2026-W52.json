@@ -2,26 +2,26 @@
   "week": "2026-W52",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-25T15:49:08+08:00",
-  "signal_count": 21,
+  "generated_at": "2026-12-25T16:15:57+08:00",
+  "signal_count": 26,
   "days_covered": [
     "2026-12-25"
   ],
   "track_counts": {
-    "A": 8,
-    "B": 5,
+    "A": 10,
+    "B": 8,
     "C": 8
   },
   "wildcard_count": 1,
-  "summary": "本周（2026-12-21 至 2026-12-27）共收录 21 条信号，覆盖 1 天：宏观共识 8 条、早期信号 5 条、奇点探索 8 条；共涉及 65 个实体。 发现 2 个待审批的新源候选域名。",
+  "summary": "本周（2026-12-21 至 2026-12-27）共收录 26 条信号，覆盖 1 天：宏观共识 10 条、早期信号 8 条、奇点探索 8 条；共涉及 78 个实体。 发现 3 个待审批的新源候选域名。",
   "highlights": [
     {
       "id": "c30ad5ba73d85",
       "date": "2026-12-25",
       "track": "B",
       "track_name": "早期信号",
-      "headline": "Opus 被指静默删除突变 SFT 数据中的完整蛋白序列",
-      "fact": "Hacker News 热帖称，Opus 在处理突变 SFT 数据时静默移除了完整的蛋白质序列。",
+      "headline": "Opus 静默删除突变 SFT 数据中的完整蛋白质序列",
+      "fact": "Hacker News 一条 344 分热帖称，Opus 在其突变 SFT 数据中静默移除了完整的蛋白质序列（101 条评论）。",
       "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
       "source": {
         "id": "hacker_news",
@@ -29,6 +29,36 @@
         "lang": "en"
       },
       "wildcard": true
+    },
+    {
+      "id": "c393abf670ba3",
+      "date": "2026-12-25",
+      "track": "C",
+      "track_name": "奇点探索",
+      "headline": "ProDigi：用智能体策略做泛化灵巧操作",
+      "fact": "arXiv 论文 ProDigi 面向泛化灵巧操作，并指出现有基于大模型的智能体机器人策略多用平行夹爪。",
+      "url": "https://arxiv.org/abs/2612.41434v1",
+      "source": {
+        "id": "arxiv_ai",
+        "name": "arXiv AI / 机器人",
+        "lang": "en"
+      },
+      "wildcard": false
+    },
+    {
+      "id": "c1f045434ab15",
+      "date": "2026-12-25",
+      "track": "C",
+      "track_name": "奇点探索",
+      "headline": "Seasoned Place：检验久居机器人对场所的空间理解",
+      "fact": "arXiv 论文提出 Seasoned Place 基准，用长期历史关联物体状态，考察久居同一场所的机器人的空间理解能力。",
+      "url": "https://arxiv.org/abs/2612.41439v1",
+      "source": {
+        "id": "arxiv_ai",
+        "name": "arXiv AI / 机器人",
+        "lang": "en"
+      },
+      "wildcard": false
     },
     {
       "id": "c3d47c2339fb4",
@@ -46,46 +76,16 @@
       "wildcard": false
     },
     {
-      "id": "c393abf670ba3",
+      "id": "c28332c26199e",
       "date": "2026-12-25",
       "track": "C",
       "track_name": "奇点探索",
-      "headline": "ProDigi：用智能体策略实现通用灵巧操作",
-      "fact": "arXiv 新论文提出 ProDigi，目标是把基于大模型的智能体策略扩展到通用灵巧操作。",
-      "url": "https://arxiv.org/abs/2612.41434v1",
+      "headline": "MIT 科技评论：AI 正在让人患上“未来冲击”",
+      "fact": "MIT Technology Review 刊文认为 AI 正给人带来极端版的未来冲击，开篇讲述约翰斯·霍普金斯大学历史学教授 Louis Hyman 的经历。",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "source": {
-        "id": "arxiv_ai",
-        "name": "arXiv AI / 机器人",
-        "lang": "en"
-      },
-      "wildcard": false
-    },
-    {
-      "id": "c1f045434ab15",
-      "date": "2026-12-25",
-      "track": "C",
-      "track_name": "奇点探索",
-      "headline": "Seasoned Place 基准：考察“老练”机器人的空间理解",
-      "fact": "arXiv 论文提出 Seasoned Place 基准，研究长期在同一场所工作的机器人如何学习物体摆放随用户活动的变化。",
-      "url": "https://arxiv.org/abs/2612.41439v1",
-      "source": {
-        "id": "arxiv_ai",
-        "name": "arXiv AI / 机器人",
-        "lang": "en"
-      },
-      "wildcard": false
-    },
-    {
-      "id": "c44b23370a0b8",
-      "date": "2026-12-25",
-      "track": "C",
-      "track_name": "奇点探索",
-      "headline": "arXiv：动作世界模型 MWMs 用于语言条件机器人控制",
-      "fact": "论文提出 Motion World Models 框架，仅用 RGB 视觉条件，联合预测未来 RGB 帧、稠密像素运动与相对深度，用于语言条件机器人控制。",
-      "url": "https://arxiv.org/abs/2612.41448v1",
-      "source": {
-        "id": "arxiv_ai",
-        "name": "arXiv AI / 机器人",
+        "id": "mit_tech_review",
+        "name": "MIT Technology Review",
         "lang": "en"
       },
       "wildcard": false
@@ -94,10 +94,22 @@
   "top_entities": [
     {
       "name": "具身智能",
-      "count": 4
+      "count": 5
+    },
+    {
+      "name": "腾讯云",
+      "count": 2
+    },
+    {
+      "name": "智能体",
+      "count": 2
     },
     {
       "name": "Opus",
+      "count": 1
+    },
+    {
+      "name": "AI4S",
       "count": 1
     },
     {
@@ -105,11 +117,7 @@
       "count": 1
     },
     {
-      "name": "SFT 微调",
-      "count": 1
-    },
-    {
-      "name": "AI4S",
+      "name": "监督微调",
       "count": 1
     },
     {
@@ -122,14 +130,6 @@
     },
     {
       "name": "零点击攻击",
-      "count": 1
-    },
-    {
-      "name": "范式智能",
-      "count": 1
-    },
-    {
-      "name": "Phai-E1",
       "count": 1
     }
   ],
@@ -147,11 +147,18 @@
       "example_url": "https://calif.io/research/airdrop",
       "example_title": "A full 0-click AirDrop chain from a TLS bug",
       "example_date": "2026-12-25"
+    },
+    {
+      "domain": "nithinbekal.com",
+      "count": 1,
+      "example_url": "https://nithinbekal.com/posts/ruby-4-1/",
+      "example_title": "What's New in Ruby 4.1",
+      "example_date": "2026-12-25"
     }
   ],
   "new_domain_note": "候选域名来自本周报道簇链接中尚未配置为数据源的域名。人工确认后，在 config/feeds.yaml 的 feeds 列表末尾追加对应 RSS 即可；系统不会自动添加任何源。",
   "radar": {
-    "updated_at": "2026-12-25T15:49:08+08:00",
+    "updated_at": "2026-12-25T16:15:57+08:00",
     "focus_areas": [
       "AI 安全与对齐",
       "云计算",
@@ -176,7 +183,26 @@
       "芯片与半导体",
       "量子计算"
     ],
-    "candidates": [],
+    "candidates": [
+      {
+        "name": "编程语言",
+        "count": 1,
+        "first_seen": "2026-12-25",
+        "last_seen": "2026-12-25",
+        "latest_headline": "Ruby 4.1 更新内容盘点",
+        "latest_url": "https://nithinbekal.com/posts/ruby-4-1/",
+        "latest_date": "2026-12-25"
+      },
+      {
+        "name": "进化生物学",
+        "count": 1,
+        "first_seen": "2026-12-25",
+        "last_seen": "2026-12-25",
+        "latest_headline": "阿根廷新化石：恐龙最近亲属是凶猛夜行猎手",
+        "latest_url": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter",
+        "latest_date": "2026-12-25"
+      }
+    ],
     "active_explorations": [
       {
         "name": "古生物学",
