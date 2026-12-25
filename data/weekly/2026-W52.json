@@ -2,26 +2,26 @@
   "week": "2026-W52",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-25T15:31:53+08:00",
-  "signal_count": 15,
+  "generated_at": "2026-12-25T15:49:08+08:00",
+  "signal_count": 21,
   "days_covered": [
     "2026-12-25"
   ],
   "track_counts": {
-    "A": 6,
-    "B": 2,
-    "C": 7
+    "A": 8,
+    "B": 5,
+    "C": 8
   },
   "wildcard_count": 1,
-  "summary": "本周（2026-12-21 至 2026-12-27）共收录 15 条信号，覆盖 1 天：宏观共识 6 条、早期信号 2 条、奇点探索 7 条；共涉及 46 个实体。 发现 2 个待审批的新源候选域名。",
+  "summary": "本周（2026-12-21 至 2026-12-27）共收录 21 条信号，覆盖 1 天：宏观共识 8 条、早期信号 5 条、奇点探索 8 条；共涉及 65 个实体。 发现 2 个待审批的新源候选域名。",
   "highlights": [
     {
       "id": "c30ad5ba73d85",
       "date": "2026-12-25",
       "track": "B",
       "track_name": "早期信号",
-      "headline": "Opus 被指在突变 SFT 数据中静默删除完整蛋白序列",
-      "fact": "Hacker News 上一条 236 分、63 条评论的帖子称，Opus 已从我们的突变 SFT 数据中静默移除完整蛋白质序列。",
+      "headline": "Opus 被指静默删除突变 SFT 数据中的完整蛋白序列",
+      "fact": "Hacker News 热帖称，Opus 在处理突变 SFT 数据时静默移除了完整的蛋白质序列。",
       "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
       "source": {
         "id": "hacker_news",
@@ -46,16 +46,31 @@
       "wildcard": false
     },
     {
-      "id": "c28332c26199e",
+      "id": "c393abf670ba3",
       "date": "2026-12-25",
       "track": "C",
       "track_name": "奇点探索",
-      "headline": "MIT 科技评论：AI 正在让人患上「极端未来冲击」",
-      "fact": "MIT Technology Review 刊出书评，以约翰霍普金斯大学历史学教授 Louis Hyman 的经历切入，称 AI 正给人带来极端「未来冲击」。",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "headline": "ProDigi：用智能体策略实现通用灵巧操作",
+      "fact": "arXiv 新论文提出 ProDigi，目标是把基于大模型的智能体策略扩展到通用灵巧操作。",
+      "url": "https://arxiv.org/abs/2612.41434v1",
       "source": {
-        "id": "mit_tech_review",
-        "name": "MIT Technology Review",
+        "id": "arxiv_ai",
+        "name": "arXiv AI / 机器人",
+        "lang": "en"
+      },
+      "wildcard": false
+    },
+    {
+      "id": "c1f045434ab15",
+      "date": "2026-12-25",
+      "track": "C",
+      "track_name": "奇点探索",
+      "headline": "Seasoned Place 基准：考察“老练”机器人的空间理解",
+      "fact": "arXiv 论文提出 Seasoned Place 基准，研究长期在同一场所工作的机器人如何学习物体摆放随用户活动的变化。",
+      "url": "https://arxiv.org/abs/2612.41439v1",
+      "source": {
+        "id": "arxiv_ai",
+        "name": "arXiv AI / 机器人",
         "lang": "en"
       },
       "wildcard": false
@@ -74,21 +89,6 @@
         "lang": "en"
       },
       "wildcard": false
-    },
-    {
-      "id": "c1f045434ab15",
-      "date": "2026-12-25",
-      "track": "C",
-      "track_name": "奇点探索",
-      "headline": "arXiv 提出 Seasoned Place：长期驻场机器人的空间理解基准",
-      "fact": "arXiv 论文提出 Seasoned Place 基准，研究长期在同一地点反复运行的机器人如何学习用户活动造成的物体摆放变化。",
-      "url": "https://arxiv.org/abs/2612.41439v1",
-      "source": {
-        "id": "arxiv_ai",
-        "name": "arXiv AI / 机器人",
-        "lang": "en"
-      },
-      "wildcard": false
     }
   ],
   "top_entities": [
@@ -97,11 +97,15 @@
       "count": 4
     },
     {
-      "name": "智能体",
-      "count": 2
+      "name": "Opus",
+      "count": 1
     },
     {
-      "name": "Claude Opus",
+      "name": "蛋白质序列",
+      "count": 1
+    },
+    {
+      "name": "SFT 微调",
       "count": 1
     },
     {
@@ -109,19 +113,7 @@
       "count": 1
     },
     {
-      "name": "蛋白质建模",
-      "count": 1
-    },
-    {
-      "name": "监督微调",
-      "count": 1
-    },
-    {
       "name": "AirDrop",
-      "count": 1
-    },
-    {
-      "name": "苹果",
       "count": 1
     },
     {
@@ -129,7 +121,15 @@
       "count": 1
     },
     {
+      "name": "零点击攻击",
+      "count": 1
+    },
+    {
       "name": "范式智能",
+      "count": 1
+    },
+    {
+      "name": "Phai-E1",
       "count": 1
     }
   ],
@@ -151,7 +151,7 @@
   ],
   "new_domain_note": "候选域名来自本周报道簇链接中尚未配置为数据源的域名。人工确认后，在 config/feeds.yaml 的 feeds 列表末尾追加对应 RSS 即可；系统不会自动添加任何源。",
   "radar": {
-    "updated_at": "2026-12-25T15:31:53+08:00",
+    "updated_at": "2026-12-25T15:49:08+08:00",
     "focus_areas": [
       "AI 安全与对齐",
       "云计算",
@@ -180,11 +180,11 @@
     "active_explorations": [
       {
         "name": "古生物学",
-        "count": 1,
+        "count": 2,
         "first_seen": "2026-12-25",
         "last_seen": "2026-12-25",
-        "latest_headline": "阿根廷新化石：已知最接近恐龙的近亲是凶猛夜间猎手",
-        "latest_url": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter",
+        "latest_headline": "研究提出“粪便革命”或是寒武纪大爆发的重要推手",
+        "latest_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBZaURpSW9OX3htTkxSaU1jNWI4UHFXaUZuQnh1Tk5hdTNuRUdlUUpvLTZsV1Ric1RjeDVMdThxWjU3M3lXVFc3NEFNLWc?oc=5",
         "latest_date": "2026-12-25",
         "activated_at": "2026-12-25",
         "expires_at": "2027-01-08",
@@ -193,12 +193,26 @@
         ]
       },
       {
-        "name": "演化生物学",
+        "name": "智能制造",
         "count": 1,
         "first_seen": "2026-12-25",
         "last_seen": "2026-12-25",
-        "latest_headline": "阿根廷新化石：已知最接近恐龙的近亲是凶猛夜间猎手",
-        "latest_url": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter",
+        "latest_headline": "马斯克收购一家德国公司，瞄准“制造机器的机器”",
+        "latest_url": "https://www.qbitai.com/2026/12/519455.html",
+        "latest_date": "2026-12-25",
+        "activated_at": "2026-12-25",
+        "expires_at": "2027-01-08",
+        "auto_feeds": [
+          "auto_gn_0f4aae"
+        ]
+      },
+      {
+        "name": "演化生物学",
+        "count": 3,
+        "first_seen": "2026-12-25",
+        "last_seen": "2026-12-25",
+        "latest_headline": "研究提出“粪便革命”或是寒武纪大爆发的重要推手",
+        "latest_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBZaURpSW9OX3htTkxSaU1jNWI4UHFXaUZuQnh1Tk5hdTNuRUdlUUpvLTZsV1Ric1RjeDVMdThxWjU3M3lXVFc3NEFNLWc?oc=5",
         "latest_date": "2026-12-25",
         "activated_at": "2026-12-25",
         "expires_at": "2027-01-08",
@@ -207,8 +221,22 @@
         ]
       },
       {
-        "name": "科学传播",
+        "name": "神经科学",
         "count": 1,
+        "first_seen": "2026-12-25",
+        "last_seen": "2026-12-25",
+        "latest_headline": "研究从亲代投资不对称解释共情与关怀的性别差异",
+        "latest_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HYXRXdEFST2MzREQ1dWlQYldQNzEwVWFFNmEtaGdlQ3hXV0hGaThOUG1qdjlRRkd6Q0pvSi1CTmJuV3ZTNGJ4ZE5xblJ6Z2xvaS13dVJRcjIxT0YySDVQaDE4VXBFR1FhaGpJQXdR?oc=5",
+        "latest_date": "2026-12-25",
+        "activated_at": "2026-12-25",
+        "expires_at": "2027-01-08",
+        "auto_feeds": [
+          "auto_gn_c473f5"
+        ]
+      },
+      {
+        "name": "科学传播",
+        "count": 2,
         "first_seen": "2026-12-25",
         "last_seen": "2026-12-25",
         "latest_headline": "NatGeo 新纪录片 Animal Oddballs 由瑞安·雷诺兹旁白",
@@ -218,6 +246,20 @@
         "expires_at": "2027-01-08",
         "auto_feeds": [
           "auto_gn_890705"
+        ]
+      },
+      {
+        "name": "科普与纪录片",
+        "count": 1,
+        "first_seen": "2026-12-25",
+        "last_seen": "2026-12-25",
+        "latest_headline": "NatGeo 新纪录片《Animal Oddballs》由 Ryan Reynolds 旁白",
+        "latest_url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+        "latest_date": "2026-12-25",
+        "activated_at": "2026-12-25",
+        "expires_at": "2027-01-08",
+        "auto_feeds": [
+          "auto_gn_7304cf"
         ]
       }
     ]

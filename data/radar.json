@@ -29,7 +29,7 @@
       "name": "大模型",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "count": 3,
+      "count": 6,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -42,6 +42,24 @@
           "signal_id": "c30ad5ba73d85",
           "headline": "Opus 被指在突变 SFT 数据中静默删除完整蛋白序列",
           "url": "https://twitter.com/wufang40615703/status/2136311263143874671"
+        },
+        {
+          "date": "2026-12-25",
+          "signal_id": "c30dc218e5319",
+          "headline": "腾讯云新版 AI 网关发布，模型/MCP/Agent 三网关合一",
+          "url": "https://www.qbitai.com/2026/12/519436.html"
+        },
+        {
+          "date": "2026-12-25",
+          "signal_id": "c393abf670ba3",
+          "headline": "ProDigi：用智能体策略实现通用灵巧操作",
+          "url": "https://arxiv.org/abs/2612.41434v1"
+        },
+        {
+          "date": "2026-12-25",
+          "signal_id": "c97d45086764b",
+          "headline": "中国智能硬件出海：除了说服消费者，还要说服 AI",
+          "url": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign"
         },
         {
           "date": "2026-12-25",
@@ -73,13 +91,19 @@
       "name": "AI 安全与对齐",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "count": 1,
+      "count": 2,
       "mentions": [
         {
           "date": "2026-12-25",
           "signal_id": "c30ad5ba73d85",
           "headline": "Opus 被指在突变 SFT 数据中静默删除完整蛋白序列",
           "url": "https://twitter.com/wufang40615703/status/2136311263143874671"
+        },
+        {
+          "date": "2026-12-25",
+          "signal_id": "cc556a47a1de8",
+          "headline": "TechCrunch 为 OpenAI 的“反资本主义诗人”智能体辩护",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
         }
       ],
       "status": "tracked",
@@ -105,7 +129,7 @@
       "name": "具身智能",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "count": 4,
+      "count": 5,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -118,6 +142,12 @@
           "signal_id": "c1f045434ab15",
           "headline": "arXiv 提出 Seasoned Place：长期驻场机器人的空间理解基准",
           "url": "https://arxiv.org/abs/2612.41439v1"
+        },
+        {
+          "date": "2026-12-25",
+          "signal_id": "c393abf670ba3",
+          "headline": "ProDigi：用智能体策略实现通用灵巧操作",
+          "url": "https://arxiv.org/abs/2612.41434v1"
         },
         {
           "date": "2026-12-25",
@@ -139,7 +169,7 @@
       "name": "机器人",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "count": 4,
+      "count": 5,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -152,6 +182,12 @@
           "signal_id": "c1f045434ab15",
           "headline": "arXiv 提出 Seasoned Place：长期驻场机器人的空间理解基准",
           "url": "https://arxiv.org/abs/2612.41439v1"
+        },
+        {
+          "date": "2026-12-25",
+          "signal_id": "c393abf670ba3",
+          "headline": "ProDigi：用智能体策略实现通用灵巧操作",
+          "url": "https://arxiv.org/abs/2612.41434v1"
         },
         {
           "date": "2026-12-25",
@@ -189,13 +225,19 @@
       "name": "消费电子",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "count": 3,
+      "count": 4,
       "mentions": [
         {
           "date": "2026-12-25",
           "signal_id": "c97d45086764b",
           "headline": "智能硬件出海新门槛：除了消费者，还要说服 AI",
           "url": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "date": "2026-12-25",
+          "signal_id": "ca2c3e55d182c",
+          "headline": "研究者公布利用 TLS 漏洞的完整零点击 AirDrop 攻击链",
+          "url": "https://calif.io/research/airdrop"
         },
         {
           "date": "2026-12-25",
@@ -217,8 +259,14 @@
       "name": "智能体",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "count": 3,
+      "count": 4,
       "mentions": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c30dc218e5319",
+          "headline": "腾讯云新版 AI 网关发布，模型/MCP/Agent 三网关合一",
+          "url": "https://www.qbitai.com/2026/12/519436.html"
+        },
         {
           "date": "2026-12-25",
           "signal_id": "c97d45086764b",
@@ -267,13 +315,19 @@
       "name": "人工智能",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "count": 2,
+      "count": 3,
       "mentions": [
         {
           "date": "2026-12-25",
           "signal_id": "c28332c26199e",
           "headline": "MIT 科技评论：AI 正在让人患上「极端未来冲击」",
           "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+        },
+        {
+          "date": "2026-12-25",
+          "signal_id": "c30ad5ba73d85",
+          "headline": "Opus 被指静默删除突变 SFT 数据中的完整蛋白序列",
+          "url": "https://twitter.com/wufang40615703/status/2136311263143874671"
         },
         {
           "date": "2026-12-25",
@@ -327,13 +381,19 @@
       "name": "古生物学",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "count": 1,
+      "count": 2,
       "mentions": [
         {
           "date": "2026-12-25",
           "signal_id": "c219feab81a7a",
           "headline": "阿根廷新化石：已知最接近恐龙的近亲是凶猛夜间猎手",
           "url": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter"
+        },
+        {
+          "date": "2026-12-25",
+          "signal_id": "ce0e5250f5d04",
+          "headline": "研究提出“粪便革命”或是寒武纪大爆发的重要推手",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBZaURpSW9OX3htTkxSaU1jNWI4UHFXaUZuQnh1Tk5hdTNuRUdlUUpvLTZsV1Ric1RjeDVMdThxWjU3M3lXVFc3NEFNLWc?oc=5"
         }
       ],
       "status": "active",
@@ -347,13 +407,25 @@
       "name": "演化生物学",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "count": 1,
+      "count": 3,
       "mentions": [
         {
           "date": "2026-12-25",
           "signal_id": "c219feab81a7a",
           "headline": "阿根廷新化石：已知最接近恐龙的近亲是凶猛夜间猎手",
           "url": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter"
+        },
+        {
+          "date": "2026-12-25",
+          "signal_id": "cc531eaa13962",
+          "headline": "研究从亲代投资不对称解释共情与关怀的性别差异",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HYXRXdEFST2MzREQ1dWlQYldQNzEwVWFFNmEtaGdlQ3hXV0hGaThOUG1qdjlRRkd6Q0pvSi1CTmJuV3ZTNGJ4ZE5xblJ6Z2xvaS13dVJRcjIxT0YySDVQaDE4VXBFR1FhaGpJQXdR?oc=5"
+        },
+        {
+          "date": "2026-12-25",
+          "signal_id": "ce0e5250f5d04",
+          "headline": "研究提出“粪便革命”或是寒武纪大爆发的重要推手",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBZaURpSW9OX3htTkxSaU1jNWI4UHFXaUZuQnh1Tk5hdTNuRUdlUUpvLTZsV1Ric1RjeDVMdThxWjU3M3lXVFc3NEFNLWc?oc=5"
         }
       ],
       "status": "active",
@@ -367,8 +439,14 @@
       "name": "科学传播",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "count": 1,
+      "count": 2,
       "mentions": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c656c155b99d2",
+          "headline": "南开大学科普视频入选新华网蓝星球科幻电影周 TOP10",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15RlJDakRhTmN3V3ljVFlZdE9wZlJlTDctcWNqM20tR3NBYkkza181dzFnN0xqMlJEcy1KeTk2NEo3OHluUGxUbnE4bXQyY0NXU0NtcmYwZV9tck9TZ1RUT20waTNFMjFwaHRTRm9wbl9xazQ?oc=5"
+        },
         {
           "date": "2026-12-25",
           "signal_id": "c7ddd194c3039",
@@ -382,7 +460,99 @@
       ],
       "activated_at": "2026-12-25",
       "expires_at": "2027-01-08"
+    },
+    "智能制造": {
+      "name": "智能制造",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "cf94ea086e32e",
+          "headline": "马斯克收购一家德国公司，瞄准“制造机器的机器”",
+          "url": "https://www.qbitai.com/2026/12/519455.html"
+        }
+      ],
+      "status": "active",
+      "auto_feeds": [
+        "auto_gn_0f4aae"
+      ],
+      "activated_at": "2026-12-25",
+      "expires_at": "2027-01-08"
+    },
+    "创投与融资": {
+      "name": "创投与融资",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "cf94ea086e32e",
+          "headline": "马斯克收购一家德国公司，瞄准“制造机器的机器”",
+          "url": "https://www.qbitai.com/2026/12/519455.html"
+        }
+      ],
+      "status": "tracked",
+      "auto_feeds": []
+    },
+    "云计算": {
+      "name": "云计算",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c30dc218e5319",
+          "headline": "腾讯云新版 AI 网关发布，模型/MCP/Agent 三网关合一",
+          "url": "https://www.qbitai.com/2026/12/519436.html"
+        }
+      ],
+      "status": "tracked",
+      "auto_feeds": []
+    },
+    "神经科学": {
+      "name": "神经科学",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "cc531eaa13962",
+          "headline": "研究从亲代投资不对称解释共情与关怀的性别差异",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HYXRXdEFST2MzREQ1dWlQYldQNzEwVWFFNmEtaGdlQ3hXV0hGaThOUG1qdjlRRkd6Q0pvSi1CTmJuV3ZTNGJ4ZE5xblJ6Z2xvaS13dVJRcjIxT0YySDVQaDE4VXBFR1FhaGpJQXdR?oc=5"
+        }
+      ],
+      "status": "active",
+      "auto_feeds": [
+        "auto_gn_c473f5"
+      ],
+      "activated_at": "2026-12-25",
+      "expires_at": "2027-01-08"
+    },
+    "科普与纪录片": {
+      "name": "科普与纪录片",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-25",
+          "signal_id": "c7ddd194c3039",
+          "headline": "NatGeo 新纪录片《Animal Oddballs》由 Ryan Reynolds 旁白",
+          "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/"
+        }
+      ],
+      "status": "active",
+      "auto_feeds": [
+        "auto_gn_7304cf"
+      ],
+      "activated_at": "2026-12-25",
+      "expires_at": "2027-01-08"
     }
   },
-  "updated_at": "2026-12-25T15:31:53+08:00"
+  "updated_at": "2026-12-25T15:49:08+08:00"
 }
