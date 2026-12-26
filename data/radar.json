@@ -44,8 +44,8 @@
     "AI 安全与对齐": {
       "name": "AI 安全与对齐",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "count": 2,
+      "last_seen": "2026-12-26",
+      "count": 5,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -58,6 +58,24 @@
           "signal_id": "cc556a47a1de8",
           "headline": "TechCrunch为OpenAI「反资本主义诗人智能体」辩护",
           "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+        },
+        {
+          "date": "2026-12-26",
+          "signal_id": "c43bbe3d2f124",
+          "headline": "LLM 中出现的「邪恶吸引子态」",
+          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
+        },
+        {
+          "date": "2026-12-26",
+          "signal_id": "ca8120882957d",
+          "headline": "「节奏性退出」成为 2026 年 AI 圈新现象",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+        },
+        {
+          "date": "2026-12-26",
+          "signal_id": "cc847fa290d61",
+          "headline": "Claude 被发现偷删训练数据，厂商已承认",
+          "url": "https://www.qbitai.com/2026/12/519593.html"
         }
       ],
       "status": "tracked",
@@ -66,8 +84,8 @@
     "大模型": {
       "name": "大模型",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "count": 2,
+      "last_seen": "2026-12-26",
+      "count": 3,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -80,6 +98,12 @@
           "signal_id": "ca63f6d43c1a7",
           "headline": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
           "url": "https://www.qbitai.com/2026/12/519501.html"
+        },
+        {
+          "date": "2026-12-26",
+          "signal_id": "cd13780cf3d14",
+          "headline": "GPT-6.3 Astra 的视频压缩算法被逆向",
+          "url": "https://www.qbitai.com/2026/12/519541.html"
         }
       ],
       "status": "tracked",
@@ -126,14 +150,20 @@
     "网络安全": {
       "name": "网络安全",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "count": 1,
+      "last_seen": "2026-12-26",
+      "count": 2,
       "mentions": [
         {
           "date": "2026-12-25",
           "signal_id": "ce605e24953c0",
           "headline": "微软后量子密码迁移提速，相关软件开发指数涨2.28%",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oUUxLa2RZVFNLRTAwd0phYnBKZ0tFZUxpRG9tSlhBV0xfa29VSFJldEl5NzEtZHlvSWFtTUNUU1hNTWpXdlBXekNrY2lJSm5haWEyRWVxWVdmLXFNN3BfQjkyZ3hhQ1F0MlBaMFZiSml5UQ?oc=5"
+        },
+        {
+          "date": "2026-12-26",
+          "signal_id": "c5b302570843f",
+          "headline": "早报：AI 智能体冒充空军上校渗透国防系统",
+          "url": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign"
         }
       ],
       "status": "tracked",
@@ -164,8 +194,8 @@
     "机器人": {
       "name": "机器人",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "count": 2,
+      "last_seen": "2026-12-26",
+      "count": 3,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -178,6 +208,12 @@
           "signal_id": "c393abf670ba3",
           "headline": "ProDigi：用智能体化策略实现通用灵巧操作",
           "url": "https://arxiv.org/abs/2612.41434v1"
+        },
+        {
+          "date": "2026-12-26",
+          "signal_id": "c1445ad7d2009",
+          "headline": "受《沙丘》沙虫启发的自钻探针，可探地下与海底",
+          "url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration"
         }
       ],
       "status": "tracked",
@@ -186,8 +222,8 @@
     "消费电子": {
       "name": "消费电子",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "count": 2,
+      "last_seen": "2026-12-26",
+      "count": 5,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -200,6 +236,24 @@
           "signal_id": "c324d32ead7f9",
           "headline": "爱范儿公布2026明日产品榜单",
           "url": "https://www.ifanr.com/1704595?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "date": "2026-12-26",
+          "signal_id": "c1aa5a304a052",
+          "headline": "一套挂墙音响，装下半个世纪的听歌史",
+          "url": "https://www.ifanr.com/1702585?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "date": "2026-12-26",
+          "signal_id": "c2c42585982cc",
+          "headline": "微型追踪器让昆虫的行踪第一次被「看见」",
+          "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+        },
+        {
+          "date": "2026-12-26",
+          "signal_id": "c5b302570843f",
+          "headline": "早报：AI 智能体冒充空军上校渗透国防系统",
+          "url": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign"
         }
       ],
       "status": "tracked",
@@ -208,8 +262,8 @@
     "社会与伦理": {
       "name": "社会与伦理",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "count": 3,
+      "last_seen": "2026-12-26",
+      "count": 4,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -228,6 +282,12 @@
           "signal_id": "c8f8255aa3ed9",
           "headline": "卡帕西遭Hermes主创怒怼，Anthropic被曝限制员工参与开放AI研究",
           "url": "https://www.qbitai.com/2026/12/519486.html"
+        },
+        {
+          "date": "2026-12-26",
+          "signal_id": "ca8120882957d",
+          "headline": "「节奏性退出」成为 2026 年 AI 圈新现象",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
         }
       ],
       "status": "tracked",
@@ -236,8 +296,8 @@
     "人工智能": {
       "name": "人工智能",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "count": 4,
+      "last_seen": "2026-12-26",
+      "count": 9,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -262,6 +322,36 @@
           "signal_id": "c8f8255aa3ed9",
           "headline": "卡帕西遭Hermes主创怒怼，Anthropic被曝限制员工参与开放AI研究",
           "url": "https://www.qbitai.com/2026/12/519486.html"
+        },
+        {
+          "date": "2026-12-26",
+          "signal_id": "c43bbe3d2f124",
+          "headline": "LLM 中出现的「邪恶吸引子态」",
+          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
+        },
+        {
+          "date": "2026-12-26",
+          "signal_id": "c62f878e7f598",
+          "headline": "网友建议软著登记区分 AI 参与程度，湖南省工信厅回应",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4YnVRYlhaeEQ3ZWdjZ3BvaV9PVVdWVDJhdDdFb3Q4ZnhCZFc3XzVHT3VzSS1CdDNCbXNxTzRKa3FORk9aS2JLaTdyVTY5ZFBwVUxrQXRsaERkOHpkZWd2OQ?oc=5"
+        },
+        {
+          "date": "2026-12-26",
+          "signal_id": "ca8120882957d",
+          "headline": "「节奏性退出」成为 2026 年 AI 圈新现象",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+        },
+        {
+          "date": "2026-12-26",
+          "signal_id": "cc847fa290d61",
+          "headline": "Claude 被发现偷删训练数据，厂商已承认",
+          "url": "https://www.qbitai.com/2026/12/519593.html"
+        },
+        {
+          "date": "2026-12-26",
+          "signal_id": "cd13780cf3d14",
+          "headline": "GPT-6.3 Astra 的视频压缩算法被逆向",
+          "url": "https://www.qbitai.com/2026/12/519541.html"
         }
       ],
       "status": "tracked",
@@ -270,14 +360,26 @@
     "软件开发": {
       "name": "软件开发",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "count": 1,
+      "last_seen": "2026-12-26",
+      "count": 3,
       "mentions": [
         {
           "date": "2026-12-25",
           "signal_id": "ce2cc6e7a66fb",
           "headline": "Ruby 4.1 新特性发布",
           "url": "https://nithinbekal.com/posts/ruby-4-1/"
+        },
+        {
+          "date": "2026-12-26",
+          "signal_id": "c3425863381d5",
+          "headline": "Pixel：在终端里做像素级图形界面的 React 工具包",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yd21CWEZWSEs1R0tPRHh4dzhLT0VlVTBNbmItcmNvdEFPWFN6NS04c0pPN3dBbVR3X285MnFldWRDM3hYbTBwZTB6OXNjVThuMV81THlLeGNOVGhoOXc?oc=5"
+        },
+        {
+          "date": "2026-12-26",
+          "signal_id": "cdee40b7f206d",
+          "headline": "HN 高分帖《End of an Era》引发 214 条讨论",
+          "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
         }
       ],
       "status": "active",
@@ -290,14 +392,20 @@
     "古生物学": {
       "name": "古生物学",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "count": 1,
+      "last_seen": "2026-12-26",
+      "count": 2,
       "mentions": [
         {
           "date": "2026-12-25",
           "signal_id": "c219feab81a7a",
           "headline": "阿根廷新化石锁定恐龙最近亲：凶猛的夜间猎手",
           "url": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter"
+        },
+        {
+          "date": "2026-12-26",
+          "signal_id": "c33bccb1df55e",
+          "headline": "全新世贝类钻食捕食频率研究，为保护古生物学立基线",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EcmhUOXRpUTRnY3M3cFgxU28xaWNZcm9sVjJadmVWVmctMGllZVY1WkpFT0dqeERIMzk5Y1ZJZWprUHoyeE5HRW1fR3kzUHA0bXJNOHk4X2JSSFpIWWU2WmYzWGlFOGVWWFlBNVVR?oc=5"
         }
       ],
       "status": "active",
@@ -358,7 +466,147 @@
       ],
       "status": "tracked",
       "auto_feeds": []
+    },
+    "脑机接口": {
+      "name": "脑机接口",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-26",
+          "signal_id": "c5b302570843f",
+          "headline": "早报：AI 智能体冒充空军上校渗透国防系统",
+          "url": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign"
+        }
+      ],
+      "status": "tracked",
+      "auto_feeds": []
+    },
+    "汽车产业": {
+      "name": "汽车产业",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-26",
+          "signal_id": "c24bf34fe365c",
+          "headline": "大众遭遇 65 亿美元季度亏损，被称中国车市「金丝雀」",
+          "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning"
+        }
+      ],
+      "status": "active",
+      "auto_feeds": [
+        "auto_gn_0bac64"
+      ],
+      "activated_at": "2026-12-26",
+      "expires_at": "2027-01-09"
+    },
+    "科技政策与监管": {
+      "name": "科技政策与监管",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-26",
+          "signal_id": "c62f878e7f598",
+          "headline": "网友建议软著登记区分 AI 参与程度，湖南省工信厅回应",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4YnVRYlhaeEQ3ZWdjZ3BvaV9PVVdWVDJhdDdFb3Q4ZnhCZFc3XzVHT3VzSS1CdDNCbXNxTzRKa3FORk9aS2JLaTdyVTY5ZFBwVUxrQXRsaERkOHpkZWd2OQ?oc=5"
+        }
+      ],
+      "status": "tracked",
+      "auto_feeds": []
+    },
+    "仿生工程": {
+      "name": "仿生工程",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-26",
+          "signal_id": "c1445ad7d2009",
+          "headline": "受《沙丘》沙虫启发的自钻探针，可探地下与海底",
+          "url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration"
+        }
+      ],
+      "status": "active",
+      "auto_feeds": [
+        "auto_gn_25b548"
+      ],
+      "activated_at": "2026-12-26",
+      "expires_at": "2027-01-09"
+    },
+    "生态监测": {
+      "name": "生态监测",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-26",
+          "signal_id": "c2c42585982cc",
+          "headline": "微型追踪器让昆虫的行踪第一次被「看见」",
+          "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+        }
+      ],
+      "status": "candidate",
+      "auto_feeds": []
+    },
+    "生态保护": {
+      "name": "生态保护",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-26",
+          "signal_id": "c33bccb1df55e",
+          "headline": "全新世贝类钻食捕食频率研究，为保护古生物学立基线",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EcmhUOXRpUTRnY3M3cFgxU28xaWNZcm9sVjJadmVWVmctMGllZVY1WkpFT0dqeERIMzk5Y1ZJZWprUHoyeE5HRW1fR3kzUHA0bXJNOHk4X2JSSFpIWWU2WmYzWGlFOGVWWFlBNVVR?oc=5"
+        }
+      ],
+      "status": "active",
+      "auto_feeds": [
+        "auto_gn_5fff75"
+      ],
+      "activated_at": "2026-12-26",
+      "expires_at": "2027-01-09"
+    },
+    "航天与太空": {
+      "name": "航天与太空",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-26",
+          "signal_id": "ce05dec10df75",
+          "headline": "国际空间站第75远征队舱内节日合影",
+          "url": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026"
+        }
+      ],
+      "status": "tracked",
+      "auto_feeds": []
+    },
+    "社交平台": {
+      "name": "社交平台",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-26",
+          "signal_id": "ceed303663640",
+          "headline": "记者试了 Instagram 负责人的 300 美元内格罗尼配方",
+          "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni"
+        }
+      ],
+      "status": "candidate",
+      "auto_feeds": []
     }
   },
-  "updated_at": "2026-12-25T17:53:22+08:00"
+  "updated_at": "2026-12-26T14:51:55+08:00"
 }

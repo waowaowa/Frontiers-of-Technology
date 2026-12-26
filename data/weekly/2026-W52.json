@@ -2,19 +2,35 @@
   "week": "2026-W52",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-25T17:53:22+08:00",
-  "signal_count": 15,
+  "generated_at": "2026-12-26T14:51:55+08:00",
+  "signal_count": 30,
   "days_covered": [
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
   ],
   "track_counts": {
-    "A": 6,
-    "B": 5,
-    "C": 4
+    "A": 13,
+    "B": 10,
+    "C": 7
   },
-  "wildcard_count": 1,
-  "summary": "本周（2026-12-21 至 2026-12-27）共收录 15 条信号，覆盖 1 天：宏观共识 6 条、早期信号 5 条、奇点探索 4 条；共涉及 42 个实体。 发现 2 个待审批的新源候选域名。",
+  "wildcard_count": 2,
+  "summary": "本周（2026-12-21 至 2026-12-27）共收录 30 条信号，覆盖 2 天：宏观共识 13 条、早期信号 10 条、奇点探索 7 条；共涉及 78 个实体。 发现 4 个待审批的新源候选域名。",
   "highlights": [
+    {
+      "id": "c1445ad7d2009",
+      "date": "2026-12-26",
+      "track": "C",
+      "track_name": "奇点探索",
+      "headline": "受《沙丘》沙虫启发的自钻探针，可探地下与海底",
+      "fact": "Space.com 报道称，一款受《沙丘》沙虫运动启发的自钻孔探针，可为探测地表以下提供新方法。",
+      "url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
+      "source": {
+        "id": "space_com",
+        "name": "Space.com",
+        "lang": "en"
+      },
+      "wildcard": true
+    },
     {
       "id": "c1cf72133ba84",
       "date": "2026-12-25",
@@ -61,31 +77,16 @@
       "wildcard": false
     },
     {
-      "id": "c28332c26199e",
-      "date": "2026-12-25",
+      "id": "c2c42585982cc",
+      "date": "2026-12-26",
       "track": "C",
       "track_name": "奇点探索",
-      "headline": "MIT科技评论：AI正在给人们一剂「未来冲击」",
-      "fact": "MIT 科技评论刊发书评，以约翰霍普金斯大学历史学者 Louis Hyman 的一次度假见闻切入，讨论 AI 带来的「未来冲击」。",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "headline": "微型追踪器让昆虫的行踪第一次被「看见」",
+      "fact": "MIT Technology Review 报道，研究者通过手机 App 上的蓝色小点，看到被标记昆虫从佛罗里达中部北上，途经盖恩斯维尔附近并在亚特兰大、田纳西东部再次出现。",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
       "source": {
         "id": "mit_tech_review",
         "name": "MIT Technology Review",
-        "lang": "en"
-      },
-      "wildcard": false
-    },
-    {
-      "id": "c219feab81a7a",
-      "date": "2026-12-25",
-      "track": "C",
-      "track_name": "奇点探索",
-      "headline": "阿根廷新化石锁定恐龙最近亲：凶猛的夜间猎手",
-      "fact": "Science 报道称，来自阿根廷的新化石为恐龙起源提供线索，其已知最近亲是一种凶猛的夜间捕食者。",
-      "url": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter",
-      "source": {
-        "id": "science_news",
-        "name": "Science News",
         "lang": "en"
       },
       "wildcard": false
@@ -94,7 +95,15 @@
   "top_entities": [
     {
       "name": "Hacker News",
-      "count": 2
+      "count": 4
+    },
+    {
+      "name": "爱范儿",
+      "count": 4
+    },
+    {
+      "name": "AI 安全与对齐",
+      "count": 3
     },
     {
       "name": "Anthropic",
@@ -105,7 +114,15 @@
       "count": 2
     },
     {
-      "name": "爱范儿",
+      "name": "智能体",
+      "count": 2
+    },
+    {
+      "name": "古生物学",
+      "count": 2
+    },
+    {
+      "name": "Space.com",
       "count": 2
     },
     {
@@ -114,22 +131,6 @@
     },
     {
       "name": "监督微调",
-      "count": 1
-    },
-    {
-      "name": "蛋白质序列",
-      "count": 1
-    },
-    {
-      "name": "卡帕西",
-      "count": 1
-    },
-    {
-      "name": "Hermes",
-      "count": 1
-    },
-    {
-      "name": "开放AI研究",
       "count": 1
     }
   ],
@@ -147,11 +148,25 @@
       "example_url": "https://nithinbekal.com/posts/ruby-4-1/",
       "example_title": "What's New in Ruby 4.1",
       "example_date": "2026-12-25"
+    },
+    {
+      "domain": "lesswrong.com",
+      "count": 1,
+      "example_url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "example_title": "Evil Attractor States in LLMs",
+      "example_date": "2026-12-26"
+    },
+    {
+      "domain": "highcaffeinecontent.com",
+      "count": 1,
+      "example_url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "example_title": "End of an Era",
+      "example_date": "2026-12-26"
     }
   ],
   "new_domain_note": "候选域名来自本周报道簇链接中尚未配置为数据源的域名。人工确认后，在 config/feeds.yaml 的 feeds 列表末尾追加对应 RSS 即可；系统不会自动添加任何源。",
   "radar": {
-    "updated_at": "2026-12-25T17:53:22+08:00",
+    "updated_at": "2026-12-26T14:51:55+08:00",
     "focus_areas": [
       "AI 安全与对齐",
       "云计算",
@@ -176,16 +191,35 @@
       "芯片与半导体",
       "量子计算"
     ],
-    "candidates": [],
+    "candidates": [
+      {
+        "name": "生态监测",
+        "count": 1,
+        "first_seen": "2026-12-26",
+        "last_seen": "2026-12-26",
+        "latest_headline": "微型追踪器让昆虫的行踪第一次被「看见」",
+        "latest_url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+        "latest_date": "2026-12-26"
+      },
+      {
+        "name": "社交平台",
+        "count": 1,
+        "first_seen": "2026-12-26",
+        "last_seen": "2026-12-26",
+        "latest_headline": "记者试了 Instagram 负责人的 300 美元内格罗尼配方",
+        "latest_url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+        "latest_date": "2026-12-26"
+      }
+    ],
     "active_explorations": [
       {
         "name": "古生物学",
-        "count": 1,
+        "count": 2,
         "first_seen": "2026-12-25",
-        "last_seen": "2026-12-25",
-        "latest_headline": "阿根廷新化石锁定恐龙最近亲：凶猛的夜间猎手",
-        "latest_url": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter",
-        "latest_date": "2026-12-25",
+        "last_seen": "2026-12-26",
+        "latest_headline": "全新世贝类钻食捕食频率研究，为保护古生物学立基线",
+        "latest_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EcmhUOXRpUTRnY3M3cFgxU28xaWNZcm9sVjJadmVWVmctMGllZVY1WkpFT0dqeERIMzk5Y1ZJZWprUHoyeE5HRW1fR3kzUHA0bXJNOHk4X2JSSFpIWWU2WmYzWGlFOGVWWFlBNVVR?oc=5",
+        "latest_date": "2026-12-26",
         "activated_at": "2026-12-25",
         "expires_at": "2027-01-08",
         "auto_feeds": [
@@ -208,16 +242,58 @@
       },
       {
         "name": "软件开发",
-        "count": 1,
+        "count": 3,
         "first_seen": "2026-12-25",
-        "last_seen": "2026-12-25",
-        "latest_headline": "Ruby 4.1 新特性发布",
-        "latest_url": "https://nithinbekal.com/posts/ruby-4-1/",
-        "latest_date": "2026-12-25",
+        "last_seen": "2026-12-26",
+        "latest_headline": "HN 高分帖《End of an Era》引发 214 条讨论",
+        "latest_url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+        "latest_date": "2026-12-26",
         "activated_at": "2026-12-25",
         "expires_at": "2027-01-08",
         "auto_feeds": [
           "auto_gn_a41622"
+        ]
+      },
+      {
+        "name": "仿生工程",
+        "count": 1,
+        "first_seen": "2026-12-26",
+        "last_seen": "2026-12-26",
+        "latest_headline": "受《沙丘》沙虫启发的自钻探针，可探地下与海底",
+        "latest_url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
+        "latest_date": "2026-12-26",
+        "activated_at": "2026-12-26",
+        "expires_at": "2027-01-09",
+        "auto_feeds": [
+          "auto_gn_25b548"
+        ]
+      },
+      {
+        "name": "汽车产业",
+        "count": 1,
+        "first_seen": "2026-12-26",
+        "last_seen": "2026-12-26",
+        "latest_headline": "大众遭遇 65 亿美元季度亏损，被称中国车市「金丝雀」",
+        "latest_url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+        "latest_date": "2026-12-26",
+        "activated_at": "2026-12-26",
+        "expires_at": "2027-01-09",
+        "auto_feeds": [
+          "auto_gn_0bac64"
+        ]
+      },
+      {
+        "name": "生态保护",
+        "count": 1,
+        "first_seen": "2026-12-26",
+        "last_seen": "2026-12-26",
+        "latest_headline": "全新世贝类钻食捕食频率研究，为保护古生物学立基线",
+        "latest_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EcmhUOXRpUTRnY3M3cFgxU28xaWNZcm9sVjJadmVWVmctMGllZVY1WkpFT0dqeERIMzk5Y1ZJZWprUHoyeE5HRW1fR3kzUHA0bXJNOHk4X2JSSFpIWWU2WmYzWGlFOGVWWFlBNVVR?oc=5",
+        "latest_date": "2026-12-26",
+        "activated_at": "2026-12-26",
+        "expires_at": "2027-01-09",
+        "auto_feeds": [
+          "auto_gn_5fff75"
         ]
       }
     ]

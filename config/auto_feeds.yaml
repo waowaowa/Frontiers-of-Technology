@@ -1,6 +1,6 @@
 # 由 src/radar.py 自动维护的探索源（自迭代）；人工可改 feeds.yaml 或把某条提升为正式源。
 version: 1
-updated_at: '2026-12-25T17:53:22+08:00'
+updated_at: '2026-12-26T14:51:55+08:00'
 feeds:
 - id: auto_gn_4b14b1
   name: 探索·古生物学·Google News
@@ -44,3 +44,45 @@ feeds:
   auto: true
   created_at: '2026-12-25'
   expires_at: '2027-01-08'
+- id: auto_gn_25b548
+  name: 探索·仿生工程·Google News
+  url: https://news.google.com/rss/search?q=%E4%BB%BF%E7%94%9F%E5%B7%A5%E7%A8%8B&hl=zh-CN&gl=CN&ceid=CN:zh-Hans
+  track: B
+  lang: zh
+  weight: 0.8
+  kind: media
+  type: rss
+  enabled: true
+  allow_empty: true
+  topic: 仿生工程
+  auto: true
+  created_at: '2026-12-26'
+  expires_at: '2027-01-09'
+- id: auto_gn_0bac64
+  name: 探索·汽车产业·Google News
+  url: https://news.google.com/rss/search?q=%E6%B1%BD%E8%BD%A6%E4%BA%A7%E4%B8%9A&hl=zh-CN&gl=CN&ceid=CN:zh-Hans
+  track: B
+  lang: zh
+  weight: 0.8
+  kind: media
+  type: rss
+  enabled: true
+  allow_empty: true
+  topic: 汽车产业
+  auto: true
+  created_at: '2026-12-26'
+  expires_at: '2027-01-09'
+- id: auto_gn_5fff75
+  name: 探索·生态保护·Google News
+  url: https://news.google.com/rss/search?q=%E7%94%9F%E6%80%81%E4%BF%9D%E6%8A%A4&hl=zh-CN&gl=CN&ceid=CN:zh-Hans
+  track: B
+  lang: zh
+  weight: 0.8
+  kind: media
+  type: rss
+  enabled: true
+  allow_empty: true
+  topic: 生态保护
+  auto: true
+  created_at: '2026-12-26'
+  expires_at: '2027-01-09'
