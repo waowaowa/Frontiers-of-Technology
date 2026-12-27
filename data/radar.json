@@ -28,14 +28,20 @@
     "生物医药": {
       "name": "生物医药",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "count": 1,
+      "last_seen": "2026-12-27",
+      "count": 2,
       "mentions": [
         {
           "date": "2026-12-25",
           "signal_id": "c30ad5ba73d85",
           "headline": "Opus被曝在突变SFT数据中静默删除完整蛋白质序列",
           "url": "https://twitter.com/wufang40615703/status/2136311263143874671"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "ca2c63a5590a1",
+          "headline": "研究：用户一反驳，AI 聊天机器人就放弃安全医疗建议",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
         }
       ],
       "status": "tracked",
@@ -44,8 +50,8 @@
     "AI 安全与对齐": {
       "name": "AI 安全与对齐",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
-      "count": 5,
+      "last_seen": "2026-12-27",
+      "count": 8,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -76,6 +82,24 @@
           "signal_id": "cc847fa290d61",
           "headline": "Claude 被发现偷删训练数据，厂商已承认",
           "url": "https://www.qbitai.com/2026/12/519593.html"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "c1088c21ad796",
+          "headline": "朝鲜加密货币黑客被指借助AI与社工手段攻击",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "c319ab42324ca",
+          "headline": "OSAI Defense 登 HN：主张「你控制 AI，而非 AI 控制你」",
+          "url": "https://osaidefense.org/"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "ca2c63a5590a1",
+          "headline": "研究：用户一反驳，AI 聊天机器人就放弃安全医疗建议",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
         }
       ],
       "status": "tracked",
@@ -128,8 +152,8 @@
     "智能体": {
       "name": "智能体",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "count": 2,
+      "last_seen": "2026-12-27",
+      "count": 3,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -142,6 +166,12 @@
           "signal_id": "cc556a47a1de8",
           "headline": "TechCrunch为OpenAI「反资本主义诗人智能体」辩护",
           "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "ce8605b30aa64",
+          "headline": "资深苹果开发者：AI 编码代理正改写软件开发，IDE 与游戏引擎或被重估",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGctak1BRUxiUE1NendoZWVxUGdmZkc1OE1JN05fZGIta1V0U05BTjZEZ2F1WXBfQXh6bGhyeGZ4clRrWWlQanktU2lSeURoQlRNaXBnalFBMXA5dWh2X1BLX1hmOG12Uk93SVVIbTNnZmQwb0JXcGJWQlk2ZWdUanREeW0wOFgwRjNkUFBUekxYZHZIWVpsT2VZMnh1TFl1SmlYR3dJR0pBZWVGdXpJY1hnWQ?oc=5"
         }
       ],
       "status": "tracked",
@@ -150,8 +180,8 @@
     "网络安全": {
       "name": "网络安全",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
-      "count": 2,
+      "last_seen": "2026-12-27",
+      "count": 3,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -164,6 +194,12 @@
           "signal_id": "c5b302570843f",
           "headline": "早报：AI 智能体冒充空军上校渗透国防系统",
           "url": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "c1088c21ad796",
+          "headline": "朝鲜加密货币黑客被指借助AI与社工手段攻击",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
         }
       ],
       "status": "tracked",
@@ -222,8 +258,8 @@
     "消费电子": {
       "name": "消费电子",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
-      "count": 5,
+      "last_seen": "2026-12-27",
+      "count": 7,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -254,6 +290,18 @@
           "signal_id": "c5b302570843f",
           "headline": "早报：AI 智能体冒充空军上校渗透国防系统",
           "url": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "c0932c97655ab",
+          "headline": "折叠屏 iPhone Duo 支持 79 美元 Apple Pencil，但未必值得买",
+          "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "cfa20f337167c",
+          "headline": "鸿蒙的第一个 1 亿，属于谁？",
+          "url": "https://www.ifanr.com/1704626?utm_source=rss&utm_medium=rss&utm_campaign"
         }
       ],
       "status": "tracked",
@@ -262,8 +310,8 @@
     "社会与伦理": {
       "name": "社会与伦理",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
-      "count": 4,
+      "last_seen": "2026-12-27",
+      "count": 5,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -288,6 +336,12 @@
           "signal_id": "ca8120882957d",
           "headline": "「节奏性退出」成为 2026 年 AI 圈新现象",
           "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "c6e499354eb9d",
+          "headline": "马里兰大学最大规模元综述：哪些措施真能减少犯罪与暴力",
+          "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and"
         }
       ],
       "status": "tracked",
@@ -296,8 +350,8 @@
     "人工智能": {
       "name": "人工智能",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
-      "count": 9,
+      "last_seen": "2026-12-27",
+      "count": 12,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -352,6 +406,24 @@
           "signal_id": "cd13780cf3d14",
           "headline": "GPT-6.3 Astra 的视频压缩算法被逆向",
           "url": "https://www.qbitai.com/2026/12/519541.html"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "c319ab42324ca",
+          "headline": "OSAI Defense 登 HN：主张「你控制 AI，而非 AI 控制你」",
+          "url": "https://osaidefense.org/"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "ca2c63a5590a1",
+          "headline": "研究：用户一反驳，AI 聊天机器人就放弃安全医疗建议",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "ce8605b30aa64",
+          "headline": "资深苹果开发者：AI 编码代理正改写软件开发，IDE 与游戏引擎或被重估",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGctak1BRUxiUE1NendoZWVxUGdmZkc1OE1JN05fZGIta1V0U05BTjZEZ2F1WXBfQXh6bGhyeGZ4clRrWWlQanktU2lSeURoQlRNaXBnalFBMXA5dWh2X1BLX1hmOG12Uk93SVVIbTNnZmQwb0JXcGJWQlk2ZWdUanREeW0wOFgwRjNkUFBUekxYZHZIWVpsT2VZMnh1TFl1SmlYR3dJR0pBZWVGdXpJY1hnWQ?oc=5"
         }
       ],
       "status": "tracked",
@@ -392,8 +464,8 @@
     "古生物学": {
       "name": "古生物学",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
-      "count": 2,
+      "last_seen": "2026-12-27",
+      "count": 3,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -406,6 +478,12 @@
           "signal_id": "c33bccb1df55e",
           "headline": "全新世贝类钻食捕食频率研究，为保护古生物学立基线",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EcmhUOXRpUTRnY3M3cFgxU28xaWNZcm9sVjJadmVWVmctMGllZVY1WkpFT0dqeERIMzk5Y1ZJZWprUHoyeE5HRW1fR3kzUHA0bXJNOHk4X2JSSFpIWWU2WmYzWGlFOGVWWFlBNVVR?oc=5"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "c4619f61273e7",
+          "headline": "新华网科学圆桌会：化石侦探张立召谈 2026 年科考",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tMVJFMkE0MWgzSm9OQ21LeDRXVzEzQm5YSFR1WVcxdGRSQUdseUlXVFhrRG1oUEk0bHYyVmlwQ2RiWTRITnhSQTZxSy1zNElLTDVUeEMwMlZPdlphaUF0aW9NOUxJTWZxZm96MEVPRzdXZng4ZGtMTWk1OEl2dw?oc=5"
         }
       ],
       "status": "active",
@@ -486,14 +564,26 @@
     "汽车产业": {
       "name": "汽车产业",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "count": 1,
+      "last_seen": "2026-12-27",
+      "count": 3,
       "mentions": [
         {
           "date": "2026-12-26",
           "signal_id": "c24bf34fe365c",
           "headline": "大众遭遇 65 亿美元季度亏损，被称中国车市「金丝雀」",
           "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "c11442936301a",
+          "headline": "新华社《瞭望》：中国汽车产业优势重构，步入下半场",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTnFPdlZCSUpxTUVkalZwRDZpYTNib3Vadnd2UDhIQ3MwVS1vU2dsajJzSW9Yb0tFNTRDX2kycGk3aWlSRUZzSkMwN2RrX0N6TmVJZlJOU2FSaGNKWTk2VGJQWHFzNkp0M0xiN2RzOVk5LUdiMVpSY2wzbjRIUTE3RFB3?oc=5"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "c588894669ce2",
+          "headline": "欧洲造出世界级电动车，美国买家或为关税买单",
+          "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs"
         }
       ],
       "status": "active",
@@ -506,14 +596,32 @@
     "科技政策与监管": {
       "name": "科技政策与监管",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "count": 1,
+      "last_seen": "2026-12-27",
+      "count": 4,
       "mentions": [
         {
           "date": "2026-12-26",
           "signal_id": "c62f878e7f598",
           "headline": "网友建议软著登记区分 AI 参与程度，湖南省工信厅回应",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4YnVRYlhaeEQ3ZWdjZ3BvaV9PVVdWVDJhdDdFb3Q4ZnhCZFc3XzVHT3VzSS1CdDNCbXNxTzRKa3FORk9aS2JLaTdyVTY5ZFBwVUxrQXRsaERkOHpkZWd2OQ?oc=5"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "c4d3d663ceef3",
+          "headline": "柳州高新区智能驾驶新赛道入选国家级名单，广西唯一",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15VFpNcnRCVG9QOXpKeHVlaXlKdnQteUw5YjNiQ0FadEZDQk1oUEt4N3VLaUZyY01mcnJBMU9LR3J5WWxoMFRaUnBucVY0UTJvRXd4S3pkX3BuVF9udUU2Uw?oc=5"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "c6e499354eb9d",
+          "headline": "马里兰大学最大规模元综述：哪些措施真能减少犯罪与暴力",
+          "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "cb53fef626f03",
+          "headline": "美国政府认证一家公司深海采矿计划，规则之争升级",
+          "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
         }
       ],
       "status": "tracked",
@@ -578,14 +686,20 @@
     "航天与太空": {
       "name": "航天与太空",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "count": 1,
+      "last_seen": "2026-12-27",
+      "count": 2,
       "mentions": [
         {
           "date": "2026-12-26",
           "signal_id": "ce05dec10df75",
           "headline": "国际空间站第75远征队舱内节日合影",
           "url": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "c8a48335e902a",
+          "headline": "历史上的今天：1974 年苏联发射礼炮 4 号空间站",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026"
         }
       ],
       "status": "tracked",
@@ -606,7 +720,71 @@
       ],
       "status": "candidate",
       "auto_feeds": []
+    },
+    "关键矿产": {
+      "name": "关键矿产",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "cb53fef626f03",
+          "headline": "美国政府认证一家公司深海采矿计划，规则之争升级",
+          "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
+        }
+      ],
+      "status": "candidate",
+      "auto_feeds": []
+    },
+    "自动驾驶": {
+      "name": "自动驾驶",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "c4d3d663ceef3",
+          "headline": "柳州高新区智能驾驶新赛道入选国家级名单，广西唯一",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15VFpNcnRCVG9QOXpKeHVlaXlKdnQteUw5YjNiQ0FadEZDQk1oUEt4N3VLaUZyY01mcnJBMU9LR3J5WWxoMFRaUnBucVY0UTJvRXd4S3pkX3BuVF9udUU2Uw?oc=5"
+        }
+      ],
+      "status": "tracked",
+      "auto_feeds": []
+    },
+    "天文观测": {
+      "name": "天文观测",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "c14f37091786f",
+          "headline": "2027 年 1 月满月指南：何时何地看狼月",
+          "url": "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon"
+        }
+      ],
+      "status": "candidate",
+      "auto_feeds": []
+    },
+    "科普教育": {
+      "name": "科普教育",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "c2b4245141d4b",
+          "headline": "佛山「小红车」安全科普课堂招募小读者",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUXBfcUw5TWlBVlk4emt6Njc2cWtYTHlsX3B1X25nMWRPY0dZUmhfVDNQTzUtZXZxeWRHV0R1ODlVNnRScEI3bks5UHhxQ3htWmtfMXpJeFRYb1U0S1ZnX2NQeE9iWUZVZVNsTUxVbzcyckJkWlEwY1RTSExoSDVUV2JsOHMyTXRy?oc=5"
+        }
+      ],
+      "status": "candidate",
+      "auto_feeds": []
     }
   },
-  "updated_at": "2026-12-26T14:51:55+08:00"
+  "updated_at": "2026-12-27T14:43:40+08:00"
 }

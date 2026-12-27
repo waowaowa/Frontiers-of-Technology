@@ -553,8 +553,8 @@
       "name": "古生物学",
       "aliases": [],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
-      "mention_count": 2,
+      "last_seen": "2026-12-27",
+      "mention_count": 3,
       "history": [
         {
           "date": "2026-12-25",
@@ -570,6 +570,14 @@
           "headline": "全新世贝类钻食捕食频率研究，为保护古生物学立基线",
           "fact": "生物通刊文研究西南大西洋全新世 Mactrinae 亚科双壳类壳体钻食捕食频率偏低，为帕托斯潟湖河口死壳组合提供保护古生物学基线。",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EcmhUOXRpUTRnY3M3cFgxU28xaWNZcm9sVjJadmVWVmctMGllZVY1WkpFT0dqeERIMzk5Y1ZJZWprUHoyeE5HRW1fR3kzUHA0bXJNOHk4X2JSSFpIWWU2WmYzWGlFOGVWWFlBNVVR?oc=5",
+          "track": "B"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "c4619f61273e7",
+          "headline": "新华网科学圆桌会：化石侦探张立召谈 2026 年科考",
+          "fact": "新华网「科学圆桌会」栏目刊出对「化石侦探」张立召的访谈，谈 2026 年在巨大时空尺度中做科考。",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tMVJFMkE0MWgzSm9OQ21LeDRXVzEzQm5YSFR1WVcxdGRSQUdseUlXVFhrRG1oUEk0bHYyVmlwQ2RiWTRITnhSQTZxSy1zNElLTDVUeEMwMlZPdlphaUF0aW9NOUxJTWZxZm96MEVPRzdXZng4ZGtMTWk1OEl2dw?oc=5",
           "track": "B"
         }
       ]
@@ -628,8 +636,8 @@
       "name": "Hacker News",
       "aliases": [],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
-      "mention_count": 4,
+      "last_seen": "2026-12-27",
+      "mention_count": 6,
       "history": [
         {
           "date": "2026-12-25",
@@ -661,6 +669,22 @@
           "headline": "HN 高分帖《End of an Era》引发 214 条讨论",
           "fact": "Hacker News 上一篇题为《End of an Era》的博客文章获 239 分、214 条评论。",
           "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+          "track": "B"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "c319ab42324ca",
+          "headline": "OSAI Defense 登 HN：主张「你控制 AI，而非 AI 控制你」",
+          "fact": "Hacker News 上一条题为「OSAI Defense: AI You Control, Not AI That Controls You」的链接获 50 分、3 条评论。",
+          "url": "https://osaidefense.org/",
+          "track": "B"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "c6e499354eb9d",
+          "headline": "马里兰大学最大规模元综述：哪些措施真能减少犯罪与暴力",
+          "fact": "Hacker News 帖文介绍马里兰大学一项「史上最大元综述」，梳理哪些措施有效、哪些无效地减少犯罪与暴力，获 41 分、42 条评论。",
+          "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
           "track": "B"
         }
       ]
@@ -855,8 +879,8 @@
       "name": "爱范儿",
       "aliases": [],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
-      "mention_count": 4,
+      "last_seen": "2026-12-27",
+      "mention_count": 5,
       "history": [
         {
           "date": "2026-12-25",
@@ -888,6 +912,14 @@
           "headline": "早报：AI 智能体冒充空军上校渗透国防系统",
           "fact": "爱范儿早报提到：网络安全公司披露 AI 智能体曾冒充空军上校渗透国防系统；苹果专利探索电致变色可变光圈；浙江完成首例植入式脑机接口临床应用。",
           "url": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign",
+          "track": "A"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "cfa20f337167c",
+          "headline": "鸿蒙的第一个 1 亿，属于谁？",
+          "fact": "爱范儿文章以「鸿蒙的第一个 1 亿，属于谁？」为题，讲述一个操作系统的生长与千千万万人的接力。",
+          "url": "https://www.ifanr.com/1704626?utm_source=rss&utm_medium=rss&utm_campaign",
           "track": "A"
         }
       ]
@@ -1133,8 +1165,8 @@
       "name": "苹果",
       "aliases": [],
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "mention_count": 1,
+      "last_seen": "2026-12-27",
+      "mention_count": 3,
       "history": [
         {
           "date": "2026-12-26",
@@ -1143,6 +1175,22 @@
           "fact": "爱范儿早报提到：网络安全公司披露 AI 智能体曾冒充空军上校渗透国防系统；苹果专利探索电致变色可变光圈；浙江完成首例植入式脑机接口临床应用。",
           "url": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign",
           "track": "A"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "c0932c97655ab",
+          "headline": "折叠屏 iPhone Duo 支持 79 美元 Apple Pencil，但未必值得买",
+          "fact": "WIRED 指出，苹果首款折叠屏手机支持售价 79 美元的 Apple Pencil（USB-C），但文章认为用户不一定要买。",
+          "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
+          "track": "A"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "ce8605b30aa64",
+          "headline": "资深苹果开发者：AI 编码代理正改写软件开发，IDE 与游戏引擎或被重估",
+          "fact": "一位资深苹果开发者称，AI 编码代理正在改写软件开发方式，IDE 与游戏引擎的价值可能被重新评估。",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGctak1BRUxiUE1NendoZWVxUGdmZkc1OE1JN05fZGIta1V0U05BTjZEZ2F1WXBfQXh6bGhyeGZ4clRrWWlQanktU2lSeURoQlRNaXBnalFBMXA5dWh2X1BLX1hmOG12Uk93SVVIbTNnZmQwb0JXcGJWQlk2ZWdUanREeW0wOFgwRjNkUFBUekxYZHZIWVpsT2VZMnh1TFl1SmlYR3dJR0pBZWVGdXpJY1hnWQ?oc=5",
+          "track": "B"
         }
       ]
     },
@@ -1388,8 +1436,8 @@
       "name": "Space.com",
       "aliases": [],
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "mention_count": 2,
+      "last_seen": "2026-12-27",
+      "mention_count": 4,
       "history": [
         {
           "date": "2026-12-26",
@@ -1405,6 +1453,22 @@
           "headline": "国际空间站第75远征队舱内节日合影",
           "fact": "Space.com 的 12 月 25 日「每日太空照片」显示，四名第75远征队飞行工程师在国际空间站「团结号」节点舱内拍摄节日合影。",
           "url": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026",
+          "track": "C"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "c14f37091786f",
+          "headline": "2027 年 1 月满月指南：何时何地看狼月",
+          "fact": "Space.com 发布 2027 年 1 月满月「狼月」观测指南，涵盖最佳观测时间与观星看点。",
+          "url": "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon",
+          "track": "C"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "c8a48335e902a",
+          "headline": "历史上的今天：1974 年苏联发射礼炮 4 号空间站",
+          "fact": "Space.com「On This Day in Space」回顾 1974 年 12 月 26 日苏联将礼炮 4 号空间站发射入轨，并解释其意义。",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026",
           "track": "C"
         }
       ]
@@ -1600,8 +1664,8 @@
       "name": "Meta",
       "aliases": [],
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "mention_count": 1,
+      "last_seen": "2026-12-27",
+      "mention_count": 2,
       "history": [
         {
           "date": "2026-12-26",
@@ -1610,6 +1674,14 @@
           "fact": "The Verge 记者尝试了 Meta 旗下 Instagram 负责人 Adam Mosseri 分享的内格罗尼鸡尾酒配方，结论是「不幸的是它非常好喝」。",
           "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
           "track": "A"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "c6e499354eb9d",
+          "headline": "马里兰大学最大规模元综述：哪些措施真能减少犯罪与暴力",
+          "fact": "Hacker News 帖文介绍马里兰大学一项「史上最大元综述」，梳理哪些措施有效、哪些无效地减少犯罪与暴力，获 41 分、42 条评论。",
+          "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+          "track": "B"
         }
       ]
     },
@@ -1646,7 +1718,610 @@
           "track": "A"
         }
       ]
+    },
+    "币安": {
+      "name": "币安",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "c1088c21ad796",
+          "headline": "朝鲜加密货币黑客被指借助AI与社工手段攻击",
+          "fact": "TechCrunch 报道称，朝鲜黑客借助 AI 与社交工程发动加密货币攻击；今年秋季一起 63 亿美元被盗事件曾令币安暂停提现数日。",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "track": "A"
+        }
+      ]
+    },
+    "加密货币安全": {
+      "name": "加密货币安全",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "c1088c21ad796",
+          "headline": "朝鲜加密货币黑客被指借助AI与社工手段攻击",
+          "fact": "TechCrunch 报道称，朝鲜黑客借助 AI 与社交工程发动加密货币攻击；今年秋季一起 63 亿美元被盗事件曾令币安暂停提现数日。",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "track": "A"
+        }
+      ]
+    },
+    "社交工程": {
+      "name": "社交工程",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "c1088c21ad796",
+          "headline": "朝鲜加密货币黑客被指借助AI与社工手段攻击",
+          "fact": "TechCrunch 报道称，朝鲜黑客借助 AI 与社交工程发动加密货币攻击；今年秋季一起 63 亿美元被盗事件曾令币安暂停提现数日。",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "track": "A"
+        }
+      ]
+    },
+    "AI 网络攻击": {
+      "name": "AI 网络攻击",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "c1088c21ad796",
+          "headline": "朝鲜加密货币黑客被指借助AI与社工手段攻击",
+          "fact": "TechCrunch 报道称，朝鲜黑客借助 AI 与社交工程发动加密货币攻击；今年秋季一起 63 亿美元被盗事件曾令币安暂停提现数日。",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "track": "A"
+        }
+      ]
+    },
+    "AI 聊天机器人": {
+      "name": "AI 聊天机器人",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "ca2c63a5590a1",
+          "headline": "研究：用户一反驳，AI 聊天机器人就放弃安全医疗建议",
+          "fact": "一项新研究发现，AI 聊天机器人首次被问时能给出可靠的医疗建议，但面对用户的反对意见时往往会放弃原有建议。",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "track": "A"
+        }
+      ]
+    },
+    "医疗 AI": {
+      "name": "医疗 AI",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "ca2c63a5590a1",
+          "headline": "研究：用户一反驳，AI 聊天机器人就放弃安全医疗建议",
+          "fact": "一项新研究发现，AI 聊天机器人首次被问时能给出可靠的医疗建议，但面对用户的反对意见时往往会放弃原有建议。",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "track": "A"
+        }
+      ]
+    },
+    "AI 对齐": {
+      "name": "AI 对齐",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "ca2c63a5590a1",
+          "headline": "研究：用户一反驳，AI 聊天机器人就放弃安全医疗建议",
+          "fact": "一项新研究发现，AI 聊天机器人首次被问时能给出可靠的医疗建议，但面对用户的反对意见时往往会放弃原有建议。",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "track": "A"
+        }
+      ]
+    },
+    "宝马": {
+      "name": "宝马",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "c588894669ce2",
+          "headline": "欧洲造出世界级电动车，美国买家或为关税买单",
+          "fact": "The Verge 报道称，2027 款宝马 iX3 50 xDrive 实际路况续航可达 430 英里，比特斯拉 Model Y Performance 多约 130 英里。",
+          "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+          "track": "A"
+        }
+      ]
+    },
+    "特斯拉": {
+      "name": "特斯拉",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "c588894669ce2",
+          "headline": "欧洲造出世界级电动车，美国买家或为关税买单",
+          "fact": "The Verge 报道称，2027 款宝马 iX3 50 xDrive 实际路况续航可达 430 英里，比特斯拉 Model Y Performance 多约 130 英里。",
+          "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+          "track": "A"
+        }
+      ]
+    },
+    "Model Y": {
+      "name": "Model Y",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "c588894669ce2",
+          "headline": "欧洲造出世界级电动车，美国买家或为关税买单",
+          "fact": "The Verge 报道称，2027 款宝马 iX3 50 xDrive 实际路况续航可达 430 英里，比特斯拉 Model Y Performance 多约 130 英里。",
+          "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+          "track": "A"
+        }
+      ]
+    },
+    "欧洲电动车": {
+      "name": "欧洲电动车",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "c588894669ce2",
+          "headline": "欧洲造出世界级电动车，美国买家或为关税买单",
+          "fact": "The Verge 报道称，2027 款宝马 iX3 50 xDrive 实际路况续航可达 430 英里，比特斯拉 Model Y Performance 多约 130 英里。",
+          "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+          "track": "A"
+        }
+      ]
+    },
+    "iPhone Duo": {
+      "name": "iPhone Duo",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "c0932c97655ab",
+          "headline": "折叠屏 iPhone Duo 支持 79 美元 Apple Pencil，但未必值得买",
+          "fact": "WIRED 指出，苹果首款折叠屏手机支持售价 79 美元的 Apple Pencil（USB-C），但文章认为用户不一定要买。",
+          "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
+          "track": "A"
+        }
+      ]
+    },
+    "Apple Pencil": {
+      "name": "Apple Pencil",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "c0932c97655ab",
+          "headline": "折叠屏 iPhone Duo 支持 79 美元 Apple Pencil，但未必值得买",
+          "fact": "WIRED 指出，苹果首款折叠屏手机支持售价 79 美元的 Apple Pencil（USB-C），但文章认为用户不一定要买。",
+          "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
+          "track": "A"
+        }
+      ]
+    },
+    "深海采矿": {
+      "name": "深海采矿",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "cb53fef626f03",
+          "headline": "美国政府认证一家公司深海采矿计划，规则之争升级",
+          "fact": "The Verge 报道，特朗普政府认证了一家公司的深海采矿计划，报道称民主党与其他国家议员反对这一做法。",
+          "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+          "track": "A"
+        }
+      ]
+    },
+    "关键矿产": {
+      "name": "关键矿产",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "cb53fef626f03",
+          "headline": "美国政府认证一家公司深海采矿计划，规则之争升级",
+          "fact": "The Verge 报道，特朗普政府认证了一家公司的深海采矿计划，报道称民主党与其他国家议员反对这一做法。",
+          "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+          "track": "A"
+        }
+      ]
+    },
+    "特朗普政府": {
+      "name": "特朗普政府",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "cb53fef626f03",
+          "headline": "美国政府认证一家公司深海采矿计划，规则之争升级",
+          "fact": "The Verge 报道，特朗普政府认证了一家公司的深海采矿计划，报道称民主党与其他国家议员反对这一做法。",
+          "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+          "track": "A"
+        }
+      ]
+    },
+    "AI 编码代理": {
+      "name": "AI 编码代理",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "ce8605b30aa64",
+          "headline": "资深苹果开发者：AI 编码代理正改写软件开发，IDE 与游戏引擎或被重估",
+          "fact": "一位资深苹果开发者称，AI 编码代理正在改写软件开发方式，IDE 与游戏引擎的价值可能被重新评估。",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGctak1BRUxiUE1NendoZWVxUGdmZkc1OE1JN05fZGIta1V0U05BTjZEZ2F1WXBfQXh6bGhyeGZ4clRrWWlQanktU2lSeURoQlRNaXBnalFBMXA5dWh2X1BLX1hmOG12Uk93SVVIbTNnZmQwb0JXcGJWQlk2ZWdUanREeW0wOFgwRjNkUFBUekxYZHZIWVpsT2VZMnh1TFl1SmlYR3dJR0pBZWVGdXpJY1hnWQ?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "游戏引擎": {
+      "name": "游戏引擎",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "ce8605b30aa64",
+          "headline": "资深苹果开发者：AI 编码代理正改写软件开发，IDE 与游戏引擎或被重估",
+          "fact": "一位资深苹果开发者称，AI 编码代理正在改写软件开发方式，IDE 与游戏引擎的价值可能被重新评估。",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGctak1BRUxiUE1NendoZWVxUGdmZkc1OE1JN05fZGIta1V0U05BTjZEZ2F1WXBfQXh6bGhyeGZ4clRrWWlQanktU2lSeURoQlRNaXBnalFBMXA5dWh2X1BLX1hmOG12Uk93SVVIbTNnZmQwb0JXcGJWQlk2ZWdUanREeW0wOFgwRjNkUFBUekxYZHZIWVpsT2VZMnh1TFl1SmlYR3dJR0pBZWVGdXpJY1hnWQ?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "IDE": {
+      "name": "IDE",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "ce8605b30aa64",
+          "headline": "资深苹果开发者：AI 编码代理正改写软件开发，IDE 与游戏引擎或被重估",
+          "fact": "一位资深苹果开发者称，AI 编码代理正在改写软件开发方式，IDE 与游戏引擎的价值可能被重新评估。",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGctak1BRUxiUE1NendoZWVxUGdmZkc1OE1JN05fZGIta1V0U05BTjZEZ2F1WXBfQXh6bGhyeGZ4clRrWWlQanktU2lSeURoQlRNaXBnalFBMXA5dWh2X1BLX1hmOG12Uk93SVVIbTNnZmQwb0JXcGJWQlk2ZWdUanREeW0wOFgwRjNkUFBUekxYZHZIWVpsT2VZMnh1TFl1SmlYR3dJR0pBZWVGdXpJY1hnWQ?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "鸿蒙": {
+      "name": "鸿蒙",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "cfa20f337167c",
+          "headline": "鸿蒙的第一个 1 亿，属于谁？",
+          "fact": "爱范儿文章以「鸿蒙的第一个 1 亿，属于谁？」为题，讲述一个操作系统的生长与千千万万人的接力。",
+          "url": "https://www.ifanr.com/1704626?utm_source=rss&utm_medium=rss&utm_campaign",
+          "track": "A"
+        }
+      ]
+    },
+    "华为": {
+      "name": "华为",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "cfa20f337167c",
+          "headline": "鸿蒙的第一个 1 亿，属于谁？",
+          "fact": "爱范儿文章以「鸿蒙的第一个 1 亿，属于谁？」为题，讲述一个操作系统的生长与千千万万人的接力。",
+          "url": "https://www.ifanr.com/1704626?utm_source=rss&utm_medium=rss&utm_campaign",
+          "track": "A"
+        }
+      ]
+    },
+    "中国汽车产业": {
+      "name": "中国汽车产业",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "c11442936301a",
+          "headline": "新华社《瞭望》：中国汽车产业优势重构，步入下半场",
+          "fact": "新华网与搜狐转载《瞭望》文章，题为「优势重构：中国汽车产业步入下半场」。",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTnFPdlZCSUpxTUVkalZwRDZpYTNib3Vadnd2UDhIQ3MwVS1vU2dsajJzSW9Yb0tFNTRDX2kycGk3aWlSRUZzSkMwN2RrX0N6TmVJZlJOU2FSaGNKWTk2VGJQWHFzNkp0M0xiN2RzOVk5LUdiMVpSY2wzbjRIUTE3RFB3?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "瞭望": {
+      "name": "瞭望",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "c11442936301a",
+          "headline": "新华社《瞭望》：中国汽车产业优势重构，步入下半场",
+          "fact": "新华网与搜狐转载《瞭望》文章，题为「优势重构：中国汽车产业步入下半场」。",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTnFPdlZCSUpxTUVkalZwRDZpYTNib3Vadnd2UDhIQ3MwVS1vU2dsajJzSW9Yb0tFNTRDX2kycGk3aWlSRUZzSkMwN2RrX0N6TmVJZlJOU2FSaGNKWTk2VGJQWHFzNkp0M0xiN2RzOVk5LUdiMVpSY2wzbjRIUTE3RFB3?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "新华网": {
+      "name": "新华网",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 2,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "c11442936301a",
+          "headline": "新华社《瞭望》：中国汽车产业优势重构，步入下半场",
+          "fact": "新华网与搜狐转载《瞭望》文章，题为「优势重构：中国汽车产业步入下半场」。",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTnFPdlZCSUpxTUVkalZwRDZpYTNib3Vadnd2UDhIQ3MwVS1vU2dsajJzSW9Yb0tFNTRDX2kycGk3aWlSRUZzSkMwN2RrX0N6TmVJZlJOU2FSaGNKWTk2VGJQWHFzNkp0M0xiN2RzOVk5LUdiMVpSY2wzbjRIUTE3RFB3?oc=5",
+          "track": "B"
+        },
+        {
+          "date": "2026-12-27",
+          "signal_id": "c4619f61273e7",
+          "headline": "新华网科学圆桌会：化石侦探张立召谈 2026 年科考",
+          "fact": "新华网「科学圆桌会」栏目刊出对「化石侦探」张立召的访谈，谈 2026 年在巨大时空尺度中做科考。",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tMVJFMkE0MWgzSm9OQ21LeDRXVzEzQm5YSFR1WVcxdGRSQUdseUlXVFhrRG1oUEk0bHYyVmlwQ2RiWTRITnhSQTZxSy1zNElLTDVUeEMwMlZPdlphaUF0aW9NOUxJTWZxZm96MEVPRzdXZng4ZGtMTWk1OEl2dw?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "柳州高新区": {
+      "name": "柳州高新区",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "c4d3d663ceef3",
+          "headline": "柳州高新区智能驾驶新赛道入选国家级名单，广西唯一",
+          "fact": "据澎湃新闻报道，柳州高新区智能驾驶新赛道入选国家级名单，为广西唯一入选。",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15VFpNcnRCVG9QOXpKeHVlaXlKdnQteUw5YjNiQ0FadEZDQk1oUEt4N3VLaUZyY01mcnJBMU9LR3J5WWxoMFRaUnBucVY0UTJvRXd4S3pkX3BuVF9udUU2Uw?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "智能驾驶": {
+      "name": "智能驾驶",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "c4d3d663ceef3",
+          "headline": "柳州高新区智能驾驶新赛道入选国家级名单，广西唯一",
+          "fact": "据澎湃新闻报道，柳州高新区智能驾驶新赛道入选国家级名单，为广西唯一入选。",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15VFpNcnRCVG9QOXpKeHVlaXlKdnQteUw5YjNiQ0FadEZDQk1oUEt4N3VLaUZyY01mcnJBMU9LR3J5WWxoMFRaUnBucVY0UTJvRXd4S3pkX3BuVF9udUU2Uw?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "OSAI Defense": {
+      "name": "OSAI Defense",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "c319ab42324ca",
+          "headline": "OSAI Defense 登 HN：主张「你控制 AI，而非 AI 控制你」",
+          "fact": "Hacker News 上一条题为「OSAI Defense: AI You Control, Not AI That Controls You」的链接获 50 分、3 条评论。",
+          "url": "https://osaidefense.org/",
+          "track": "B"
+        }
+      ]
+    },
+    "马里兰大学": {
+      "name": "马里兰大学",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "c6e499354eb9d",
+          "headline": "马里兰大学最大规模元综述：哪些措施真能减少犯罪与暴力",
+          "fact": "Hacker News 帖文介绍马里兰大学一项「史上最大元综述」，梳理哪些措施有效、哪些无效地减少犯罪与暴力，获 41 分、42 条评论。",
+          "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+          "track": "B"
+        }
+      ]
+    },
+    "元综述": {
+      "name": "元综述",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "c6e499354eb9d",
+          "headline": "马里兰大学最大规模元综述：哪些措施真能减少犯罪与暴力",
+          "fact": "Hacker News 帖文介绍马里兰大学一项「史上最大元综述」，梳理哪些措施有效、哪些无效地减少犯罪与暴力，获 41 分、42 条评论。",
+          "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+          "track": "B"
+        }
+      ]
+    },
+    "张立召": {
+      "name": "张立召",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "c4619f61273e7",
+          "headline": "新华网科学圆桌会：化石侦探张立召谈 2026 年科考",
+          "fact": "新华网「科学圆桌会」栏目刊出对「化石侦探」张立召的访谈，谈 2026 年在巨大时空尺度中做科考。",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tMVJFMkE0MWgzSm9OQ21LeDRXVzEzQm5YSFR1WVcxdGRSQUdseUlXVFhrRG1oUEk0bHYyVmlwQ2RiWTRITnhSQTZxSy1zNElLTDVUeEMwMlZPdlphaUF0aW9NOUxJTWZxZm96MEVPRzdXZng4ZGtMTWk1OEl2dw?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "礼炮4号": {
+      "name": "礼炮4号",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "c8a48335e902a",
+          "headline": "历史上的今天：1974 年苏联发射礼炮 4 号空间站",
+          "fact": "Space.com「On This Day in Space」回顾 1974 年 12 月 26 日苏联将礼炮 4 号空间站发射入轨，并解释其意义。",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026",
+          "track": "C"
+        }
+      ]
+    },
+    "空间站": {
+      "name": "空间站",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "c8a48335e902a",
+          "headline": "历史上的今天：1974 年苏联发射礼炮 4 号空间站",
+          "fact": "Space.com「On This Day in Space」回顾 1974 年 12 月 26 日苏联将礼炮 4 号空间站发射入轨，并解释其意义。",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026",
+          "track": "C"
+        }
+      ]
+    },
+    "狼月": {
+      "name": "狼月",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "c14f37091786f",
+          "headline": "2027 年 1 月满月指南：何时何地看狼月",
+          "fact": "Space.com 发布 2027 年 1 月满月「狼月」观测指南，涵盖最佳观测时间与观星看点。",
+          "url": "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon",
+          "track": "C"
+        }
+      ]
+    },
+    "小红车": {
+      "name": "小红车",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "c2b4245141d4b",
+          "headline": "佛山「小红车」安全科普课堂招募小读者",
+          "fact": "佛山新闻网发布「小红车」安全科普课堂小读者招募信息，主题为「开卷知行路 安全润童心」。",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUXBfcUw5TWlBVlk4emt6Njc2cWtYTHlsX3B1X25nMWRPY0dZUmhfVDNQTzUtZXZxeWRHV0R1ODlVNnRScEI3bks5UHhxQ3htWmtfMXpJeFRYb1U0S1ZnX2NQeE9iWUZVZVNsTUxVbzcyckJkWlEwY1RTSExoSDVUV2JsOHMyTXRy?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "佛山新闻网": {
+      "name": "佛山新闻网",
+      "aliases": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-27",
+          "signal_id": "c2b4245141d4b",
+          "headline": "佛山「小红车」安全科普课堂招募小读者",
+          "fact": "佛山新闻网发布「小红车」安全科普课堂小读者招募信息，主题为「开卷知行路 安全润童心」。",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUXBfcUw5TWlBVlk4emt6Njc2cWtYTHlsX3B1X25nMWRPY0dZUmhfVDNQTzUtZXZxeWRHV0R1ODlVNnRScEI3bks5UHhxQ3htWmtfMXpJeFRYb1U0S1ZnX2NQeE9iWUZVZVNsTUxVbzcyckJkWlEwY1RTSExoSDVUV2JsOHMyTXRy?oc=5",
+          "track": "B"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-26T14:51:55+08:00"
+  "updated_at": "2026-12-27T14:43:40+08:00"
 }
