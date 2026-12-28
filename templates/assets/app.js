@@ -540,12 +540,15 @@
       '<h2 class="drawer-title">' + esc(record.headline || record.original_title) + '</h2>' +
       '<div class="drawer-entities">' + entityTagsHTML(record) + (record.wildcard ? '<span class="wildcard-chip">🛸 奇点信号</span>' : '') + '</div>' +
       (record.trend ? '<div class="clue-box"><div class="section-label">线索追踪 · LEDGER UPDATE</div><p>' + esc(record.trend) + '</p></div>' : '') +
+      (record.deep_read ? '<div class="deepread-box"><div class="section-label">站内精读 · FULL STORY（原文编译，微信内直接读）</div>' +
+        String(record.deep_read).split(/\n\s*\n/).map(function (paragraph) { return '<p>' + esc(paragraph) + '</p>'; }).join('') +
+        '<p class="deepread-note">由流水线在海外节点抓取原文后编译，免跳转外网；如需核对，原始报道链接见下方（外网链接需梯子环境）。</p></div>' : '') +
       '<div class="drawer-section"><div class="section-label">核心事实 · CORE FACT</div><p class="drawer-text">' + esc(record.fact) + '</p></div>' +
       (record.insight ? '<div class="drawer-section"><div class="section-label">价值与趋势解读 · STRATEGIC IMPACT</div><p class="drawer-text">' + esc(record.insight) + '</p></div>' : '') +
       (risk ? '<div class="risk-box"><div class="risk-box-head"><span class="label">反方 / 风险视角 · COUNTER-VIEW</span>' +
         '<span class="tag">' + esc(riskTag) + '</span></div><p>' + esc(riskBody) + '</p></div>' : '') +
       (record.concept ? '<div class="concept-box"><div class="section-label">大白话概念卡 · CONCEPT</div><p>' + esc(record.concept) + '</p></div>' : '') +
-      (sources ? '<div class="drawer-section"><div class="section-label">相关报道簇 · SOURCE CLUSTER</div><div class="source-list">' + sources + '</div></div>' : '') +
+      (sources ? '<div class="drawer-section"><div class="section-label">相关报道簇 · SOURCE CLUSTER · 外网原文需梯子</div><div class="source-list">' + sources + '</div></div>' : '') +
       '<div class="drawer-section"><div class="section-label">SOURCE · 信源</div><p class="drawer-text">' +
         esc((record.source && record.source.name) || '—') + ' · ' + esc(fmtDateDot(record.date || '')) +
         (record.source && record.source.lang ? ' · ' + esc(record.source.lang) : '') + '</p></div>';

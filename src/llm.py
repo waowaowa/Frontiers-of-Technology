@@ -297,6 +297,93 @@ def group_events(candidates: list[dict[str, Any]]) -> list[list[str]]:
     return groups
 
 
+# ============================================================
+# 站内精读（原文编译）：把原文正文段落编译成中文长摘要
+# ============================================================
+
+DEEP_READ_SCHEMA: dict[str, Any] = {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "required": ["items"],
+    "additionalProperties": False,
+    "properties": {
+        "items": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 30,
+            "items": {
+                "type": "object",
+                "required": ["id", "summary"],
+                "additionalProperties": False,
+                "properties": {
+                    "id": {"type": "string", "minLength": 1},
+                    "summary": {"type": "string"},
+                },
+            },
+        }
+    },
+}
+_DEEP_READ_VALIDATOR = Draft202012Validator(DEEP_READ_SCHEMA)
+
+DEEP_READ_SYSTEM_PROMPT = """你是严谨的科技情报编辑。
+规则：
+1. 只根据用户提供的网页正文摘录写作，禁止编造正文中没有的数字、引述、人物或事实。
+2. 输出必须是一个严格合法的 JSON 对象，不要输出 Markdown 代码块、注释或任何额外文字。
+3. 全部使用简体中文写作，专有名词可保留原文。"""
+
+
+def build_deep_read_messages(articles: list[dict[str, Any]]) -> list[dict[str, str]]:
+    instruction = (
+        f"下面是 {len(articles)} 篇已抓取的文章正文摘录（可能被截断，也可能是付费墙/反爬导致的残缺内容）。\n"
+        "请为每篇写一段中文「站内精读」编译稿，让读者不必跳转外网原文即可掌握要点。\n"
+        '只输出如下结构的 JSON：{"items":[{"id":"原样返回 id","summary":"中文编译稿"}]}\n'
+        "硬性规则：\n"
+        "1. summary 每条 250-450 字，按「背景 / 关键事实与数据 / 各方观点或影响 / 结论或待观察点」组织，"
+        "写成 2-4 个自然段（段落之间用 \\n\\n 分隔），不要用 Markdown 标题、列表或加粗。\n"
+        "2. 忠于给出的正文：不得编造数字、引述、人物；正文残缺或没有足够信息时，summary 必须填空字符串 \"\"。\n"
+        "3. 每个候选 id 都要在 items 中出现一次，不得遗漏或新增 id。\n"
+        "文章列表：\n" + json.dumps(articles, ensure_ascii=False)
+    )
+    return [
+        {"role": "system", "content": DEEP_READ_SYSTEM_PROMPT},
+        {"role": "user", "content": instruction},
+    ]
+
+
+def validate_deep_read(data: dict[str, Any], candidate_ids: set[str]) -> dict[str, Any]:
+    errors = sorted(_DEEP_READ_VALIDATOR.iter_errors(data), key=lambda err: list(err.absolute_path))
+    if errors:
+        first = errors[0]
+        path = ".".join(str(part) for part in first.absolute_path) or "(root)"
+        raise ValueError(f"精读 JSON Schema 校验失败 @ {path}: {first.message}")
+    seen: set[str] = set()
+    for item in data["items"]:
+        if item["id"] not in candidate_ids:
+            raise ValueError(f"精读结果包含未知 id: {item['id']}")
+        if item["id"] in seen:
+            raise ValueError(f"精读结果重复出现 id: {item['id']}")
+        seen.add(item["id"])
+        item["summary"] = item["summary"].strip()
+    return data
+
+
+def deep_read(articles: list[dict[str, Any]], settings: dict[str, Any] | None = None) -> dict[str, str]:
+    """编译原文 → {signal_id: 中文精读}；全部提供方失败抛 LLMUnavailable（由调用方决定是否忽略）。"""
+    if not articles:
+        return {}
+    candidate_ids = {str(article["id"]) for article in articles}
+    provider, data, attempt = _run_with_providers(
+        lambda: build_deep_read_messages(articles),
+        lambda raw: validate_deep_read(parse_json_object(raw), candidate_ids),
+    )
+    summaries = {str(item["id"]): item["summary"] for item in data["items"] if item["summary"]}
+    logger.info(
+        "LLM 站内精读成功：provider=%s model=%s articles=%d 有效=%d attempts=%d",
+        provider.name, provider.model, len(articles), len(summaries), attempt,
+    )
+    return summaries
+
+
 def _chat(provider: Provider, messages: list[dict[str, str]]) -> str:
     client = OpenAI(
         api_key=provider.api_key,

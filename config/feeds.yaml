@@ -59,6 +59,14 @@ settings:
     arxiv: true             # 有英文关键词映射时追加 arXiv 关键词源
     hacker_news: true       # 有英文关键词映射时追加 HN 搜索源
 
+  # ---- 站内精读（原文编译）：Actions 海外节点抓原文正文 → LLM 编译中文长摘要 → 记录 deep_read 字段 ----
+  # 作用：微信内置浏览器打不开国外原文（开梯子又影响微信），在站内直接读完原文要点，不必跳转外网
+  deep_read:
+    enabled: true
+    top_n: 5                # 对 Top N 条最重要信号做原文抓取 + 编译（控制耗时与 Token）
+    max_chars: 2600         # 每篇送入 LLM 的正文摘录上限
+    fetch_timeout: 15       # 单篇原文抓取超时（秒）
+
 tracks:
   A:
     name: 宏观共识

@@ -10,8 +10,8 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
+from src import deepread, llm, push, radar
 from src import entities as entity_ledger
-from src import llm, push, radar
 from src.cluster import Cluster, cluster_items, merge_clusters
 from src.config import PROJECT_ROOT, env, load_config, load_env
 from src.fetch import Item, fetch_all
@@ -240,12 +240,68 @@ def build_fallback(selected: list[Cluster]) -> dict[str, Any]:
     }
 
 
+def build_deep_reads(
+    result: dict[str, Any],
+    selected: list[Cluster],
+    settings: dict[str, Any],
+) -> dict[str, str]:
+    """站内精读：抓取 Top N 原文正文并编译成中文长摘要（任何失败只返回空字典，不影响主流程）。"""
+    cfg = settings.get("deep_read") or {}
+    if not cfg.get("enabled", True) or result.get("degraded"):
+        return {}
+    top_n = max(1, int(cfg.get("top_n", 5)))
+    max_chars = max(400, int(cfg.get("max_chars", 2600)))
+    timeout = float(cfg.get("fetch_timeout", 15))
+    by_id = {cluster.id: cluster for cluster in selected}
+    articles: list[dict[str, Any]] = []
+    for llm_item in result.get("items", []):
+        if len(articles) >= top_n:
+            break
+        cluster = by_id.get(llm_item.get("id"))
+        if cluster is None:
+            continue
+        rep = cluster.representative
+        if not rep.url:
+            continue
+        articles.append(
+            {
+                "id": cluster.id,
+                "title": str(llm_item.get("headline") or rep.title),
+                "source": rep.source_name,
+                "url": rep.url,
+            }
+        )
+    if not articles:
+        return {}
+    try:
+        texts = deepread.fetch_article_texts(articles, max_chars=max_chars, timeout=timeout)
+    except Exception as exc:  # noqa: BLE001
+        logger.warning("站内精读正文抓取异常，已跳过：%s", exc)
+        return {}
+    usable = [dict(article, text=texts.get(article["id"], "")) for article in articles]
+    usable = [article for article in usable if len(article["text"]) >= 120]
+    if not usable:
+        logger.info("站内精读：Top %d 篇原文均未抓到可用正文（付费墙/反爬/超时），本轮跳过", len(articles))
+        return {}
+    try:
+        summaries = llm.deep_read(usable, settings)
+    except llm.LLMUnavailable as exc:
+        logger.warning("站内精读 LLM 不可用，已跳过：%s", exc)
+        return {}
+    except Exception as exc:  # noqa: BLE001
+        logger.warning("站内精读 LLM 异常，已跳过：%s", exc)
+        return {}
+    logger.info("站内精读：抓取正文 %d/%d 篇，编译成功 %d 篇", len(usable), len(articles), len(summaries))
+    return summaries
+
+
 def build_records(
     date_str: str,
     clusters: list[Cluster],
     result: dict[str, Any],
     tracks: dict[str, Any],
     alias_index: entity_ledger.AliasIndex,
+    deep_read_map: dict[str, str] | None = None,
 ) -> list[dict[str, Any]]:
     """把 LLM 输出与本地事件簇合并成落盘记录；URL 一律取自本地抓取结果，不信任模型给出的链接。"""
     by_id = {cluster.id: cluster for cluster in clusters}
@@ -303,6 +359,7 @@ def build_records(
                 "trend": trend,
                 "entities": entities,
                 "fields": [str(label).strip() for label in (llm_item.get("fields") or []) if str(label).strip()][:4],
+                "deep_read": (deep_read_map or {}).get(cluster.id, ""),
                 "original_title": rep.title,
                 "summary_input": rep.summary,
                 "url": rep.url,
@@ -546,7 +603,12 @@ def run_pipeline(
         logger.exception("LLM 处理出现意外错误，降级为标题速览：%s", exc)
         result = build_fallback(selected)
 
-    records = build_records(date_str, selected, result, tracks, alias_index)
+    deep_read_map: dict[str, str] = {}
+    try:
+        deep_read_map = build_deep_reads(result, selected, settings)
+    except Exception as exc:  # noqa: BLE001
+        logger.warning("站内精读处理异常，已跳过：%s", exc)
+    records = build_records(date_str, selected, result, tracks, alias_index, deep_read_map)
     data_path = save_jsonl(date_str, records)
     logger.info(
         "已写入 %s（%d 条，LLM=%s/%s，降级=%s）",
@@ -601,6 +663,7 @@ def run_pipeline(
         "push": push_result,
         "site_build": None,
         "radar": radar_info,
+        "deep_read_count": len(deep_read_map),
     }
     # 先写健康日志再构建静态站：站点健康页才能包含本次运行（否则当天健康状态会落后一天）
     save_health(date_str, feed_health, health_extra)
