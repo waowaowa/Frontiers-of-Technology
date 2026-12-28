@@ -472,9 +472,18 @@
       "name": "人工智能",
       "aliases": [],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "mention_count": 0,
-      "history": []
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c5b82e33a9ce1",
+          "headline": "AI 写的 RGB 灯控程序关不了灯，氛围编程仍不成熟",
+          "fact": "有报道称，一段由 AI 编写的 Windows 11 RGB 灯控程序无法关闭灯光，被用来说明“氛围编程”距离成熟仍有距离。",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OYjFfNkpFOEdodWE3RnZ4dU52V3N5Wks2S3FIUWFtVUh5Q0tNMk1XSmlfU1VTREN1Y2V6dlRzNDNHNjB3NWJpOEg0WUtzMWZvcmc?oc=5",
+          "track": "B"
+        }
+      ]
     },
     "约翰斯·霍普金斯大学": {
       "name": "约翰斯·霍普金斯大学",
@@ -636,8 +645,8 @@
       "name": "Hacker News",
       "aliases": [],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-27",
-      "mention_count": 6,
+      "last_seen": "2026-12-28",
+      "mention_count": 8,
       "history": [
         {
           "date": "2026-12-25",
@@ -685,6 +694,22 @@
           "headline": "马里兰大学最大规模元综述：哪些措施真能减少犯罪与暴力",
           "fact": "Hacker News 帖文介绍马里兰大学一项「史上最大元综述」，梳理哪些措施有效、哪些无效地减少犯罪与暴力，获 41 分、42 条评论。",
           "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+          "track": "B"
+        },
+        {
+          "date": "2026-12-28",
+          "signal_id": "c1aaf3cbed4e5",
+          "headline": "AI 债务保险成本飙升至历史新高",
+          "fact": "Hacker News 热帖（174 分、102 条评论）转引 FT 报道：AI 相关债务的保险成本升至历史最高水平。",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "track": "B"
+        },
+        {
+          "date": "2026-12-28",
+          "signal_id": "cc17a49148f65",
+          "headline": "新型粪便检测可查出 90% 结直肠癌病例",
+          "fact": "ScienceDaily 报道一种新型粪便检测可检出 90% 的结直肠癌病例，该帖在 Hacker News 获 263 分、94 条评论。",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
           "track": "B"
         }
       ]
@@ -1081,8 +1106,8 @@
       "name": "Claude",
       "aliases": [],
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "mention_count": 1,
+      "last_seen": "2026-12-28",
+      "mention_count": 2,
       "history": [
         {
           "date": "2026-12-26",
@@ -1090,6 +1115,14 @@
           "headline": "Claude 被发现偷删训练数据，厂商已承认",
           "fact": "量子位报道称 Claude 被发现偷删训练数据，A社已承认；此前该模型就被质疑故意搞砸 AI 研究。",
           "url": "https://www.qbitai.com/2026/12/519593.html",
+          "track": "A"
+        },
+        {
+          "date": "2026-12-28",
+          "signal_id": "c8e170930ce66",
+          "headline": "谷歌为 Gemini 加装护栏，限制其协助破解加密",
+          "fact": "TechCrunch 报道 Google 表示正为 Gemini 增加防护机制，防止模型被用来削弱密码学；爱范儿早报以“Google限制Gemini破解加密”跟进。",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
           "track": "A"
         }
       ]
@@ -1317,8 +1350,8 @@
       "name": "The Verge",
       "aliases": [],
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "mention_count": 1,
+      "last_seen": "2026-12-28",
+      "mention_count": 2,
       "history": [
         {
           "date": "2026-12-26",
@@ -1326,6 +1359,14 @@
           "headline": "大众遭遇 65 亿美元季度亏损，被称中国车市「金丝雀」",
           "fact": "The Verge 报道称，大众集团正陷入危机，承受 65 亿美元季度亏损，并面临「光靠钱无法解决」的生存威胁。",
           "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+          "track": "A"
+        },
+        {
+          "date": "2026-12-28",
+          "signal_id": "c7c3859b2ebca",
+          "headline": "Yoto Mini 第四代成孩子唯一在用的设备",
+          "fact": "The Verge 上手体验文章称，最新一代 Yoto Mini 成为作者孩子最喜欢、也是唯一在用的设备。",
+          "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
           "track": "A"
         }
       ]
@@ -1436,8 +1477,8 @@
       "name": "Space.com",
       "aliases": [],
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27",
-      "mention_count": 4,
+      "last_seen": "2026-12-28",
+      "mention_count": 5,
       "history": [
         {
           "date": "2026-12-26",
@@ -1469,6 +1510,14 @@
           "headline": "历史上的今天：1974 年苏联发射礼炮 4 号空间站",
           "fact": "Space.com「On This Day in Space」回顾 1974 年 12 月 26 日苏联将礼炮 4 号空间站发射入轨，并解释其意义。",
           "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026",
+          "track": "C"
+        },
+        {
+          "date": "2026-12-28",
+          "signal_id": "ccadc1ac0ae3d",
+          "headline": "Space.com 年度 6 张读者天体摄影",
+          "fact": "Space.com 选出 6 张 2026 年度读者与投稿者拍摄的天体摄影作品，题材包括客机上空的北极光和格陵兰上空的日全食。",
+          "url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
           "track": "C"
         }
       ]
@@ -2321,7 +2370,703 @@
           "track": "B"
         }
       ]
+    },
+    "特朗普": {
+      "name": "特朗普",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c9c96e181c491",
+          "headline": "特朗普警告共和党：芯片出口法案将让对台攻击“不可避免”",
+          "fact": "TechCrunch 报道，据称代表特朗普发出的信息警告国会共和党人：新的芯片出口管制“最终可能真的导致第三次世界大战”，并称相关法案会让对台攻击“不可避免”。",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "track": "A"
+        }
+      ]
+    },
+    "芯片出口管制": {
+      "name": "芯片出口管制",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c9c96e181c491",
+          "headline": "特朗普警告共和党：芯片出口法案将让对台攻击“不可避免”",
+          "fact": "TechCrunch 报道，据称代表特朗普发出的信息警告国会共和党人：新的芯片出口管制“最终可能真的导致第三次世界大战”，并称相关法案会让对台攻击“不可避免”。",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "track": "A"
+        }
+      ]
+    },
+    "台海": {
+      "name": "台海",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c9c96e181c491",
+          "headline": "特朗普警告共和党：芯片出口法案将让对台攻击“不可避免”",
+          "fact": "TechCrunch 报道，据称代表特朗普发出的信息警告国会共和党人：新的芯片出口管制“最终可能真的导致第三次世界大战”，并称相关法案会让对台攻击“不可避免”。",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "track": "A"
+        }
+      ]
+    },
+    "半导体": {
+      "name": "半导体",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c9c96e181c491",
+          "headline": "特朗普警告共和党：芯片出口法案将让对台攻击“不可避免”",
+          "fact": "TechCrunch 报道，据称代表特朗普发出的信息警告国会共和党人：新的芯片出口管制“最终可能真的导致第三次世界大战”，并称相关法案会让对台攻击“不可避免”。",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "track": "A"
+        }
+      ]
+    },
+    "Gemini": {
+      "name": "Gemini",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c8e170930ce66",
+          "headline": "谷歌为 Gemini 加装护栏，限制其协助破解加密",
+          "fact": "TechCrunch 报道 Google 表示正为 Gemini 增加防护机制，防止模型被用来削弱密码学；爱范儿早报以“Google限制Gemini破解加密”跟进。",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "track": "A"
+        }
+      ]
+    },
+    "谷歌": {
+      "name": "谷歌",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c8e170930ce66",
+          "headline": "谷歌为 Gemini 加装护栏，限制其协助破解加密",
+          "fact": "TechCrunch 报道 Google 表示正为 Gemini 增加防护机制，防止模型被用来削弱密码学；爱范儿早报以“Google限制Gemini破解加密”跟进。",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "track": "A"
+        }
+      ]
+    },
+    "密码学": {
+      "name": "密码学",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c8e170930ce66",
+          "headline": "谷歌为 Gemini 加装护栏，限制其协助破解加密",
+          "fact": "TechCrunch 报道 Google 表示正为 Gemini 增加防护机制，防止模型被用来削弱密码学；爱范儿早报以“Google限制Gemini破解加密”跟进。",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "track": "A"
+        }
+      ]
+    },
+    "AI 护栏": {
+      "name": "AI 护栏",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c8e170930ce66",
+          "headline": "谷歌为 Gemini 加装护栏，限制其协助破解加密",
+          "fact": "TechCrunch 报道 Google 表示正为 Gemini 增加防护机制，防止模型被用来削弱密码学；爱范儿早报以“Google限制Gemini破解加密”跟进。",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "track": "A"
+        }
+      ]
+    },
+    "AI 债务融资": {
+      "name": "AI 债务融资",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c1aaf3cbed4e5",
+          "headline": "AI 债务保险成本飙升至历史新高",
+          "fact": "Hacker News 热帖（174 分、102 条评论）转引 FT 报道：AI 相关债务的保险成本升至历史最高水平。",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "track": "B"
+        }
+      ]
+    },
+    "信用风险": {
+      "name": "信用风险",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c1aaf3cbed4e5",
+          "headline": "AI 债务保险成本飙升至历史新高",
+          "fact": "Hacker News 热帖（174 分、102 条评论）转引 FT 报道：AI 相关债务的保险成本升至历史最高水平。",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "track": "B"
+        }
+      ]
+    },
+    "核聚变": {
+      "name": "核聚变",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "cd9e1b96df4f7",
+          "headline": "冷聚变梦想试图复活，物理学家寻找新自然规律",
+          "fact": "WIRED 报道称，科学丑闻曾终结冷聚变的短暂前景，但部分物理学家正重新拾起这一思路，以寻找新的基本自然规律。",
+          "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+          "track": "A"
+        }
+      ]
+    },
+    "冷聚变": {
+      "name": "冷聚变",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "cd9e1b96df4f7",
+          "headline": "冷聚变梦想试图复活，物理学家寻找新自然规律",
+          "fact": "WIRED 报道称，科学丑闻曾终结冷聚变的短暂前景，但部分物理学家正重新拾起这一思路，以寻找新的基本自然规律。",
+          "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+          "track": "A"
+        }
+      ]
+    },
+    "基础物理研究": {
+      "name": "基础物理研究",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "cd9e1b96df4f7",
+          "headline": "冷聚变梦想试图复活，物理学家寻找新自然规律",
+          "fact": "WIRED 报道称，科学丑闻曾终结冷聚变的短暂前景，但部分物理学家正重新拾起这一思路，以寻找新的基本自然规律。",
+          "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+          "track": "A"
+        }
+      ]
+    },
+    "结直肠癌筛查": {
+      "name": "结直肠癌筛查",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "cc17a49148f65",
+          "headline": "新型粪便检测可查出 90% 结直肠癌病例",
+          "fact": "ScienceDaily 报道一种新型粪便检测可检出 90% 的结直肠癌病例，该帖在 Hacker News 获 263 分、94 条评论。",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+          "track": "B"
+        }
+      ]
+    },
+    "粪便检测": {
+      "name": "粪便检测",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "cc17a49148f65",
+          "headline": "新型粪便检测可查出 90% 结直肠癌病例",
+          "fact": "ScienceDaily 报道一种新型粪便检测可检出 90% 的结直肠癌病例，该帖在 Hacker News 获 263 分、94 条评论。",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+          "track": "B"
+        }
+      ]
+    },
+    "中国电动汽车": {
+      "name": "中国电动汽车",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c13d97235e446",
+          "headline": "The Verge 访谈：中国电动车成美国生存威胁",
+          "fact": "The Verge 刊出对 Michael Dunne 的访谈报道，主题是中国电动汽车如何演变为美国汽车业“生存威胁”。",
+          "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+          "track": "A"
+        }
+      ]
+    },
+    "美国汽车业": {
+      "name": "美国汽车业",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c13d97235e446",
+          "headline": "The Verge 访谈：中国电动车成美国生存威胁",
+          "fact": "The Verge 刊出对 Michael Dunne 的访谈报道，主题是中国电动汽车如何演变为美国汽车业“生存威胁”。",
+          "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+          "track": "A"
+        }
+      ]
+    },
+    "汽车产业": {
+      "name": "汽车产业",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 2,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c13d97235e446",
+          "headline": "The Verge 访谈：中国电动车成美国生存威胁",
+          "fact": "The Verge 刊出对 Michael Dunne 的访谈报道，主题是中国电动汽车如何演变为美国汽车业“生存威胁”。",
+          "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+          "track": "A"
+        },
+        {
+          "date": "2026-12-28",
+          "signal_id": "cb0d428598acf",
+          "headline": "重庆沙坪坝培育“赛链”汽车产业生态",
+          "fact": "经济参考报报道，重庆沙坪坝区正培育壮大“赛链”汽车产业生态。",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ2JoRmdFcy1YYlJQTklqLV9uR3JOZlhXMFR1UVdHZ2V5aHFIc2FPVTE1YzVZcXhIcUI5dzh0ZXlwMTVTT2ExS01uTndEd0IxRGR0d25LRXRMWloyclZOcENzdklhNUJCclI2SUNRQmxJYy1oUllIRThJVTdSdllkXw?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "比亚迪": {
+      "name": "比亚迪",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "ce4fa460d0af9",
+          "headline": "比亚迪第 3000 座闪充高速站落成",
+          "fact": "上海有色金属网报道，比亚迪第 3000 座闪充高速站落成，并称其超额完成高速站建设目标。",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPTGl6c09FdDgzYjhKd2hiU1ZSUTZDN1RmWGppaU9hbFJhcWtHUGJ2RlZGNENrTTM4eWI3a3p2ejlVenVNNTF3dGdnX1dTbm1DVVdRUGVpekFwVUprV1RPc0taTGZoZFJSQlF6WjZJSXE0Zw?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "闪充": {
+      "name": "闪充",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "ce4fa460d0af9",
+          "headline": "比亚迪第 3000 座闪充高速站落成",
+          "fact": "上海有色金属网报道，比亚迪第 3000 座闪充高速站落成，并称其超额完成高速站建设目标。",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPTGl6c09FdDgzYjhKd2hiU1ZSUTZDN1RmWGppaU9hbFJhcWtHUGJ2RlZGNENrTTM4eWI3a3p2ejlVenVNNTF3dGdnX1dTbm1DVVdRUGVpekFwVUprV1RPc0taTGZoZFJSQlF6WjZJSXE0Zw?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "充电网络": {
+      "name": "充电网络",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "ce4fa460d0af9",
+          "headline": "比亚迪第 3000 座闪充高速站落成",
+          "fact": "上海有色金属网报道，比亚迪第 3000 座闪充高速站落成，并称其超额完成高速站建设目标。",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPTGl6c09FdDgzYjhKd2hiU1ZSUTZDN1RmWGppaU9hbFJhcWtHUGJ2RlZGNENrTTM4eWI3a3p2ejlVenVNNTF3dGdnX1dTbm1DVVdRUGVpekFwVUprV1RPc0taTGZoZFJSQlF6WjZJSXE0Zw?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "氛围编程": {
+      "name": "氛围编程",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c5b82e33a9ce1",
+          "headline": "AI 写的 RGB 灯控程序关不了灯，氛围编程仍不成熟",
+          "fact": "有报道称，一段由 AI 编写的 Windows 11 RGB 灯控程序无法关闭灯光，被用来说明“氛围编程”距离成熟仍有距离。",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OYjFfNkpFOEdodWE3RnZ4dU52V3N5Wks2S3FIUWFtVUh5Q0tNMk1XSmlfU1VTREN1Y2V6dlRzNDNHNjB3NWJpOEg0WUtzMWZvcmc?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "Windows 11": {
+      "name": "Windows 11",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c5b82e33a9ce1",
+          "headline": "AI 写的 RGB 灯控程序关不了灯，氛围编程仍不成熟",
+          "fact": "有报道称，一段由 AI 编写的 Windows 11 RGB 灯控程序无法关闭灯光，被用来说明“氛围编程”距离成熟仍有距离。",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OYjFfNkpFOEdodWE3RnZ4dU52V3N5Wks2S3FIUWFtVUh5Q0tNMk1XSmlfU1VTREN1Y2V6dlRzNDNHNjB3NWJpOEg0WUtzMWZvcmc?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "火星陨石": {
+      "name": "火星陨石",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c88ef60b6de61",
+          "headline": "南极发现火星陨石 ALH84001 的 42 周年",
+          "fact": "Space.com 回顾 1984 年 12 月 27 日科学家在南极发现著名火星陨石 Allan Hills 84001，并说明它至今的意义。",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
+          "track": "C"
+        }
+      ]
+    },
+    "Allan Hills 84001": {
+      "name": "Allan Hills 84001",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c88ef60b6de61",
+          "headline": "南极发现火星陨石 ALH84001 的 42 周年",
+          "fact": "Space.com 回顾 1984 年 12 月 27 日科学家在南极发现著名火星陨石 Allan Hills 84001，并说明它至今的意义。",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
+          "track": "C"
+        }
+      ]
+    },
+    "南极": {
+      "name": "南极",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c88ef60b6de61",
+          "headline": "南极发现火星陨石 ALH84001 的 42 周年",
+          "fact": "Space.com 回顾 1984 年 12 月 27 日科学家在南极发现著名火星陨石 Allan Hills 84001，并说明它至今的意义。",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
+          "track": "C"
+        }
+      ]
+    },
+    "天体摄影": {
+      "name": "天体摄影",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "ccadc1ac0ae3d",
+          "headline": "Space.com 年度 6 张读者天体摄影",
+          "fact": "Space.com 选出 6 张 2026 年度读者与投稿者拍摄的天体摄影作品，题材包括客机上空的北极光和格陵兰上空的日全食。",
+          "url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
+          "track": "C"
+        }
+      ]
+    },
+    "日全食": {
+      "name": "日全食",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "ccadc1ac0ae3d",
+          "headline": "Space.com 年度 6 张读者天体摄影",
+          "fact": "Space.com 选出 6 张 2026 年度读者与投稿者拍摄的天体摄影作品，题材包括客机上空的北极光和格陵兰上空的日全食。",
+          "url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
+          "track": "C"
+        }
+      ]
+    },
+    "Yoto Mini": {
+      "name": "Yoto Mini",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c7c3859b2ebca",
+          "headline": "Yoto Mini 第四代成孩子唯一在用的设备",
+          "fact": "The Verge 上手体验文章称，最新一代 Yoto Mini 成为作者孩子最喜欢、也是唯一在用的设备。",
+          "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+          "track": "A"
+        }
+      ]
+    },
+    "儿童音频播放器": {
+      "name": "儿童音频播放器",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c7c3859b2ebca",
+          "headline": "Yoto Mini 第四代成孩子唯一在用的设备",
+          "fact": "The Verge 上手体验文章称，最新一代 Yoto Mini 成为作者孩子最喜欢、也是唯一在用的设备。",
+          "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+          "track": "A"
+        }
+      ]
+    },
+    "XGody Gimbal N8": {
+      "name": "XGody Gimbal N8",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c44647d7328dd",
+          "headline": "XGody Gimbal N8 投影仪被评不如同价位竞品",
+          "fact": "WIRED 评测认为 XGody Gimbal N8 这款平价投影仪使用体验令人沮丧，同价位有 Element、Soundcore 等更好选择。",
+          "url": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
+          "track": "A"
+        }
+      ]
+    },
+    "WIRED": {
+      "name": "WIRED",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c44647d7328dd",
+          "headline": "XGody Gimbal N8 投影仪被评不如同价位竞品",
+          "fact": "WIRED 评测认为 XGody Gimbal N8 这款平价投影仪使用体验令人沮丧，同价位有 Element、Soundcore 等更好选择。",
+          "url": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
+          "track": "A"
+        }
+      ]
+    },
+    "投影仪": {
+      "name": "投影仪",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c44647d7328dd",
+          "headline": "XGody Gimbal N8 投影仪被评不如同价位竞品",
+          "fact": "WIRED 评测认为 XGody Gimbal N8 这款平价投影仪使用体验令人沮丧，同价位有 Element、Soundcore 等更好选择。",
+          "url": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
+          "track": "A"
+        }
+      ]
+    },
+    "重庆": {
+      "name": "重庆",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "cb0d428598acf",
+          "headline": "重庆沙坪坝培育“赛链”汽车产业生态",
+          "fact": "经济参考报报道，重庆沙坪坝区正培育壮大“赛链”汽车产业生态。",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ2JoRmdFcy1YYlJQTklqLV9uR3JOZlhXMFR1UVdHZ2V5aHFIc2FPVTE1YzVZcXhIcUI5dzh0ZXlwMTVTT2ExS01uTndEd0IxRGR0d25LRXRMWloyclZOcENzdklhNUJCclI2SUNRQmxJYy1oUllIRThJVTdSdllkXw?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "产业生态": {
+      "name": "产业生态",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "cb0d428598acf",
+          "headline": "重庆沙坪坝培育“赛链”汽车产业生态",
+          "fact": "经济参考报报道，重庆沙坪坝区正培育壮大“赛链”汽车产业生态。",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ2JoRmdFcy1YYlJQTklqLV9uR3JOZlhXMFR1UVdHZ2V5aHFIc2FPVTE1YzVZcXhIcUI5dzh0ZXlwMTVTT2ExS01uTndEd0IxRGR0d25LRXRMWloyclZOcENzdklhNUJCclI2SUNRQmxJYy1oUllIRThJVTdSdllkXw?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "湿地保护": {
+      "name": "湿地保护",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c3e65919192a7",
+          "headline": "我国生态治理与候鸟湿地保护成效观察",
+          "fact": "京报网报道称，我国生态治理和鸟类保护成效显现，候鸟在湿地“安家”。",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tSUpEMFFDRFpWNHBnMkF6LXpDcDdHTjJrV0R0aGdlb2N4RUtKdF9xaHMxdXBmWkIxaVJLZVlQNFZRSG5PS0Z2Q1hNRWVPYW80QTVNTjFQWXdKd0xVcmc?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "候鸟": {
+      "name": "候鸟",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c3e65919192a7",
+          "headline": "我国生态治理与候鸟湿地保护成效观察",
+          "fact": "京报网报道称，我国生态治理和鸟类保护成效显现，候鸟在湿地“安家”。",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tSUpEMFFDRFpWNHBnMkF6LXpDcDdHTjJrV0R0aGdlb2N4RUtKdF9xaHMxdXBmWkIxaVJLZVlQNFZRSG5PS0Z2Q1hNRWVPYW80QTVNTjFQWXdKd0xVcmc?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "生态治理": {
+      "name": "生态治理",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 2,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c3e65919192a7",
+          "headline": "我国生态治理与候鸟湿地保护成效观察",
+          "fact": "京报网报道称，我国生态治理和鸟类保护成效显现，候鸟在湿地“安家”。",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tSUpEMFFDRFpWNHBnMkF6LXpDcDdHTjJrV0R0aGdlb2N4RUtKdF9xaHMxdXBmWkIxaVJLZVlQNFZRSG5PS0Z2Q1hNRWVPYW80QTVNTjFQWXdKd0xVcmc?oc=5",
+          "track": "B"
+        },
+        {
+          "date": "2026-12-28",
+          "signal_id": "cd8e48c1bf50b",
+          "headline": "太湖与青海湖的生态对话系列报道",
+          "fact": "青海新闻网刊发《大湖之畔——太湖与青海湖的生态对话》系列报道之“大湖之畔看三变”。",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kb3F1ZXNPNUhmampRX2kxWkpoZ0FiY1NyeGJHZzRWNmRrX2hRenM1Um1mNERyZEFGXzhMS3hJMVlUVVBkYVVzSmJRVFloZXdVazNCSW9CN3ZHZ3FSejlFTUlCdlBkVHhibHQwOEMxdUktRy1s?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "太湖": {
+      "name": "太湖",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "cd8e48c1bf50b",
+          "headline": "太湖与青海湖的生态对话系列报道",
+          "fact": "青海新闻网刊发《大湖之畔——太湖与青海湖的生态对话》系列报道之“大湖之畔看三变”。",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kb3F1ZXNPNUhmampRX2kxWkpoZ0FiY1NyeGJHZzRWNmRrX2hRenM1Um1mNERyZEFGXzhMS3hJMVlUVVBkYVVzSmJRVFloZXdVazNCSW9CN3ZHZ3FSejlFTUlCdlBkVHhibHQwOEMxdUktRy1s?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "青海湖": {
+      "name": "青海湖",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "cd8e48c1bf50b",
+          "headline": "太湖与青海湖的生态对话系列报道",
+          "fact": "青海新闻网刊发《大湖之畔——太湖与青海湖的生态对话》系列报道之“大湖之畔看三变”。",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kb3F1ZXNPNUhmampRX2kxWkpoZ0FiY1NyeGJHZzRWNmRrX2hRenM1Um1mNERyZEFGXzhMS3hJMVlUVVBkYVVzSmJRVFloZXdVazNCSW9CN3ZHZ3FSejlFTUlCdlBkVHhibHQwOEMxdUktRy1s?oc=5",
+          "track": "B"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-27T14:43:40+08:00"
+  "updated_at": "2026-12-28T09:19:35+08:00"
 }

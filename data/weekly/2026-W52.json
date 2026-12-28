@@ -2,7 +2,7 @@
   "week": "2026-W52",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-27T14:43:41+08:00",
+  "generated_at": "2026-12-28T09:19:37+08:00",
   "signal_count": 45,
   "days_covered": [
     "2026-12-25",
@@ -174,7 +174,7 @@
   ],
   "new_domain_note": "候选域名来自本周报道簇链接中尚未配置为数据源的域名。人工确认后，在 config/feeds.yaml 的 feeds 列表末尾追加对应 RSS 即可；系统不会自动添加任何源。",
   "radar": {
-    "updated_at": "2026-12-27T14:43:40+08:00",
+    "updated_at": "2026-12-28T09:19:35+08:00",
     "focus_areas": [
       "AI 安全与对齐",
       "云计算",
@@ -201,6 +201,24 @@
     ],
     "candidates": [
       {
+        "name": "天文观测",
+        "count": 2,
+        "first_seen": "2026-12-27",
+        "last_seen": "2026-12-28",
+        "latest_headline": "Space.com 年度 6 张读者天体摄影",
+        "latest_url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
+        "latest_date": "2026-12-28"
+      },
+      {
+        "name": "充电网络",
+        "count": 1,
+        "first_seen": "2026-12-28",
+        "last_seen": "2026-12-28",
+        "latest_headline": "比亚迪第 3000 座闪充高速站落成",
+        "latest_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPTGl6c09FdDgzYjhKd2hiU1ZSUTZDN1RmWGppaU9hbFJhcWtHUGJ2RlZGNENrTTM4eWI3a3p2ejlVenVNNTF3dGdnX1dTbm1DVVdRUGVpekFwVUprV1RPc0taTGZoZFJSQlF6WjZJSXE0Zw?oc=5",
+        "latest_date": "2026-12-28"
+      },
+      {
         "name": "关键矿产",
         "count": 1,
         "first_seen": "2026-12-27",
@@ -210,13 +228,31 @@
         "latest_date": "2026-12-27"
       },
       {
-        "name": "天文观测",
+        "name": "区域经济",
         "count": 1,
-        "first_seen": "2026-12-27",
-        "last_seen": "2026-12-27",
-        "latest_headline": "2027 年 1 月满月指南：何时何地看狼月",
-        "latest_url": "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon",
-        "latest_date": "2026-12-27"
+        "first_seen": "2026-12-28",
+        "last_seen": "2026-12-28",
+        "latest_headline": "重庆沙坪坝培育“赛链”汽车产业生态",
+        "latest_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ2JoRmdFcy1YYlJQTklqLV9uR3JOZlhXMFR1UVdHZ2V5aHFIc2FPVTE1YzVZcXhIcUI5dzh0ZXlwMTVTT2ExS01uTndEd0IxRGR0d25LRXRMWloyclZOcENzdklhNUJCclI2SUNRQmxJYy1oUllIRThJVTdSdllkXw?oc=5",
+        "latest_date": "2026-12-28"
+      },
+      {
+        "name": "国际贸易",
+        "count": 1,
+        "first_seen": "2026-12-28",
+        "last_seen": "2026-12-28",
+        "latest_headline": "The Verge 访谈：中国电动车成美国生存威胁",
+        "latest_url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+        "latest_date": "2026-12-28"
+      },
+      {
+        "name": "基础物理",
+        "count": 1,
+        "first_seen": "2026-12-28",
+        "last_seen": "2026-12-28",
+        "latest_headline": "冷聚变梦想试图复活，物理学家寻找新自然规律",
+        "latest_url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+        "latest_date": "2026-12-28"
       },
       {
         "name": "生态监测",
@@ -244,6 +280,24 @@
         "latest_headline": "佛山「小红车」安全科普课堂招募小读者",
         "latest_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUXBfcUw5TWlBVlk4emt6Njc2cWtYTHlsX3B1X25nMWRPY0dZUmhfVDNQTzUtZXZxeWRHV0R1ODlVNnRScEI3bks5UHhxQ3htWmtfMXpJeFRYb1U0S1ZnX2NQeE9iWUZVZVNsTUxVbzcyckJkWlEwY1RTSExoSDVUV2JsOHMyTXRy?oc=5",
         "latest_date": "2026-12-27"
+      },
+      {
+        "name": "行星科学",
+        "count": 1,
+        "first_seen": "2026-12-28",
+        "last_seen": "2026-12-28",
+        "latest_headline": "南极发现火星陨石 ALH84001 的 42 周年",
+        "latest_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
+        "latest_date": "2026-12-28"
+      },
+      {
+        "name": "软件工程",
+        "count": 1,
+        "first_seen": "2026-12-28",
+        "last_seen": "2026-12-28",
+        "latest_headline": "AI 写的 RGB 灯控程序关不了灯，氛围编程仍不成熟",
+        "latest_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OYjFfNkpFOEdodWE3RnZ4dU52V3N5Wks2S3FIUWFtVUh5Q0tNMk1XSmlfU1VTREN1Y2V6dlRzNDNHNjB3NWJpOEg0WUtzMWZvcmc?oc=5",
+        "latest_date": "2026-12-28"
       }
     ],
     "active_explorations": [
@@ -305,12 +359,12 @@
       },
       {
         "name": "汽车产业",
-        "count": 3,
+        "count": 6,
         "first_seen": "2026-12-26",
-        "last_seen": "2026-12-27",
-        "latest_headline": "欧洲造出世界级电动车，美国买家或为关税买单",
-        "latest_url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-        "latest_date": "2026-12-27",
+        "last_seen": "2026-12-28",
+        "latest_headline": "比亚迪第 3000 座闪充高速站落成",
+        "latest_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPTGl6c09FdDgzYjhKd2hiU1ZSUTZDN1RmWGppaU9hbFJhcWtHUGJ2RlZGNENrTTM4eWI3a3p2ejlVenVNNTF3dGdnX1dTbm1DVVdRUGVpekFwVUprV1RPc0taTGZoZFJSQlF6WjZJSXE0Zw?oc=5",
+        "latest_date": "2026-12-28",
         "activated_at": "2026-12-26",
         "expires_at": "2027-01-09",
         "auto_feeds": [
@@ -319,12 +373,12 @@
       },
       {
         "name": "生态保护",
-        "count": 1,
+        "count": 3,
         "first_seen": "2026-12-26",
-        "last_seen": "2026-12-26",
-        "latest_headline": "全新世贝类钻食捕食频率研究，为保护古生物学立基线",
-        "latest_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EcmhUOXRpUTRnY3M3cFgxU28xaWNZcm9sVjJadmVWVmctMGllZVY1WkpFT0dqeERIMzk5Y1ZJZWprUHoyeE5HRW1fR3kzUHA0bXJNOHk4X2JSSFpIWWU2WmYzWGlFOGVWWFlBNVVR?oc=5",
-        "latest_date": "2026-12-26",
+        "last_seen": "2026-12-28",
+        "latest_headline": "太湖与青海湖的生态对话系列报道",
+        "latest_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kb3F1ZXNPNUhmampRX2kxWkpoZ0FiY1NyeGJHZzRWNmRrX2hRenM1Um1mNERyZEFGXzhMS3hJMVlUVVBkYVVzSmJRVFloZXdVazNCSW9CN3ZHZ3FSejlFTUlCdlBkVHhibHQwOEMxdUktRy1s?oc=5",
+        "latest_date": "2026-12-28",
         "activated_at": "2026-12-26",
         "expires_at": "2027-01-09",
         "auto_feeds": [

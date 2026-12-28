@@ -1,0 +1,367 @@
+{
+  "week": "2026-W53",
+  "week_start": "2026-12-28",
+  "week_end": "2027-01-03",
+  "generated_at": "2026-12-28T09:19:37+08:00",
+  "signal_count": 15,
+  "days_covered": [
+    "2026-12-28"
+  ],
+  "track_counts": {
+    "A": 6,
+    "B": 7,
+    "C": 2
+  },
+  "wildcard_count": 1,
+  "summary": "本周（2026-12-28 至 2027-01-03）共收录 15 条信号，覆盖 1 天：宏观共识 6 条、早期信号 7 条、奇点探索 2 条；共涉及 45 个实体。 发现 2 个待审批的新源候选域名。",
+  "highlights": [
+    {
+      "id": "cd9e1b96df4f7",
+      "date": "2026-12-28",
+      "track": "A",
+      "track_name": "宏观共识",
+      "headline": "冷聚变梦想试图复活，物理学家寻找新自然规律",
+      "fact": "WIRED 报道称，科学丑闻曾终结冷聚变的短暂前景，但部分物理学家正重新拾起这一思路，以寻找新的基本自然规律。",
+      "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+      "source": {
+        "id": "wired",
+        "name": "WIRED",
+        "lang": "en"
+      },
+      "wildcard": true
+    },
+    {
+      "id": "c88ef60b6de61",
+      "date": "2026-12-28",
+      "track": "C",
+      "track_name": "奇点探索",
+      "headline": "南极发现火星陨石 ALH84001 的 42 周年",
+      "fact": "Space.com 回顾 1984 年 12 月 27 日科学家在南极发现著名火星陨石 Allan Hills 84001，并说明它至今的意义。",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
+      "source": {
+        "id": "space_com",
+        "name": "Space.com",
+        "lang": "en"
+      },
+      "wildcard": false
+    },
+    {
+      "id": "ccadc1ac0ae3d",
+      "date": "2026-12-28",
+      "track": "C",
+      "track_name": "奇点探索",
+      "headline": "Space.com 年度 6 张读者天体摄影",
+      "fact": "Space.com 选出 6 张 2026 年度读者与投稿者拍摄的天体摄影作品，题材包括客机上空的北极光和格陵兰上空的日全食。",
+      "url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
+      "source": {
+        "id": "space_com",
+        "name": "Space.com",
+        "lang": "en"
+      },
+      "wildcard": false
+    },
+    {
+      "id": "c9c96e181c491",
+      "date": "2026-12-28",
+      "track": "A",
+      "track_name": "宏观共识",
+      "headline": "特朗普警告共和党：芯片出口法案将让对台攻击“不可避免”",
+      "fact": "TechCrunch 报道，据称代表特朗普发出的信息警告国会共和党人：新的芯片出口管制“最终可能真的导致第三次世界大战”，并称相关法案会让对台攻击“不可避免”。",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": {
+        "id": "techcrunch_ai",
+        "name": "TechCrunch AI",
+        "lang": "en"
+      },
+      "wildcard": false
+    },
+    {
+      "id": "c8e170930ce66",
+      "date": "2026-12-28",
+      "track": "A",
+      "track_name": "宏观共识",
+      "headline": "谷歌为 Gemini 加装护栏，限制其协助破解加密",
+      "fact": "TechCrunch 报道 Google 表示正为 Gemini 增加防护机制，防止模型被用来削弱密码学；爱范儿早报以“Google限制Gemini破解加密”跟进。",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": {
+        "id": "techcrunch_ai",
+        "name": "TechCrunch AI",
+        "lang": "en"
+      },
+      "wildcard": false
+    }
+  ],
+  "top_entities": [
+    {
+      "name": "Hacker News",
+      "count": 2
+    },
+    {
+      "name": "汽车产业",
+      "count": 2
+    },
+    {
+      "name": "生态治理",
+      "count": 2
+    },
+    {
+      "name": "特朗普",
+      "count": 1
+    },
+    {
+      "name": "芯片出口管制",
+      "count": 1
+    },
+    {
+      "name": "台海",
+      "count": 1
+    },
+    {
+      "name": "半导体",
+      "count": 1
+    },
+    {
+      "name": "Gemini",
+      "count": 1
+    },
+    {
+      "name": "谷歌",
+      "count": 1
+    },
+    {
+      "name": "密码学",
+      "count": 1
+    }
+  ],
+  "new_domain_candidates": [
+    {
+      "domain": "ft.com",
+      "count": 1,
+      "example_url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "example_title": "AI debt insurance cost surges to record level",
+      "example_date": "2026-12-28"
+    },
+    {
+      "domain": "sciencedaily.com",
+      "count": 1,
+      "example_url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "example_title": "New stool test detects 90% of colorectal cancer cases",
+      "example_date": "2026-12-28"
+    }
+  ],
+  "new_domain_note": "候选域名来自本周报道簇链接中尚未配置为数据源的域名。人工确认后，在 config/feeds.yaml 的 feeds 列表末尾追加对应 RSS 即可；系统不会自动添加任何源。",
+  "radar": {
+    "updated_at": "2026-12-28T09:19:35+08:00",
+    "focus_areas": [
+      "AI 安全与对齐",
+      "云计算",
+      "人工智能",
+      "人形机器人",
+      "具身智能",
+      "创投与融资",
+      "合成生物学",
+      "大模型",
+      "智能体",
+      "机器人",
+      "材料科学",
+      "消费电子",
+      "生物医药",
+      "社会与伦理",
+      "科技政策与监管",
+      "网络安全",
+      "能源与核聚变",
+      "脑机接口",
+      "自动驾驶",
+      "航天与太空",
+      "芯片与半导体",
+      "量子计算"
+    ],
+    "candidates": [
+      {
+        "name": "天文观测",
+        "count": 2,
+        "first_seen": "2026-12-27",
+        "last_seen": "2026-12-28",
+        "latest_headline": "Space.com 年度 6 张读者天体摄影",
+        "latest_url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
+        "latest_date": "2026-12-28"
+      },
+      {
+        "name": "充电网络",
+        "count": 1,
+        "first_seen": "2026-12-28",
+        "last_seen": "2026-12-28",
+        "latest_headline": "比亚迪第 3000 座闪充高速站落成",
+        "latest_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPTGl6c09FdDgzYjhKd2hiU1ZSUTZDN1RmWGppaU9hbFJhcWtHUGJ2RlZGNENrTTM4eWI3a3p2ejlVenVNNTF3dGdnX1dTbm1DVVdRUGVpekFwVUprV1RPc0taTGZoZFJSQlF6WjZJSXE0Zw?oc=5",
+        "latest_date": "2026-12-28"
+      },
+      {
+        "name": "关键矿产",
+        "count": 1,
+        "first_seen": "2026-12-27",
+        "last_seen": "2026-12-27",
+        "latest_headline": "美国政府认证一家公司深海采矿计划，规则之争升级",
+        "latest_url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+        "latest_date": "2026-12-27"
+      },
+      {
+        "name": "区域经济",
+        "count": 1,
+        "first_seen": "2026-12-28",
+        "last_seen": "2026-12-28",
+        "latest_headline": "重庆沙坪坝培育“赛链”汽车产业生态",
+        "latest_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ2JoRmdFcy1YYlJQTklqLV9uR3JOZlhXMFR1UVdHZ2V5aHFIc2FPVTE1YzVZcXhIcUI5dzh0ZXlwMTVTT2ExS01uTndEd0IxRGR0d25LRXRMWloyclZOcENzdklhNUJCclI2SUNRQmxJYy1oUllIRThJVTdSdllkXw?oc=5",
+        "latest_date": "2026-12-28"
+      },
+      {
+        "name": "国际贸易",
+        "count": 1,
+        "first_seen": "2026-12-28",
+        "last_seen": "2026-12-28",
+        "latest_headline": "The Verge 访谈：中国电动车成美国生存威胁",
+        "latest_url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+        "latest_date": "2026-12-28"
+      },
+      {
+        "name": "基础物理",
+        "count": 1,
+        "first_seen": "2026-12-28",
+        "last_seen": "2026-12-28",
+        "latest_headline": "冷聚变梦想试图复活，物理学家寻找新自然规律",
+        "latest_url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+        "latest_date": "2026-12-28"
+      },
+      {
+        "name": "生态监测",
+        "count": 1,
+        "first_seen": "2026-12-26",
+        "last_seen": "2026-12-26",
+        "latest_headline": "微型追踪器让昆虫的行踪第一次被「看见」",
+        "latest_url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+        "latest_date": "2026-12-26"
+      },
+      {
+        "name": "社交平台",
+        "count": 1,
+        "first_seen": "2026-12-26",
+        "last_seen": "2026-12-26",
+        "latest_headline": "记者试了 Instagram 负责人的 300 美元内格罗尼配方",
+        "latest_url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+        "latest_date": "2026-12-26"
+      },
+      {
+        "name": "科普教育",
+        "count": 1,
+        "first_seen": "2026-12-27",
+        "last_seen": "2026-12-27",
+        "latest_headline": "佛山「小红车」安全科普课堂招募小读者",
+        "latest_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUXBfcUw5TWlBVlk4emt6Njc2cWtYTHlsX3B1X25nMWRPY0dZUmhfVDNQTzUtZXZxeWRHV0R1ODlVNnRScEI3bks5UHhxQ3htWmtfMXpJeFRYb1U0S1ZnX2NQeE9iWUZVZVNsTUxVbzcyckJkWlEwY1RTSExoSDVUV2JsOHMyTXRy?oc=5",
+        "latest_date": "2026-12-27"
+      },
+      {
+        "name": "行星科学",
+        "count": 1,
+        "first_seen": "2026-12-28",
+        "last_seen": "2026-12-28",
+        "latest_headline": "南极发现火星陨石 ALH84001 的 42 周年",
+        "latest_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
+        "latest_date": "2026-12-28"
+      },
+      {
+        "name": "软件工程",
+        "count": 1,
+        "first_seen": "2026-12-28",
+        "last_seen": "2026-12-28",
+        "latest_headline": "AI 写的 RGB 灯控程序关不了灯，氛围编程仍不成熟",
+        "latest_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OYjFfNkpFOEdodWE3RnZ4dU52V3N5Wks2S3FIUWFtVUh5Q0tNMk1XSmlfU1VTREN1Y2V6dlRzNDNHNjB3NWJpOEg0WUtzMWZvcmc?oc=5",
+        "latest_date": "2026-12-28"
+      }
+    ],
+    "active_explorations": [
+      {
+        "name": "古生物学",
+        "count": 3,
+        "first_seen": "2026-12-25",
+        "last_seen": "2026-12-27",
+        "latest_headline": "新华网科学圆桌会：化石侦探张立召谈 2026 年科考",
+        "latest_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tMVJFMkE0MWgzSm9OQ21LeDRXVzEzQm5YSFR1WVcxdGRSQUdseUlXVFhrRG1oUEk0bHYyVmlwQ2RiWTRITnhSQTZxSy1zNElLTDVUeEMwMlZPdlphaUF0aW9NOUxJTWZxZm96MEVPRzdXZng4ZGtMTWk1OEl2dw?oc=5",
+        "latest_date": "2026-12-27",
+        "activated_at": "2026-12-25",
+        "expires_at": "2027-01-08",
+        "auto_feeds": [
+          "auto_gn_4b14b1"
+        ]
+      },
+      {
+        "name": "科普与传媒",
+        "count": 1,
+        "first_seen": "2026-12-25",
+        "last_seen": "2026-12-25",
+        "latest_headline": "国家地理新纪录片《Animal Oddballs》由瑞安·雷诺兹解说",
+        "latest_url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+        "latest_date": "2026-12-25",
+        "activated_at": "2026-12-25",
+        "expires_at": "2027-01-08",
+        "auto_feeds": [
+          "auto_gn_53cb4a"
+        ]
+      },
+      {
+        "name": "软件开发",
+        "count": 3,
+        "first_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
+        "latest_headline": "HN 高分帖《End of an Era》引发 214 条讨论",
+        "latest_url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+        "latest_date": "2026-12-26",
+        "activated_at": "2026-12-25",
+        "expires_at": "2027-01-08",
+        "auto_feeds": [
+          "auto_gn_a41622"
+        ]
+      },
+      {
+        "name": "仿生工程",
+        "count": 1,
+        "first_seen": "2026-12-26",
+        "last_seen": "2026-12-26",
+        "latest_headline": "受《沙丘》沙虫启发的自钻探针，可探地下与海底",
+        "latest_url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
+        "latest_date": "2026-12-26",
+        "activated_at": "2026-12-26",
+        "expires_at": "2027-01-09",
+        "auto_feeds": [
+          "auto_gn_25b548"
+        ]
+      },
+      {
+        "name": "汽车产业",
+        "count": 6,
+        "first_seen": "2026-12-26",
+        "last_seen": "2026-12-28",
+        "latest_headline": "比亚迪第 3000 座闪充高速站落成",
+        "latest_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPTGl6c09FdDgzYjhKd2hiU1ZSUTZDN1RmWGppaU9hbFJhcWtHUGJ2RlZGNENrTTM4eWI3a3p2ejlVenVNNTF3dGdnX1dTbm1DVVdRUGVpekFwVUprV1RPc0taTGZoZFJSQlF6WjZJSXE0Zw?oc=5",
+        "latest_date": "2026-12-28",
+        "activated_at": "2026-12-26",
+        "expires_at": "2027-01-09",
+        "auto_feeds": [
+          "auto_gn_0bac64"
+        ]
+      },
+      {
+        "name": "生态保护",
+        "count": 3,
+        "first_seen": "2026-12-26",
+        "last_seen": "2026-12-28",
+        "latest_headline": "太湖与青海湖的生态对话系列报道",
+        "latest_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kb3F1ZXNPNUhmampRX2kxWkpoZ0FiY1NyeGJHZzRWNmRrX2hRenM1Um1mNERyZEFGXzhMS3hJMVlUVVBkYVVzSmJRVFloZXdVazNCSW9CN3ZHZ3FSejlFTUlCdlBkVHhibHQwOEMxdUktRy1s?oc=5",
+        "latest_date": "2026-12-28",
+        "activated_at": "2026-12-26",
+        "expires_at": "2027-01-09",
+        "auto_feeds": [
+          "auto_gn_5fff75"
+        ]
+      }
+    ]
+  }
+}

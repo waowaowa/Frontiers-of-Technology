@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-27T14:43:41+08:00",
+  "generated_at": "2026-12-28T09:19:37+08:00",
   "weeks": [
+    {
+      "week": "2026-W53",
+      "week_start": "2026-12-28",
+      "week_end": "2027-01-03",
+      "signal_count": 15,
+      "highlight_count": 5,
+      "new_domain_candidates": 2,
+      "generated_at": "2026-12-28T09:19:37+08:00"
+    },
     {
       "week": "2026-W52",
       "week_start": "2026-12-21",
@@ -8,7 +17,7 @@
       "signal_count": 45,
       "highlight_count": 5,
       "new_domain_candidates": 5,
-      "generated_at": "2026-12-27T14:43:41+08:00"
+      "generated_at": "2026-12-28T09:19:37+08:00"
     }
   ],
   "new_domain_note": "候选域名来自本周报道簇链接中尚未配置为数据源的域名。人工确认后，在 config/feeds.yaml 的 feeds 列表末尾追加对应 RSS 即可；系统不会自动添加任何源。"
