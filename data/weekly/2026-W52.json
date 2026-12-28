@@ -2,7 +2,7 @@
   "week": "2026-W52",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-28T09:19:37+08:00",
+  "generated_at": "2026-12-28T13:27:13+08:00",
   "signal_count": 45,
   "days_covered": [
     "2026-12-25",
@@ -174,7 +174,7 @@
   ],
   "new_domain_note": "候选域名来自本周报道簇链接中尚未配置为数据源的域名。人工确认后，在 config/feeds.yaml 的 feeds 列表末尾追加对应 RSS 即可；系统不会自动添加任何源。",
   "radar": {
-    "updated_at": "2026-12-28T09:19:35+08:00",
+    "updated_at": "2026-12-28T13:27:11+08:00",
     "focus_areas": [
       "AI 安全与对齐",
       "云计算",
@@ -201,24 +201,6 @@
     ],
     "candidates": [
       {
-        "name": "天文观测",
-        "count": 2,
-        "first_seen": "2026-12-27",
-        "last_seen": "2026-12-28",
-        "latest_headline": "Space.com 年度 6 张读者天体摄影",
-        "latest_url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
-        "latest_date": "2026-12-28"
-      },
-      {
-        "name": "充电网络",
-        "count": 1,
-        "first_seen": "2026-12-28",
-        "last_seen": "2026-12-28",
-        "latest_headline": "比亚迪第 3000 座闪充高速站落成",
-        "latest_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPTGl6c09FdDgzYjhKd2hiU1ZSUTZDN1RmWGppaU9hbFJhcWtHUGJ2RlZGNENrTTM4eWI3a3p2ejlVenVNNTF3dGdnX1dTbm1DVVdRUGVpekFwVUprV1RPc0taTGZoZFJSQlF6WjZJSXE0Zw?oc=5",
-        "latest_date": "2026-12-28"
-      },
-      {
         "name": "关键矿产",
         "count": 1,
         "first_seen": "2026-12-27",
@@ -228,30 +210,39 @@
         "latest_date": "2026-12-27"
       },
       {
-        "name": "区域经济",
+        "name": "地缘政治",
         "count": 1,
         "first_seen": "2026-12-28",
         "last_seen": "2026-12-28",
-        "latest_headline": "重庆沙坪坝培育“赛链”汽车产业生态",
-        "latest_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ2JoRmdFcy1YYlJQTklqLV9uR3JOZlhXMFR1UVdHZ2V5aHFIc2FPVTE1YzVZcXhIcUI5dzh0ZXlwMTVTT2ExS01uTndEd0IxRGR0d25LRXRMWloyclZOcENzdklhNUJCclI2SUNRQmxJYy1oUllIRThJVTdSdllkXw?oc=5",
+        "latest_headline": "特朗普警告共和党：芯片出口法案会让对台动武「不可避免」",
+        "latest_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
         "latest_date": "2026-12-28"
       },
       {
-        "name": "国际贸易",
+        "name": "天文摄影",
         "count": 1,
         "first_seen": "2026-12-28",
         "last_seen": "2026-12-28",
-        "latest_headline": "The Verge 访谈：中国电动车成美国生存威胁",
-        "latest_url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+        "latest_headline": "Space.com 选出 2026 年 6 张最佳读者天文摄影",
+        "latest_url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
         "latest_date": "2026-12-28"
       },
       {
-        "name": "基础物理",
+        "name": "天文观测",
+        "count": 1,
+        "first_seen": "2026-12-27",
+        "last_seen": "2026-12-27",
+        "latest_headline": "2027 年 1 月满月指南：何时何地看狼月",
+        "latest_url": "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon",
+        "latest_date": "2026-12-27"
+      },
+      {
+        "name": "教育",
         "count": 1,
         "first_seen": "2026-12-28",
         "last_seen": "2026-12-28",
-        "latest_headline": "冷聚变梦想试图复活，物理学家寻找新自然规律",
-        "latest_url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+        "latest_headline": "Hacker News 热帖：写作带来思考",
+        "latest_url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
         "latest_date": "2026-12-28"
       },
       {
@@ -282,21 +273,30 @@
         "latest_date": "2026-12-27"
       },
       {
+        "name": "移动互联网",
+        "count": 1,
+        "first_seen": "2026-12-28",
+        "last_seen": "2026-12-28",
+        "latest_headline": "手机变「阔」，开发者怎么抢第一波红利",
+        "latest_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nMHowNzYtZHBocktQc3ltWVhJdHlNbVlqNVA1LWFVQkdfS2xIUThfVVpBNWtvNU1GMVJJUzFXdjdOYUlWZ2VLVXBBUnJqYTEzeFM4WHBmeUtvcWV5THc?oc=5",
+        "latest_date": "2026-12-28"
+      },
+      {
         "name": "行星科学",
         "count": 1,
         "first_seen": "2026-12-28",
         "last_seen": "2026-12-28",
-        "latest_headline": "南极发现火星陨石 ALH84001 的 42 周年",
+        "latest_headline": "1984 年今天：南极发现著名火星陨石 Allan Hills 84001",
         "latest_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
         "latest_date": "2026-12-28"
       },
       {
-        "name": "软件工程",
+        "name": "认知科学",
         "count": 1,
         "first_seen": "2026-12-28",
         "last_seen": "2026-12-28",
-        "latest_headline": "AI 写的 RGB 灯控程序关不了灯，氛围编程仍不成熟",
-        "latest_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OYjFfNkpFOEdodWE3RnZ4dU52V3N5Wks2S3FIUWFtVUh5Q0tNMk1XSmlfU1VTREN1Y2V6dlRzNDNHNjB3NWJpOEg0WUtzMWZvcmc?oc=5",
+        "latest_headline": "Hacker News 热帖：写作带来思考",
+        "latest_url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
         "latest_date": "2026-12-28"
       }
     ],
@@ -362,8 +362,8 @@
         "count": 6,
         "first_seen": "2026-12-26",
         "last_seen": "2026-12-28",
-        "latest_headline": "比亚迪第 3000 座闪充高速站落成",
-        "latest_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPTGl6c09FdDgzYjhKd2hiU1ZSUTZDN1RmWGppaU9hbFJhcWtHUGJ2RlZGNENrTTM4eWI3a3p2ejlVenVNNTF3dGdnX1dTbm1DVVdRUGVpekFwVUprV1RPc0taTGZoZFJSQlF6WjZJSXE0Zw?oc=5",
+        "latest_headline": "比亚迪高管回应马斯克 15 年前嘲笑：「我不在乎」",
+        "latest_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BalpISjNPTGVjLVN4U3I4ZmtMSHo5WjliMlJVZVNkSGkxb2xCeUthdlQ3bG5xZEx0eExtRFV6MGFwWG0zNV9wd0lkOXZQcGk3Wmc?oc=5",
         "latest_date": "2026-12-28",
         "activated_at": "2026-12-26",
         "expires_at": "2027-01-09",
@@ -373,11 +373,11 @@
       },
       {
         "name": "生态保护",
-        "count": 3,
+        "count": 2,
         "first_seen": "2026-12-26",
         "last_seen": "2026-12-28",
-        "latest_headline": "太湖与青海湖的生态对话系列报道",
-        "latest_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kb3F1ZXNPNUhmampRX2kxWkpoZ0FiY1NyeGJHZzRWNmRrX2hRenM1Um1mNERyZEFGXzhMS3hJMVlUVVBkYVVzSmJRVFloZXdVazNCSW9CN3ZHZ3FSejlFTUlCdlBkVHhibHQwOEMxdUktRy1s?oc=5",
+        "latest_headline": "中亚媒体走进新疆额敏天鹅湖考察生态保护",
+        "latest_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSmt4SGw1T05lM2pWWXluR3lRbkpvdm01RHRpak0xU2xHdDUyNVRhYnZEUHpzNXRrZ2ppS1B3S0JtRmo2X0laUnlpV2w3dUhuY0hpRjdvb2JiSXcyQlBPbDBSX0tLcEJ6OWN4cW1fZElrR1plMXY1LWFjQnVEZ3BkVHNaNA?oc=5",
         "latest_date": "2026-12-28",
         "activated_at": "2026-12-26",
         "expires_at": "2027-01-09",
