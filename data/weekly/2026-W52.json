@@ -2,7 +2,7 @@
   "week": "2026-W52",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-28T14:35:43+08:00",
+  "generated_at": "2026-12-28T17:23:11+08:00",
   "signal_count": 45,
   "days_covered": [
     "2026-12-25",
@@ -174,7 +174,7 @@
   ],
   "new_domain_note": "候选域名来自本周报道簇链接中尚未配置为数据源的域名。人工确认后，在 config/feeds.yaml 的 feeds 列表末尾追加对应 RSS 即可；系统不会自动添加任何源。",
   "radar": {
-    "updated_at": "2026-12-28T14:35:41+08:00",
+    "updated_at": "2026-12-28T17:23:09+08:00",
     "focus_areas": [
       "AI 安全与对齐",
       "云计算",
@@ -208,6 +208,15 @@
         "latest_headline": "美国政府认证一家公司深海采矿计划，规则之争升级",
         "latest_url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
         "latest_date": "2026-12-27"
+      },
+      {
+        "name": "创意工具",
+        "count": 1,
+        "first_seen": "2026-12-28",
+        "last_seen": "2026-12-28",
+        "latest_headline": "ZigZag：为机器刺绣提供现代工具的 Product Hunt 新品",
+        "latest_url": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df",
+        "latest_date": "2026-12-28"
       },
       {
         "name": "天文观测",
@@ -250,7 +259,7 @@
         "count": 1,
         "first_seen": "2026-12-28",
         "last_seen": "2026-12-28",
-        "latest_headline": "1984 年 12 月 27 日：科学家在南极发现火星陨石 ALH 84001",
+        "latest_headline": "1984 年南极发现火星陨石 Allan Hills 84001 回顾",
         "latest_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
         "latest_date": "2026-12-28"
       }
@@ -314,12 +323,12 @@
       },
       {
         "name": "汽车产业",
-        "count": 3,
+        "count": 6,
         "first_seen": "2026-12-26",
-        "last_seen": "2026-12-27",
-        "latest_headline": "欧洲造出世界级电动车，美国买家或为关税买单",
-        "latest_url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-        "latest_date": "2026-12-27",
+        "last_seen": "2026-12-28",
+        "latest_headline": "史上最强 M：四电机纯电宝马 M3 下周首发，号称全面超越燃油版",
+        "latest_url": "https://www.ifanr.com/1704934?utm_source=rss&utm_medium=rss&utm_campaign",
+        "latest_date": "2026-12-28",
         "activated_at": "2026-12-26",
         "expires_at": "2027-01-09",
         "auto_feeds": [
@@ -328,12 +337,12 @@
       },
       {
         "name": "生态保护",
-        "count": 3,
+        "count": 1,
         "first_seen": "2026-12-26",
-        "last_seen": "2026-12-28",
-        "latest_headline": "曾「消失」63 年的「神话之鸟」现身广东",
-        "latest_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNei1LUDAtSS1jTlRtMThqZHNnQzdES1VqS0JQeno1dG54NDJKR1JYN2dCQi04bFN4VWVxLVBBWThBeTB0a0lMbHJRVTJ6UTJtV3dJNUFkeVdpSWZTUG1xanFwQUtmRFB1X0kySXJmcV9XZW11MXNjTEt2QlpHbm1IMm0tTm92OVctVDE5Vg?oc=5",
-        "latest_date": "2026-12-28",
+        "last_seen": "2026-12-26",
+        "latest_headline": "全新世贝类钻食捕食频率研究，为保护古生物学立基线",
+        "latest_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EcmhUOXRpUTRnY3M3cFgxU28xaWNZcm9sVjJadmVWVmctMGllZVY1WkpFT0dqeERIMzk5Y1ZJZWprUHoyeE5HRW1fR3kzUHA0bXJNOHk4X2JSSFpIWWU2WmYzWGlFOGVWWFlBNVVR?oc=5",
+        "latest_date": "2026-12-26",
         "activated_at": "2026-12-26",
         "expires_at": "2027-01-09",
         "auto_feeds": [
