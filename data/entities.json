@@ -478,8 +478,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "c884f4d2c75d9",
-          "headline": "境内发现针对 Windows AI 开发环境的挖矿木马病毒",
-          "fact": "多家中文媒体报道，我国境内发现针对人工智能开发环境的新型木马病毒，可窃取算力进行恶意「挖矿」，目标指向 Windows AI 开发者。",
+          "headline": "我国发现针对 Windows AI 开发环境的木马，偷算力挖矿",
+          "fact": "驱动之家与澎湃新闻报道，我国境内发现新型木马病毒，专门针对 Windows 上的人工智能开发者，窃取算力进行恶意「挖矿」。",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WVksxOXhJY25MNE5FTWQ4UDB2eUE2dE5ud3MyZTUwS1dFV25KUjZPMHF2M19EbFZHUjMzQXpCTG1xV0ZMeWZSQTFtV2NVWW1iby1abU8yRGI?oc=5",
           "track": "B"
         }
@@ -552,8 +552,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "ca7c38f97b195",
-          "headline": "Ling-3.3-flash 拿下开源 Flash 模型最高分 41 分",
-          "fact": "爱范儿文章称，Ling-3.3-flash 拿下开源 Flash 模型最高分 41 分，主打用「中杯」的花费完成「超大杯」的任务。",
+          "headline": "Ling-3.3-flash 拿下开源 flash 模型最高分 41 分",
+          "fact": "爱范儿文章称，Ling-3.3-flash 拿下开源 flash 模型最高分 41 分，主打「中杯」的钱干「超大杯」的活。",
           "url": "https://www.ifanr.com/1704735?utm_source=rss&utm_medium=rss&utm_campaign",
           "track": "A"
         }
@@ -708,16 +708,16 @@
         {
           "date": "2026-12-28",
           "signal_id": "c5837efec41d7",
-          "headline": "Anthropic 工程师被指在 Claude Desktop 中埋入木马",
-          "fact": "Hacker News 出现「Anthropic 工程师确认在 Claude Desktop 中植入木马」的帖文，获 780 分、215 条评论。",
+          "headline": "Anthropic 工程师被指在 Claude Desktop 中植入木马",
+          "fact": "Hacker News 帖文称一名 Anthropic 工程师确认在 Claude Desktop 中植入木马，该帖获 836 分、230 条评论。",
           "url": "https://twitter.com/addyosmani/status/2137276318526148657",
           "track": "B"
         },
         {
           "date": "2026-12-28",
           "signal_id": "c5a36439b6361",
-          "headline": "Hacker News 热议旧文《写作引导思考》",
-          "fact": "Hacker News 热门帖文引用《历史学观点》2010 年文章《写作引导思考》，获 136 分、22 条评论。",
+          "headline": "HN 热帖：写作会带来思考",
+          "fact": "Hacker News 帖文《Writing Leads to Thinking》获 157 分、29 条评论，链接指向历史学界 Perspectives 的一篇文章。",
           "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
           "track": "B"
         }
@@ -749,8 +749,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "c5837efec41d7",
-          "headline": "Anthropic 工程师被指在 Claude Desktop 中埋入木马",
-          "fact": "Hacker News 出现「Anthropic 工程师确认在 Claude Desktop 中植入木马」的帖文，获 780 分、215 条评论。",
+          "headline": "Anthropic 工程师被指在 Claude Desktop 中植入木马",
+          "fact": "Hacker News 帖文称一名 Anthropic 工程师确认在 Claude Desktop 中植入木马，该帖获 836 分、230 条评论。",
           "url": "https://twitter.com/addyosmani/status/2137276318526148657",
           "track": "B"
         }
@@ -967,16 +967,16 @@
         {
           "date": "2026-12-28",
           "signal_id": "ca7c38f97b195",
-          "headline": "Ling-3.3-flash 拿下开源 Flash 模型最高分 41 分",
-          "fact": "爱范儿文章称，Ling-3.3-flash 拿下开源 Flash 模型最高分 41 分，主打用「中杯」的花费完成「超大杯」的任务。",
+          "headline": "Ling-3.3-flash 拿下开源 flash 模型最高分 41 分",
+          "fact": "爱范儿文章称，Ling-3.3-flash 拿下开源 flash 模型最高分 41 分，主打「中杯」的钱干「超大杯」的活。",
           "url": "https://www.ifanr.com/1704735?utm_source=rss&utm_medium=rss&utm_campaign",
           "track": "A"
         },
         {
           "date": "2026-12-28",
           "signal_id": "ce60bec89d0b7",
-          "headline": "筷子科技为 AI 视频模型开设「人才市场」",
-          "fact": "爱范儿报道称，当 AI 视频模型卷起排行榜时，筷子科技转而搭建「人才市场」，让 AI 视频模型按需上岗。",
+          "headline": "筷子科技为 AI 视频模型开「人才市场」，模型按需上岗",
+          "fact": "爱范儿文章称，在 AI 视频模型卷排行榜的背景下，筷子科技开出「人才市场」，让 AI 视频模型按需上岗。",
           "url": "https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign",
           "track": "A"
         }
@@ -1153,8 +1153,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "c5837efec41d7",
-          "headline": "Anthropic 工程师被指在 Claude Desktop 中埋入木马",
-          "fact": "Hacker News 出现「Anthropic 工程师确认在 Claude Desktop 中植入木马」的帖文，获 780 分、215 条评论。",
+          "headline": "Anthropic 工程师被指在 Claude Desktop 中植入木马",
+          "fact": "Hacker News 帖文称一名 Anthropic 工程师确认在 Claude Desktop 中植入木马，该帖获 836 分、230 条评论。",
           "url": "https://twitter.com/addyosmani/status/2137276318526148657",
           "track": "B"
         }
@@ -1384,7 +1384,7 @@
       "aliases": [],
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-28",
-      "mention_count": 2,
+      "mention_count": 1,
       "history": [
         {
           "date": "2026-12-26",
@@ -1392,14 +1392,6 @@
           "headline": "大众遭遇 65 亿美元季度亏损，被称中国车市「金丝雀」",
           "fact": "The Verge 报道称，大众集团正陷入危机，承受 65 亿美元季度亏损，并面临「光靠钱无法解决」的生存威胁。",
           "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-          "track": "A"
-        },
-        {
-          "date": "2026-12-28",
-          "signal_id": "c7c3859b2ebca",
-          "headline": "The Verge 上手：第四代 Yoto Mini 成了孩子唯一的心头好",
-          "fact": "The Verge 上手评测第四代 Yoto Mini 儿童音乐播放器，作者称它是自己将近三岁孩子最喜欢的、也是唯一使用的电子设备。",
-          "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
           "track": "A"
         }
       ]
@@ -1548,8 +1540,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "ccadc1ac0ae3d",
-          "headline": "Space.com 选出 2026 年 6 张读者投稿天文摄影佳作",
-          "fact": "Space.com 选出 2026 年 6 张读者与投稿者拍摄的天文摄影佳作，画面包括格陵兰上空的日全食与客机上空舞动的极光。",
+          "headline": "Space.com 选出 2026 年读者六张最佳天文摄影",
+          "fact": "Space.com 精选 2026 年由读者与供稿者分享的六张天文摄影，涵盖格陵兰上空的日全食等画面。",
           "url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
           "track": "C"
         }
@@ -2162,8 +2154,8 @@
       "name": "中国汽车产业",
       "aliases": [],
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "mention_count": 1,
+      "last_seen": "2026-12-28",
+      "mention_count": 2,
       "history": [
         {
           "date": "2026-12-27",
@@ -2171,6 +2163,14 @@
           "headline": "新华社《瞭望》：中国汽车产业优势重构，步入下半场",
           "fact": "新华网与搜狐转载《瞭望》文章，题为「优势重构：中国汽车产业步入下半场」。",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTnFPdlZCSUpxTUVkalZwRDZpYTNib3Vadnd2UDhIQ3MwVS1vU2dsajJzSW9Yb0tFNTRDX2kycGk3aWlSRUZzSkMwN2RrX0N6TmVJZlJOU2FSaGNKWTk2VGJQWHFzNkp0M0xiN2RzOVk5LUdiMVpSY2wzbjRIUTE3RFB3?oc=5",
+          "track": "B"
+        },
+        {
+          "date": "2026-12-28",
+          "signal_id": "c707051974842",
+          "headline": "2026 汽车业年终盘点：央国企整合提速，头部抱团尾部出清",
+          "fact": "东方财富与新浪财经的年终盘点称，汽车行业深度洗牌，央国企整合提速，头部抱团与尾部出清并行。",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEVXlVa01VZDlmMWdzVTdKNVc3cmJrZHUwUXZYOEczYUJZMzluamZ1RnozSFJEV3R1Y2RmTjZJVF9LcWNpRDNIb21YM1ltUlIxVS1pdnlwNjdOTkUzNUg0SzJ1SnROdw?oc=5",
           "track": "B"
         }
       ]
@@ -2414,8 +2414,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "c9c96e181c491",
-          "headline": "特朗普阵营警告共和党：芯片出口法案可能让台海攻击不可避免",
-          "fact": "据报道，代表特朗普发出的信息警告国会共和党人：新的芯片出口管制法案会使对台攻击「不可避免」，甚至可能引发第三次世界大战。",
+          "headline": "特朗普警告共和党人：芯片出口法案或让对台动武「不可避免」",
+          "fact": "TechCrunch 报道，代表特朗普发出的信息警告国会共和党人，新芯片出口管制可能「字面上导致第三次世界大战」，并称法案会让对台攻击「不可避免」。",
           "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
           "track": "A"
         }
@@ -2431,8 +2431,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "c9c96e181c491",
-          "headline": "特朗普阵营警告共和党：芯片出口法案可能让台海攻击不可避免",
-          "fact": "据报道，代表特朗普发出的信息警告国会共和党人：新的芯片出口管制法案会使对台攻击「不可避免」，甚至可能引发第三次世界大战。",
+          "headline": "特朗普警告共和党人：芯片出口法案或让对台动武「不可避免」",
+          "fact": "TechCrunch 报道，代表特朗普发出的信息警告国会共和党人，新芯片出口管制可能「字面上导致第三次世界大战」，并称法案会让对台攻击「不可避免」。",
           "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
           "track": "A"
         }
@@ -2464,8 +2464,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "c8e170930ce66",
-          "headline": "谷歌为 Gemini 加护栏，防止其削弱密码学",
-          "fact": "谷歌表示正在为 Gemini 增加防护措施，防止该模型被用于削弱密码学安全；报道同时指出，企业以安全之名限制模型能力并不容易。",
+          "headline": "谷歌为 Gemini 增加护栏，防止其削弱密码学",
+          "fact": "TechCrunch 报道，谷歌表示正在为 Gemini 增加护栏，防止模型削弱密码学；报道称科技公司以安全之名限制模型能力往往是艰难决定。",
           "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
           "track": "A"
         }
@@ -2481,8 +2481,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "c8e170930ce66",
-          "headline": "谷歌为 Gemini 加护栏，防止其削弱密码学",
-          "fact": "谷歌表示正在为 Gemini 增加防护措施，防止该模型被用于削弱密码学安全；报道同时指出，企业以安全之名限制模型能力并不容易。",
+          "headline": "谷歌为 Gemini 增加护栏，防止其削弱密码学",
+          "fact": "TechCrunch 报道，谷歌表示正在为 Gemini 增加护栏，防止模型削弱密码学；报道称科技公司以安全之名限制模型能力往往是艰难决定。",
           "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
           "track": "A"
         }
@@ -2498,8 +2498,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "c8e170930ce66",
-          "headline": "谷歌为 Gemini 加护栏，防止其削弱密码学",
-          "fact": "谷歌表示正在为 Gemini 增加防护措施，防止该模型被用于削弱密码学安全；报道同时指出，企业以安全之名限制模型能力并不容易。",
+          "headline": "谷歌为 Gemini 增加护栏，防止其削弱密码学",
+          "fact": "TechCrunch 报道，谷歌表示正在为 Gemini 增加护栏，防止模型削弱密码学；报道称科技公司以安全之名限制模型能力往往是艰难决定。",
           "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
           "track": "A"
         }
@@ -2510,8 +2510,17 @@
       "aliases": [],
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "mention_count": 0,
-      "history": []
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c8e170930ce66",
+          "headline": "谷歌为 Gemini 增加护栏，防止其削弱密码学",
+          "fact": "TechCrunch 报道，谷歌表示正在为 Gemini 增加护栏，防止模型削弱密码学；报道称科技公司以安全之名限制模型能力往往是艰难决定。",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "track": "A"
+        }
+      ]
     },
     "AI 债务融资": {
       "name": "AI 债务融资",
@@ -2574,8 +2583,25 @@
       "aliases": [],
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "mention_count": 0,
-      "history": []
+      "mention_count": 2,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c13d97235e446",
+          "headline": "The Verge：中国电动车如何成为美国的「生存级威胁」",
+          "fact": "The Verge 对话长期追踪全球汽车业的 Michael Dunne，讨论中国电动汽车如何演变为美国的生存级威胁。",
+          "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+          "track": "A"
+        },
+        {
+          "date": "2026-12-28",
+          "signal_id": "c70b72604b59d",
+          "headline": "比亚迪喊话美国：来竞争",
+          "fact": "观察者网文章以「15 年前马斯克笑出声，如今比亚迪喊话美国：来竞争」为题，对比马斯克与比亚迪的今昔。",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxaUR4dW5lRWRNOG52YmZxTkc1ZXY5bk9uOUZEQVcxenZIRnNDSXJ2cHRGZHZYUy1FTXFoMmtzcEFNdDFDWDFBR2hWeHVSS0Z5VXM0MHhxNzFJZjl6eDdOV3hkY1NNU0Rzb2w5OXVFZ2p3Vnc?oc=5",
+          "track": "B"
+        }
+      ]
     },
     "美国汽车业": {
       "name": "美国汽车业",
@@ -2598,8 +2624,17 @@
       "aliases": [],
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "mention_count": 0,
-      "history": []
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c70b72604b59d",
+          "headline": "比亚迪喊话美国：来竞争",
+          "fact": "观察者网文章以「15 年前马斯克笑出声，如今比亚迪喊话美国：来竞争」为题，对比马斯克与比亚迪的今昔。",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxaUR4dW5lRWRNOG52YmZxTkc1ZXY5bk9uOUZEQVcxenZIRnNDSXJ2cHRGZHZYUy1FTXFoMmtzcEFNdDFDWDFBR2hWeHVSS0Z5VXM0MHhxNzFJZjl6eDdOV3hkY1NNU0Rzb2w5OXVFZ2p3Vnc?oc=5",
+          "track": "B"
+        }
+      ]
     },
     "闪充": {
       "name": "闪充",
@@ -2643,8 +2678,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "c88ef60b6de61",
-          "headline": "Space.com 回顾：1984 年的今天发现火星陨石 ALH84001",
-          "fact": "Space.com 回顾：1984 年 12 月 27 日，科学家在南极发现著名火星陨石 Allan Hills 84001，并解释它至今为何重要。",
+          "headline": "1984 年 12 月 27 日：科学家在南极发现火星陨石 ALH 84001",
+          "fact": "Space.com 回顾称，1984 年 12 月 27 日，著名的火星陨石 Allan Hills 84001 在南极洲被发现。",
           "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
           "track": "C"
         }
@@ -2660,8 +2695,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "c88ef60b6de61",
-          "headline": "Space.com 回顾：1984 年的今天发现火星陨石 ALH84001",
-          "fact": "Space.com 回顾：1984 年 12 月 27 日，科学家在南极发现著名火星陨石 Allan Hills 84001，并解释它至今为何重要。",
+          "headline": "1984 年 12 月 27 日：科学家在南极发现火星陨石 ALH 84001",
+          "fact": "Space.com 回顾称，1984 年 12 月 27 日，著名的火星陨石 Allan Hills 84001 在南极洲被发现。",
           "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
           "track": "C"
         }
@@ -2672,17 +2707,8 @@
       "aliases": [],
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "mention_count": 1,
-      "history": [
-        {
-          "date": "2026-12-28",
-          "signal_id": "c88ef60b6de61",
-          "headline": "Space.com 回顾：1984 年的今天发现火星陨石 ALH84001",
-          "fact": "Space.com 回顾：1984 年 12 月 27 日，科学家在南极发现著名火星陨石 Allan Hills 84001，并解释它至今为何重要。",
-          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
-          "track": "C"
-        }
-      ]
+      "mention_count": 0,
+      "history": []
     },
     "天体摄影": {
       "name": "天体摄影",
@@ -2710,8 +2736,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "c7c3859b2ebca",
-          "headline": "The Verge 上手：第四代 Yoto Mini 成了孩子唯一的心头好",
-          "fact": "The Verge 上手评测第四代 Yoto Mini 儿童音乐播放器，作者称它是自己将近三岁孩子最喜欢的、也是唯一使用的电子设备。",
+          "headline": "The Verge：新款 Yoto Mini 成了孩子唯一的心头好",
+          "fact": "The Verge 上手体验称，最新一代 Yoto Mini 儿童音乐播放器成了作者近三岁儿子最喜欢的设备。",
           "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
           "track": "A"
         }
@@ -2722,17 +2748,8 @@
       "aliases": [],
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "mention_count": 1,
-      "history": [
-        {
-          "date": "2026-12-28",
-          "signal_id": "c7c3859b2ebca",
-          "headline": "The Verge 上手：第四代 Yoto Mini 成了孩子唯一的心头好",
-          "fact": "The Verge 上手评测第四代 Yoto Mini 儿童音乐播放器，作者称它是自己将近三岁孩子最喜欢的、也是唯一使用的电子设备。",
-          "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-          "track": "A"
-        }
-      ]
+      "mention_count": 0,
+      "history": []
     },
     "XGody Gimbal N8": {
       "name": "XGody Gimbal N8",
@@ -2824,8 +2841,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "c5837efec41d7",
-          "headline": "Anthropic 工程师被指在 Claude Desktop 中埋入木马",
-          "fact": "Hacker News 出现「Anthropic 工程师确认在 Claude Desktop 中植入木马」的帖文，获 780 分、215 条评论。",
+          "headline": "Anthropic 工程师被指在 Claude Desktop 中植入木马",
+          "fact": "Hacker News 帖文称一名 Anthropic 工程师确认在 Claude Desktop 中植入木马，该帖获 836 分、230 条评论。",
           "url": "https://twitter.com/addyosmani/status/2137276318526148657",
           "track": "B"
         }
@@ -2841,8 +2858,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "c884f4d2c75d9",
-          "headline": "境内发现针对 Windows AI 开发环境的挖矿木马病毒",
-          "fact": "多家中文媒体报道，我国境内发现针对人工智能开发环境的新型木马病毒，可窃取算力进行恶意「挖矿」，目标指向 Windows AI 开发者。",
+          "headline": "我国发现针对 Windows AI 开发环境的木马，偷算力挖矿",
+          "fact": "驱动之家与澎湃新闻报道，我国境内发现新型木马病毒，专门针对 Windows 上的人工智能开发者，窃取算力进行恶意「挖矿」。",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WVksxOXhJY25MNE5FTWQ4UDB2eUE2dE5ud3MyZTUwS1dFV25KUjZPMHF2M19EbFZHUjMzQXpCTG1xV0ZMeWZSQTFtV2NVWW1iby1abU8yRGI?oc=5",
           "track": "B"
         }
@@ -2866,8 +2883,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "c9c96e181c491",
-          "headline": "特朗普阵营警告共和党：芯片出口法案可能让台海攻击不可避免",
-          "fact": "据报道，代表特朗普发出的信息警告国会共和党人：新的芯片出口管制法案会使对台攻击「不可避免」，甚至可能引发第三次世界大战。",
+          "headline": "特朗普警告共和党人：芯片出口法案或让对台动武「不可避免」",
+          "fact": "TechCrunch 报道，代表特朗普发出的信息警告国会共和党人，新芯片出口管制可能「字面上导致第三次世界大战」，并称法案会让对台攻击「不可避免」。",
           "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
           "track": "A"
         }
@@ -2878,8 +2895,17 @@
       "aliases": [],
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "mention_count": 0,
-      "history": []
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c9c96e181c491",
+          "headline": "特朗普警告共和党人：芯片出口法案或让对台动武「不可避免」",
+          "fact": "TechCrunch 报道，代表特朗普发出的信息警告国会共和党人，新芯片出口管制可能「字面上导致第三次世界大战」，并称法案会让对台攻击「不可避免」。",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "track": "A"
+        }
+      ]
     },
     "Ling-3.3-flash": {
       "name": "Ling-3.3-flash",
@@ -2891,8 +2917,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "ca7c38f97b195",
-          "headline": "Ling-3.3-flash 拿下开源 Flash 模型最高分 41 分",
-          "fact": "爱范儿文章称，Ling-3.3-flash 拿下开源 Flash 模型最高分 41 分，主打用「中杯」的花费完成「超大杯」的任务。",
+          "headline": "Ling-3.3-flash 拿下开源 flash 模型最高分 41 分",
+          "fact": "爱范儿文章称，Ling-3.3-flash 拿下开源 flash 模型最高分 41 分，主打「中杯」的钱干「超大杯」的活。",
           "url": "https://www.ifanr.com/1704735?utm_source=rss&utm_medium=rss&utm_campaign",
           "track": "A"
         }
@@ -2903,17 +2929,8 @@
       "aliases": [],
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "mention_count": 1,
-      "history": [
-        {
-          "date": "2026-12-28",
-          "signal_id": "c13d97235e446",
-          "headline": "The Verge：中国电动车已成美国汽车的生存性威胁",
-          "fact": "The Verge 文章借长期跟踪汽车业的 Michael Dunne 的视角，讨论中国电动车如何成为美国汽车产业的「生存性威胁」。",
-          "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-          "track": "A"
-        }
-      ]
+      "mention_count": 0,
+      "history": []
     },
     "美国汽车产业": {
       "name": "美国汽车产业",
@@ -2925,8 +2942,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "c13d97235e446",
-          "headline": "The Verge：中国电动车已成美国汽车的生存性威胁",
-          "fact": "The Verge 文章借长期跟踪汽车业的 Michael Dunne 的视角，讨论中国电动车如何成为美国汽车产业的「生存性威胁」。",
+          "headline": "The Verge：中国电动车如何成为美国的「生存级威胁」",
+          "fact": "The Verge 对话长期追踪全球汽车业的 Michael Dunne，讨论中国电动汽车如何演变为美国的生存级威胁。",
           "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
           "track": "A"
         }
@@ -2942,8 +2959,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "ce60bec89d0b7",
-          "headline": "筷子科技为 AI 视频模型开设「人才市场」",
-          "fact": "爱范儿报道称，当 AI 视频模型卷起排行榜时，筷子科技转而搭建「人才市场」，让 AI 视频模型按需上岗。",
+          "headline": "筷子科技为 AI 视频模型开「人才市场」，模型按需上岗",
+          "fact": "爱范儿文章称，在 AI 视频模型卷排行榜的背景下，筷子科技开出「人才市场」，让 AI 视频模型按需上岗。",
           "url": "https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign",
           "track": "A"
         }
@@ -2954,8 +2971,17 @@
       "aliases": [],
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "mention_count": 0,
-      "history": []
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "ce60bec89d0b7",
+          "headline": "筷子科技为 AI 视频模型开「人才市场」，模型按需上岗",
+          "fact": "爱范儿文章称，在 AI 视频模型卷排行榜的背景下，筷子科技开出「人才市场」，让 AI 视频模型按需上岗。",
+          "url": "https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign",
+          "track": "A"
+        }
+      ]
     },
     "零跑汽车": {
       "name": "零跑汽车",
@@ -2970,17 +2996,8 @@
       "aliases": [],
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "mention_count": 1,
-      "history": [
-        {
-          "date": "2026-12-28",
-          "signal_id": "c7a82ae073f9c",
-          "headline": "大众中国开始向越南出口在华研发新能源车型",
-          "fact": "财新报道，大众中国对越南出口在中国研发的新能源车型，同时指出传统「全球车」模式正面临挑战。",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93U2FITWJDS1Q1bS0wMWdsSENHeV9McnhqUmFOWV9aQWRuQjR6MFFDNVVhVmRMb2xaZzdWVFhtQWlyTnhlbWZUNTlJZV9jYXdDa3FfX3lxRnBmaUg1emNNY19PQ2M?oc=5",
-          "track": "B"
-        }
-      ]
+      "mention_count": 0,
+      "history": []
     },
     "东方财富": {
       "name": "东方财富",
@@ -2992,8 +3009,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "c707051974842",
-          "headline": "2026年终盘点：汽车业央国企整合提速，头部抱团尾部出清",
-          "fact": "东方财富、新浪财经的年终盘点称，汽车行业深度洗牌：央国企整合提速，头部企业抱团与尾部出清并行。",
+          "headline": "2026 汽车业年终盘点：央国企整合提速，头部抱团尾部出清",
+          "fact": "东方财富与新浪财经的年终盘点称，汽车行业深度洗牌，央国企整合提速，头部抱团与尾部出清并行。",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEVXlVa01VZDlmMWdzVTdKNVc3cmJrZHUwUXZYOEczYUJZMzluamZ1RnozSFJEV3R1Y2RmTjZJVF9LcWNpRDNIb21YM1ltUlIxVS1pdnlwNjdOTkUzNUg0SzJ1SnROdw?oc=5",
           "track": "B"
         }
@@ -3004,8 +3021,17 @@
       "aliases": [],
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "mention_count": 0,
-      "history": []
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c70b72604b59d",
+          "headline": "比亚迪喊话美国：来竞争",
+          "fact": "观察者网文章以「15 年前马斯克笑出声，如今比亚迪喊话美国：来竞争」为题，对比马斯克与比亚迪的今昔。",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxaUR4dW5lRWRNOG52YmZxTkc1ZXY5bk9uOUZEQVcxenZIRnNDSXJ2cHRGZHZYUy1FTXFoMmtzcEFNdDFDWDFBR2hWeHVSS0Z5VXM0MHhxNzFJZjl6eDdOV3hkY1NNU0Rzb2w5OXVFZ2p3Vnc?oc=5",
+          "track": "B"
+        }
+      ]
     },
     "凤凰网": {
       "name": "凤凰网",
@@ -3049,8 +3075,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "ccadc1ac0ae3d",
-          "headline": "Space.com 选出 2026 年 6 张读者投稿天文摄影佳作",
-          "fact": "Space.com 选出 2026 年 6 张读者与投稿者拍摄的天文摄影佳作，画面包括格陵兰上空的日全食与客机上空舞动的极光。",
+          "headline": "Space.com 选出 2026 年读者六张最佳天文摄影",
+          "fact": "Space.com 精选 2026 年由读者与供稿者分享的六张天文摄影，涵盖格陵兰上空的日全食等画面。",
           "url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
           "track": "C"
         }
@@ -3090,8 +3116,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "c4d6490711d7e",
-          "headline": "中亚媒体探访新疆额敏天鹅湖，称感受生态保护成效",
-          "fact": "中新网报道，中亚媒体走进新疆额敏天鹅湖，实地感受当地生态保护成效。",
+          "headline": "中亚媒体走进新疆额敏天鹅湖，了解生态保护成效",
+          "fact": "中新网新疆报道，中亚媒体记者走进新疆额敏天鹅湖，感受当地生态保护成效。",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSmt4SGw1T05lM2pWWXluR3lRbkpvdm01RHRpak0xU2xHdDUyNVRhYnZEUHpzNXRrZ2ppS1B3S0JtRmo2X0laUnlpV2w3dUhuY0hpRjdvb2JiSXcyQlBPbDBSX0tLcEJ6OWN4cW1fZElrR1plMXY1LWFjQnVEZ3BkVHNaNA?oc=5",
           "track": "B"
         }
@@ -3107,8 +3133,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "c4d6490711d7e",
-          "headline": "中亚媒体探访新疆额敏天鹅湖，称感受生态保护成效",
-          "fact": "中新网报道，中亚媒体走进新疆额敏天鹅湖，实地感受当地生态保护成效。",
+          "headline": "中亚媒体走进新疆额敏天鹅湖，了解生态保护成效",
+          "fact": "中新网新疆报道，中亚媒体记者走进新疆额敏天鹅湖，感受当地生态保护成效。",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSmt4SGw1T05lM2pWWXluR3lRbkpvdm01RHRpak0xU2xHdDUyNVRhYnZEUHpzNXRrZ2ppS1B3S0JtRmo2X0laUnlpV2w3dUhuY0hpRjdvb2JiSXcyQlBPbDBSX0tLcEJ6OWN4cW1fZElrR1plMXY1LWFjQnVEZ3BkVHNaNA?oc=5",
           "track": "B"
         }
@@ -3124,8 +3150,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "c4d6490711d7e",
-          "headline": "中亚媒体探访新疆额敏天鹅湖，称感受生态保护成效",
-          "fact": "中新网报道，中亚媒体走进新疆额敏天鹅湖，实地感受当地生态保护成效。",
+          "headline": "中亚媒体走进新疆额敏天鹅湖，了解生态保护成效",
+          "fact": "中新网新疆报道，中亚媒体记者走进新疆额敏天鹅湖，感受当地生态保护成效。",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSmt4SGw1T05lM2pWWXluR3lRbkpvdm01RHRpak0xU2xHdDUyNVRhYnZEUHpzNXRrZ2ppS1B3S0JtRmo2X0laUnlpV2w3dUhuY0hpRjdvb2JiSXcyQlBPbDBSX0tLcEJ6OWN4cW1fZElrR1plMXY1LWFjQnVEZ3BkVHNaNA?oc=5",
           "track": "B"
         }
@@ -3165,8 +3191,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "c707051974842",
-          "headline": "2026年终盘点：汽车业央国企整合提速，头部抱团尾部出清",
-          "fact": "东方财富、新浪财经的年终盘点称，汽车行业深度洗牌：央国企整合提速，头部企业抱团与尾部出清并行。",
+          "headline": "2026 汽车业年终盘点：央国企整合提速，头部抱团尾部出清",
+          "fact": "东方财富与新浪财经的年终盘点称，汽车行业深度洗牌，央国企整合提速，头部抱团与尾部出清并行。",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEVXlVa01VZDlmMWdzVTdKNVc3cmJrZHUwUXZYOEczYUJZMzluamZ1RnozSFJEV3R1Y2RmTjZJVF9LcWNpRDNIb21YM1ltUlIxVS1pdnlwNjdOTkUzNUg0SzJ1SnROdw?oc=5",
           "track": "B"
         }
@@ -3182,8 +3208,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "c707051974842",
-          "headline": "2026年终盘点：汽车业央国企整合提速，头部抱团尾部出清",
-          "fact": "东方财富、新浪财经的年终盘点称，汽车行业深度洗牌：央国企整合提速，头部企业抱团与尾部出清并行。",
+          "headline": "2026 汽车业年终盘点：央国企整合提速，头部抱团尾部出清",
+          "fact": "东方财富与新浪财经的年终盘点称，汽车行业深度洗牌，央国企整合提速，头部抱团与尾部出清并行。",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEVXlVa01VZDlmMWdzVTdKNVc3cmJrZHUwUXZYOEczYUJZMzluamZ1RnozSFJEV3R1Y2RmTjZJVF9LcWNpRDNIb21YM1ltUlIxVS1pdnlwNjdOTkUzNUg0SzJ1SnROdw?oc=5",
           "track": "B"
         }
@@ -3194,34 +3220,16 @@
       "aliases": [],
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "mention_count": 1,
-      "history": [
-        {
-          "date": "2026-12-28",
-          "signal_id": "c7a82ae073f9c",
-          "headline": "大众中国开始向越南出口在华研发新能源车型",
-          "fact": "财新报道，大众中国对越南出口在中国研发的新能源车型，同时指出传统「全球车」模式正面临挑战。",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93U2FITWJDS1Q1bS0wMWdsSENHeV9McnhqUmFOWV9aQWRuQjR6MFFDNVVhVmRMb2xaZzdWVFhtQWlyTnhlbWZUNTlJZV9jYXdDa3FfX3lxRnBmaUg1emNNY19PQ2M?oc=5",
-          "track": "B"
-        }
-      ]
+      "mention_count": 0,
+      "history": []
     },
     "财新": {
       "name": "财新",
       "aliases": [],
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "mention_count": 1,
-      "history": [
-        {
-          "date": "2026-12-28",
-          "signal_id": "c7a82ae073f9c",
-          "headline": "大众中国开始向越南出口在华研发新能源车型",
-          "fact": "财新报道，大众中国对越南出口在中国研发的新能源车型，同时指出传统「全球车」模式正面临挑战。",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93U2FITWJDS1Q1bS0wMWdsSENHeV9McnhqUmFOWV9aQWRuQjR6MFFDNVVhVmRMb2xaZzdWVFhtQWlyTnhlbWZUNTlJZV9jYXdDa3FfX3lxRnBmaUg1emNNY19PQ2M?oc=5",
-          "track": "B"
-        }
-      ]
+      "mention_count": 0,
+      "history": []
     },
     "Michael Dunne": {
       "name": "Michael Dunne",
@@ -3233,8 +3241,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "c13d97235e446",
-          "headline": "The Verge：中国电动车已成美国汽车的生存性威胁",
-          "fact": "The Verge 文章借长期跟踪汽车业的 Michael Dunne 的视角，讨论中国电动车如何成为美国汽车产业的「生存性威胁」。",
+          "headline": "The Verge：中国电动车如何成为美国的「生存级威胁」",
+          "fact": "The Verge 对话长期追踪全球汽车业的 Michael Dunne，讨论中国电动汽车如何演变为美国的生存级威胁。",
           "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
           "track": "A"
         }
@@ -3266,8 +3274,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "c5a36439b6361",
-          "headline": "Hacker News 热议旧文《写作引导思考》",
-          "fact": "Hacker News 热门帖文引用《历史学观点》2010 年文章《写作引导思考》，获 136 分、22 条评论。",
+          "headline": "HN 热帖：写作会带来思考",
+          "fact": "Hacker News 帖文《Writing Leads to Thinking》获 157 分、29 条评论，链接指向历史学界 Perspectives 的一篇文章。",
           "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
           "track": "B"
         }
@@ -3283,8 +3291,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "c884f4d2c75d9",
-          "headline": "境内发现针对 Windows AI 开发环境的挖矿木马病毒",
-          "fact": "多家中文媒体报道，我国境内发现针对人工智能开发环境的新型木马病毒，可窃取算力进行恶意「挖矿」，目标指向 Windows AI 开发者。",
+          "headline": "我国发现针对 Windows AI 开发环境的木马，偷算力挖矿",
+          "fact": "驱动之家与澎湃新闻报道，我国境内发现新型木马病毒，专门针对 Windows 上的人工智能开发者，窃取算力进行恶意「挖矿」。",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WVksxOXhJY25MNE5FTWQ4UDB2eUE2dE5ud3MyZTUwS1dFV25KUjZPMHF2M19EbFZHUjMzQXpCTG1xV0ZMeWZSQTFtV2NVWW1iby1abU8yRGI?oc=5",
           "track": "B"
         }
@@ -3300,8 +3308,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "ca7c38f97b195",
-          "headline": "Ling-3.3-flash 拿下开源 Flash 模型最高分 41 分",
-          "fact": "爱范儿文章称，Ling-3.3-flash 拿下开源 Flash 模型最高分 41 分，主打用「中杯」的花费完成「超大杯」的任务。",
+          "headline": "Ling-3.3-flash 拿下开源 flash 模型最高分 41 分",
+          "fact": "爱范儿文章称，Ling-3.3-flash 拿下开源 flash 模型最高分 41 分，主打「中杯」的钱干「超大杯」的活。",
           "url": "https://www.ifanr.com/1704735?utm_source=rss&utm_medium=rss&utm_campaign",
           "track": "A"
         }
@@ -3312,17 +3320,8 @@
       "aliases": [],
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "mention_count": 1,
-      "history": [
-        {
-          "date": "2026-12-28",
-          "signal_id": "ce60bec89d0b7",
-          "headline": "筷子科技为 AI 视频模型开设「人才市场」",
-          "fact": "爱范儿报道称，当 AI 视频模型卷起排行榜时，筷子科技转而搭建「人才市场」，让 AI 视频模型按需上岗。",
-          "url": "https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign",
-          "track": "A"
-        }
-      ]
+      "mention_count": 0,
+      "history": []
     },
     "神话之鸟": {
       "name": "神话之鸟",
@@ -3334,8 +3333,8 @@
         {
           "date": "2026-12-28",
           "signal_id": "ce1915f5083dc",
-          "headline": "曾消失 63 年的「神话之鸟」现身广东",
-          "fact": "21财经报道，曾「消失」63 年的「神话之鸟」来到广东「打卡」，被观测到。",
+          "headline": "曾「消失」63 年的「神话之鸟」现身广东",
+          "fact": "21 财经报道，曾「消失」63 年的「神话之鸟」来到广东「打卡」。",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNei1LUDAtSS1jTlRtMThqZHNnQzdES1VqS0JQeno1dG54NDJKR1JYN2dCQi04bFN4VWVxLVBBWThBeTB0a0lMbHJRVTJ6UTJtV3dJNUFkeVdpSWZTUG1xanFwQUtmRFB1X0kySXJmcV9XZW11MXNjTEt2QlpHbm1IMm0tTm92OVctVDE5Vg?oc=5",
           "track": "B"
         }
@@ -3346,17 +3345,8 @@
       "aliases": [],
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "mention_count": 1,
-      "history": [
-        {
-          "date": "2026-12-28",
-          "signal_id": "ce1915f5083dc",
-          "headline": "曾消失 63 年的「神话之鸟」现身广东",
-          "fact": "21财经报道，曾「消失」63 年的「神话之鸟」来到广东「打卡」，被观测到。",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNei1LUDAtSS1jTlRtMThqZHNnQzdES1VqS0JQeno1dG54NDJKR1JYN2dCQi04bFN4VWVxLVBBWThBeTB0a0lMbHJRVTJ6UTJtV3dJNUFkeVdpSWZTUG1xanFwQUtmRFB1X0kySXJmcV9XZW11MXNjTEt2QlpHbm1IMm0tTm92OVctVDE5Vg?oc=5",
-          "track": "B"
-        }
-      ]
+      "mention_count": 0,
+      "history": []
     },
     "广东": {
       "name": "广东",
@@ -3368,13 +3358,98 @@
         {
           "date": "2026-12-28",
           "signal_id": "ce1915f5083dc",
-          "headline": "曾消失 63 年的「神话之鸟」现身广东",
-          "fact": "21财经报道，曾「消失」63 年的「神话之鸟」来到广东「打卡」，被观测到。",
+          "headline": "曾「消失」63 年的「神话之鸟」现身广东",
+          "fact": "21 财经报道，曾「消失」63 年的「神话之鸟」来到广东「打卡」。",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNei1LUDAtSS1jTlRtMThqZHNnQzdES1VqS0JQeno1dG54NDJKR1JYN2dCQi04bFN4VWVxLVBBWThBeTB0a0lMbHJRVTJ6UTJtV3dJNUFkeVdpSWZTUG1xanFwQUtmRFB1X0kySXJmcV9XZW11MXNjTEt2QlpHbm1IMm0tTm92OVctVDE5Vg?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "挖矿木马": {
+      "name": "挖矿木马",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c884f4d2c75d9",
+          "headline": "我国发现针对 Windows AI 开发环境的木马，偷算力挖矿",
+          "fact": "驱动之家与澎湃新闻报道，我国境内发现新型木马病毒，专门针对 Windows 上的人工智能开发者，窃取算力进行恶意「挖矿」。",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WVksxOXhJY25MNE5FTWQ4UDB2eUE2dE5ud3MyZTUwS1dFV25KUjZPMHF2M19EbFZHUjMzQXpCTG1xV0ZMeWZSQTFtV2NVWW1iby1abU8yRGI?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "人工智能开发环境": {
+      "name": "人工智能开发环境",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c884f4d2c75d9",
+          "headline": "我国发现针对 Windows AI 开发环境的木马，偷算力挖矿",
+          "fact": "驱动之家与澎湃新闻报道，我国境内发现新型木马病毒，专门针对 Windows 上的人工智能开发者，窃取算力进行恶意「挖矿」。",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WVksxOXhJY25MNE5FTWQ4UDB2eUE2dE5ud3MyZTUwS1dFV25KUjZPMHF2M19EbFZHUjMzQXpCTG1xV0ZMeWZSQTFtV2NVWW1iby1abU8yRGI?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "南极洲": {
+      "name": "南极洲",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c88ef60b6de61",
+          "headline": "1984 年 12 月 27 日：科学家在南极发现火星陨石 ALH 84001",
+          "fact": "Space.com 回顾称，1984 年 12 月 27 日，著名的火星陨石 Allan Hills 84001 在南极洲被发现。",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
+          "track": "C"
+        }
+      ]
+    },
+    "Yoto": {
+      "name": "Yoto",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c7c3859b2ebca",
+          "headline": "The Verge：新款 Yoto Mini 成了孩子唯一的心头好",
+          "fact": "The Verge 上手体验称，最新一代 Yoto Mini 儿童音乐播放器成了作者近三岁儿子最喜欢的设备。",
+          "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+          "track": "A"
+        }
+      ]
+    },
+    "21财经": {
+      "name": "21财经",
+      "aliases": [],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "ce1915f5083dc",
+          "headline": "曾「消失」63 年的「神话之鸟」现身广东",
+          "fact": "21 财经报道，曾「消失」63 年的「神话之鸟」来到广东「打卡」。",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNei1LUDAtSS1jTlRtMThqZHNnQzdES1VqS0JQeno1dG54NDJKR1JYN2dCQi04bFN4VWVxLVBBWThBeTB0a0lMbHJRVTJ6UTJtV3dJNUFkeVdpSWZTUG1xanFwQUtmRFB1X0kySXJmcV9XZW11MXNjTEt2QlpHbm1IMm0tTm92OVctVDE5Vg?oc=5",
           "track": "B"
         }
       ]
     }
   },
-  "updated_at": "2026-12-28T14:23:06+08:00"
+  "updated_at": "2026-12-28T14:35:41+08:00"
 }

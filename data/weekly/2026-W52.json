@@ -2,7 +2,7 @@
   "week": "2026-W52",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-28T14:23:08+08:00",
+  "generated_at": "2026-12-28T14:35:43+08:00",
   "signal_count": 45,
   "days_covered": [
     "2026-12-25",
@@ -174,7 +174,7 @@
   ],
   "new_domain_note": "候选域名来自本周报道簇链接中尚未配置为数据源的域名。人工确认后，在 config/feeds.yaml 的 feeds 列表末尾追加对应 RSS 即可；系统不会自动添加任何源。",
   "radar": {
-    "updated_at": "2026-12-28T14:23:06+08:00",
+    "updated_at": "2026-12-28T14:35:41+08:00",
     "focus_areas": [
       "AI 安全与对齐",
       "云计算",
@@ -219,15 +219,6 @@
         "latest_date": "2026-12-27"
       },
       {
-        "name": "教育与学习",
-        "count": 1,
-        "first_seen": "2026-12-28",
-        "last_seen": "2026-12-28",
-        "latest_headline": "Hacker News 热议旧文《写作引导思考》",
-        "latest_url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-        "latest_date": "2026-12-28"
-      },
-      {
         "name": "生态监测",
         "count": 1,
         "first_seen": "2026-12-26",
@@ -235,15 +226,6 @@
         "latest_headline": "微型追踪器让昆虫的行踪第一次被「看见」",
         "latest_url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
         "latest_date": "2026-12-26"
-      },
-      {
-        "name": "生物多样性",
-        "count": 1,
-        "first_seen": "2026-12-28",
-        "last_seen": "2026-12-28",
-        "latest_headline": "曾消失 63 年的「神话之鸟」现身广东",
-        "latest_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNei1LUDAtSS1jTlRtMThqZHNnQzdES1VqS0JQeno1dG54NDJKR1JYN2dCQi04bFN4VWVxLVBBWThBeTB0a0lMbHJRVTJ6UTJtV3dJNUFkeVdpSWZTUG1xanFwQUtmRFB1X0kySXJmcV9XZW11MXNjTEt2QlpHbm1IMm0tTm92OVctVDE5Vg?oc=5",
-        "latest_date": "2026-12-28"
       },
       {
         "name": "社交平台",
@@ -264,12 +246,12 @@
         "latest_date": "2026-12-27"
       },
       {
-        "name": "认知科学",
+        "name": "行星科学",
         "count": 1,
         "first_seen": "2026-12-28",
         "last_seen": "2026-12-28",
-        "latest_headline": "Hacker News 热议旧文《写作引导思考》",
-        "latest_url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+        "latest_headline": "1984 年 12 月 27 日：科学家在南极发现火星陨石 ALH 84001",
+        "latest_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
         "latest_date": "2026-12-28"
       }
     ],
@@ -332,12 +314,12 @@
       },
       {
         "name": "汽车产业",
-        "count": 6,
+        "count": 3,
         "first_seen": "2026-12-26",
-        "last_seen": "2026-12-28",
-        "latest_headline": "大众中国开始向越南出口在华研发新能源车型",
-        "latest_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93U2FITWJDS1Q1bS0wMWdsSENHeV9McnhqUmFOWV9aQWRuQjR6MFFDNVVhVmRMb2xaZzdWVFhtQWlyTnhlbWZUNTlJZV9jYXdDa3FfX3lxRnBmaUg1emNNY19PQ2M?oc=5",
-        "latest_date": "2026-12-28",
+        "last_seen": "2026-12-27",
+        "latest_headline": "欧洲造出世界级电动车，美国买家或为关税买单",
+        "latest_url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+        "latest_date": "2026-12-27",
         "activated_at": "2026-12-26",
         "expires_at": "2027-01-09",
         "auto_feeds": [
@@ -349,7 +331,7 @@
         "count": 3,
         "first_seen": "2026-12-26",
         "last_seen": "2026-12-28",
-        "latest_headline": "曾消失 63 年的「神话之鸟」现身广东",
+        "latest_headline": "曾「消失」63 年的「神话之鸟」现身广东",
         "latest_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNei1LUDAtSS1jTlRtMThqZHNnQzdES1VqS0JQeno1dG54NDJKR1JYN2dCQi04bFN4VWVxLVBBWThBeTB0a0lMbHJRVTJ6UTJtV3dJNUFkeVdpSWZTUG1xanFwQUtmRFB1X0kySXJmcV9XZW11MXNjTEt2QlpHbm1IMm0tTm92OVctVDE5Vg?oc=5",
         "latest_date": "2026-12-28",
         "activated_at": "2026-12-26",

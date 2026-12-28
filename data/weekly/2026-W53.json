@@ -2,7 +2,7 @@
   "week": "2026-W53",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-28T14:23:08+08:00",
+  "generated_at": "2026-12-28T14:35:43+08:00",
   "signal_count": 15,
   "days_covered": [
     "2026-12-28"
@@ -13,15 +13,15 @@
     "C": 2
   },
   "wildcard_count": 1,
-  "summary": "本周（2026-12-28 至 2027-01-03）共收录 15 条信号，覆盖 1 天：宏观共识 6 条、早期信号 7 条、奇点探索 2 条；共涉及 43 个实体。 发现 2 个待审批的新源候选域名。",
+  "summary": "本周（2026-12-28 至 2027-01-03）共收录 15 条信号，覆盖 1 天：宏观共识 6 条、早期信号 7 条、奇点探索 2 条；共涉及 46 个实体。 发现 2 个待审批的新源候选域名。",
   "highlights": [
     {
       "id": "c5837efec41d7",
       "date": "2026-12-28",
       "track": "B",
       "track_name": "早期信号",
-      "headline": "Anthropic 工程师被指在 Claude Desktop 中埋入木马",
-      "fact": "Hacker News 出现「Anthropic 工程师确认在 Claude Desktop 中植入木马」的帖文，获 780 分、215 条评论。",
+      "headline": "Anthropic 工程师被指在 Claude Desktop 中植入木马",
+      "fact": "Hacker News 帖文称一名 Anthropic 工程师确认在 Claude Desktop 中植入木马，该帖获 836 分、230 条评论。",
       "url": "https://twitter.com/addyosmani/status/2137276318526148657",
       "source": {
         "id": "hacker_news",
@@ -35,8 +35,8 @@
       "date": "2026-12-28",
       "track": "C",
       "track_name": "奇点探索",
-      "headline": "Space.com 回顾：1984 年的今天发现火星陨石 ALH84001",
-      "fact": "Space.com 回顾：1984 年 12 月 27 日，科学家在南极发现著名火星陨石 Allan Hills 84001，并解释它至今为何重要。",
+      "headline": "1984 年 12 月 27 日：科学家在南极发现火星陨石 ALH 84001",
+      "fact": "Space.com 回顾称，1984 年 12 月 27 日，著名的火星陨石 Allan Hills 84001 在南极洲被发现。",
       "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
       "source": {
         "id": "space_com",
@@ -50,8 +50,8 @@
       "date": "2026-12-28",
       "track": "C",
       "track_name": "奇点探索",
-      "headline": "Space.com 选出 2026 年 6 张读者投稿天文摄影佳作",
-      "fact": "Space.com 选出 2026 年 6 张读者与投稿者拍摄的天文摄影佳作，画面包括格陵兰上空的日全食与客机上空舞动的极光。",
+      "headline": "Space.com 选出 2026 年读者六张最佳天文摄影",
+      "fact": "Space.com 精选 2026 年由读者与供稿者分享的六张天文摄影，涵盖格陵兰上空的日全食等画面。",
       "url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
       "source": {
         "id": "space_com",
@@ -65,8 +65,8 @@
       "date": "2026-12-28",
       "track": "A",
       "track_name": "宏观共识",
-      "headline": "特朗普阵营警告共和党：芯片出口法案可能让台海攻击不可避免",
-      "fact": "据报道，代表特朗普发出的信息警告国会共和党人：新的芯片出口管制法案会使对台攻击「不可避免」，甚至可能引发第三次世界大战。",
+      "headline": "特朗普警告共和党人：芯片出口法案或让对台动武「不可避免」",
+      "fact": "TechCrunch 报道，代表特朗普发出的信息警告国会共和党人，新芯片出口管制可能「字面上导致第三次世界大战」，并称法案会让对台攻击「不可避免」。",
       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
       "source": {
         "id": "techcrunch_ai",
@@ -76,17 +76,17 @@
       "wildcard": false
     },
     {
-      "id": "c8e170930ce66",
+      "id": "c884f4d2c75d9",
       "date": "2026-12-28",
-      "track": "A",
-      "track_name": "宏观共识",
-      "headline": "谷歌为 Gemini 加护栏，防止其削弱密码学",
-      "fact": "谷歌表示正在为 Gemini 增加防护措施，防止该模型被用于削弱密码学安全；报道同时指出，企业以安全之名限制模型能力并不容易。",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "track": "B",
+      "track_name": "早期信号",
+      "headline": "我国发现针对 Windows AI 开发环境的木马，偷算力挖矿",
+      "fact": "驱动之家与澎湃新闻报道，我国境内发现新型木马病毒，专门针对 Windows 上的人工智能开发者，窃取算力进行恶意「挖矿」。",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WVksxOXhJY25MNE5FTWQ4UDB2eUE2dE5ud3MyZTUwS1dFV25KUjZPMHF2M19EbFZHUjMzQXpCTG1xV0ZMeWZSQTFtV2NVWW1iby1abU8yRGI?oc=5",
       "source": {
-        "id": "techcrunch_ai",
-        "name": "TechCrunch AI",
-        "lang": "en"
+        "id": "auto_gn_a41622",
+        "name": "探索·软件开发·Google News",
+        "lang": "zh"
       },
       "wildcard": false
     }
@@ -101,11 +101,15 @@
       "count": 2
     },
     {
-      "name": "Claude Desktop",
-      "count": 1
+      "name": "中国电动汽车",
+      "count": 2
     },
     {
       "name": "Anthropic",
+      "count": 1
+    },
+    {
+      "name": "Claude Desktop",
       "count": 1
     },
     {
@@ -125,11 +129,7 @@
       "count": 1
     },
     {
-      "name": "Gemini",
-      "count": 1
-    },
-    {
-      "name": "谷歌",
+      "name": "台湾",
       "count": 1
     }
   ],
@@ -151,7 +151,7 @@
   ],
   "new_domain_note": "候选域名来自本周报道簇链接中尚未配置为数据源的域名。人工确认后，在 config/feeds.yaml 的 feeds 列表末尾追加对应 RSS 即可；系统不会自动添加任何源。",
   "radar": {
-    "updated_at": "2026-12-28T14:23:06+08:00",
+    "updated_at": "2026-12-28T14:35:41+08:00",
     "focus_areas": [
       "AI 安全与对齐",
       "云计算",
@@ -196,15 +196,6 @@
         "latest_date": "2026-12-27"
       },
       {
-        "name": "教育与学习",
-        "count": 1,
-        "first_seen": "2026-12-28",
-        "last_seen": "2026-12-28",
-        "latest_headline": "Hacker News 热议旧文《写作引导思考》",
-        "latest_url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-        "latest_date": "2026-12-28"
-      },
-      {
         "name": "生态监测",
         "count": 1,
         "first_seen": "2026-12-26",
@@ -212,15 +203,6 @@
         "latest_headline": "微型追踪器让昆虫的行踪第一次被「看见」",
         "latest_url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
         "latest_date": "2026-12-26"
-      },
-      {
-        "name": "生物多样性",
-        "count": 1,
-        "first_seen": "2026-12-28",
-        "last_seen": "2026-12-28",
-        "latest_headline": "曾消失 63 年的「神话之鸟」现身广东",
-        "latest_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNei1LUDAtSS1jTlRtMThqZHNnQzdES1VqS0JQeno1dG54NDJKR1JYN2dCQi04bFN4VWVxLVBBWThBeTB0a0lMbHJRVTJ6UTJtV3dJNUFkeVdpSWZTUG1xanFwQUtmRFB1X0kySXJmcV9XZW11MXNjTEt2QlpHbm1IMm0tTm92OVctVDE5Vg?oc=5",
-        "latest_date": "2026-12-28"
       },
       {
         "name": "社交平台",
@@ -241,12 +223,12 @@
         "latest_date": "2026-12-27"
       },
       {
-        "name": "认知科学",
+        "name": "行星科学",
         "count": 1,
         "first_seen": "2026-12-28",
         "last_seen": "2026-12-28",
-        "latest_headline": "Hacker News 热议旧文《写作引导思考》",
-        "latest_url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+        "latest_headline": "1984 年 12 月 27 日：科学家在南极发现火星陨石 ALH 84001",
+        "latest_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
         "latest_date": "2026-12-28"
       }
     ],
@@ -309,12 +291,12 @@
       },
       {
         "name": "汽车产业",
-        "count": 6,
+        "count": 3,
         "first_seen": "2026-12-26",
-        "last_seen": "2026-12-28",
-        "latest_headline": "大众中国开始向越南出口在华研发新能源车型",
-        "latest_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93U2FITWJDS1Q1bS0wMWdsSENHeV9McnhqUmFOWV9aQWRuQjR6MFFDNVVhVmRMb2xaZzdWVFhtQWlyTnhlbWZUNTlJZV9jYXdDa3FfX3lxRnBmaUg1emNNY19PQ2M?oc=5",
-        "latest_date": "2026-12-28",
+        "last_seen": "2026-12-27",
+        "latest_headline": "欧洲造出世界级电动车，美国买家或为关税买单",
+        "latest_url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+        "latest_date": "2026-12-27",
         "activated_at": "2026-12-26",
         "expires_at": "2027-01-09",
         "auto_feeds": [
@@ -326,7 +308,7 @@
         "count": 3,
         "first_seen": "2026-12-26",
         "last_seen": "2026-12-28",
-        "latest_headline": "曾消失 63 年的「神话之鸟」现身广东",
+        "latest_headline": "曾「消失」63 年的「神话之鸟」现身广东",
         "latest_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNei1LUDAtSS1jTlRtMThqZHNnQzdES1VqS0JQeno1dG54NDJKR1JYN2dCQi04bFN4VWVxLVBBWThBeTB0a0lMbHJRVTJ6UTJtV3dJNUFkeVdpSWZTUG1xanFwQUtmRFB1X0kySXJmcV9XZW11MXNjTEt2QlpHbm1IMm0tTm92OVctVDE5Vg?oc=5",
         "latest_date": "2026-12-28",
         "activated_at": "2026-12-26",
