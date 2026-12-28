@@ -5,7 +5,6 @@
 **每天北京时间 9 点，自动把全球前沿科技动态编译成一张手机可读的「情报台」：三轨抓取 → 事件聚类 → 实体账本 → LLM 摘要 → 原文精读 → 微信日报 → GitHub Pages。**
 
 [![Daily Tech Brief](https://github.com/waowaowa/Frontiers-of-Technology/actions/workflows/daily_brief.yml/badge.svg)](https://github.com/waowaowa/Frontiers-of-Technology/actions/workflows/daily_brief.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](https://www.python.org/)
 [![No Server](https://img.shields.io/badge/backend-GitHub%20Actions%20%2B%20Pages-black.svg)](https://github.com/waowaowa/Frontiers-of-Technology/actions)
 
@@ -16,7 +15,7 @@
 ![HORIZON INTEL 首页](docs/screenshots/hero.jpg)
 
 > 个人可维护、零服务器、低维护成本的全球前沿科技与跨界情报自动化系统。
-> 开源协议 MIT：你可以直接 Fork / Use this template，把它部署成你自己的每日情报台并推送到你的微信。
+> 你可以直接 Fork / Use this template，把它部署成你自己的每日情报台并推送到你的微信。
 
 ---
 
@@ -49,32 +48,6 @@
 | <img src="docs/screenshots/mobile.jpg" width="280" /> | <img src="docs/screenshots/mobile-drawer.jpg" width="280" /> |
 
 ---
-
-## 🧭 架构一眼看懂
-
-```mermaid
-flowchart LR
-    subgraph Sources["三轨数据源 (RSS / Atom / HN API)"]
-        A["A 宏观共识 7 源"]
-        B["B 早期信号 5 源"]
-        C["C 奇点探索 6 源"]
-        AUTO["探索雷达自动源 config/auto_feeds.yaml"]
-    end
-
-    Sources --> FETCH["fetch.py 抓取\n单源隔离·重试·curl 兜底"]
-    FETCH --> FILTER["时间窗 24h → 打分 → 三轨配额筛选"]
-    FILTER --> CLUSTER["cluster.py 确定性聚类\n+ llm.group_events 跨语言合并"]
-    CLUSTER --> ENT["entities.py 实体账本\n30 天线索检索"]
-    ENT --> LLM["llm.py DeepSeek 主 / Gemini 备\nJSON Schema 校验·重试·降级"]
-    LLM --> DEEP["deepread.py 站内精读\n海外节点抓原文 → 中文编译"]
-    DEEP --> DATA["data/\n每日 JSONL · entities · radar · weekly · health"]
-    DATA --> SITE["site.py → dist/\nHORIZON INTEL 静态站 (GitHub Pages)"]
-    DATA --> PUSH["push.py → Server酱 / PushPlus\n完整日报 + 深链"]
-    DATA --> RADAR["radar.py 探索雷达\n新领域 → 生成下一轮探索源"]
-    RADAR -.-> AUTO
-    DATA --> WEEKLY["weekly.py 周报 + 雷达快照 + 新源候选"]
-    WEEKLY --> SITE
-```
 
 ---
 
@@ -141,7 +114,7 @@ python scripts/setup.py
 6. `git push` 并触发第一次 `daily_brief.yml`（`force=true`）——完成后你的微信会收到第一份日报，站点部署到：
    `https://<你的用户名>.github.io/<仓库名>/`
 
-常用参数：`--repo owner/repo` 指定仓库、`--skip-push` 只配 Secrets 不推送、`--no-run` 不触发首次运行。
+常用参数：`--repo owner/repo` 指定仓库、`--skip-push` 只配 Secrets 不推送、`--no-run` 不触发首次运行、`--non-interactive` 不提问直接使用 `.env`/环境变量里的值（适合自动化/复跑）。
 
 > **不想用脚本 / 想了解每一步细节？** 看 [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) 的手动部署章节（Secrets 清单、Pages 设置、cron 与幂等守卫、排障）。
 
@@ -260,7 +233,7 @@ settings:
 ## 📚 文档
 
 - [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) — 部署手册（脚本 / 手动、Secrets、Pages、微信推送、cron 与幂等守卫、排障）
-- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — 流水线、模块职责、数据 Schema、扩展指南
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — 流水线、模块职责、数据 Schema、扩展指南（面向开发者与二次开发，普通使用者可忽略）
 - [CONTRIBUTING.md](CONTRIBUTING.md) — 参与贡献
 - [SECURITY.md](SECURITY.md) — 安全策略
 
@@ -281,7 +254,3 @@ settings:
 - 本项目仅抓取公开 RSS / API / 公开网页的标题、摘要与链接，并生成摘要与编译稿供个人学习研究；**原始内容版权归原发布方所有**。请遵守目标站点条款与当地法律法规。
 - LLM 输出可能存在错误或偏差；没有抓取池内反方链接时，风险判断会被强制标注 `[模型推断，未验证]`，请以原始报道为准。
 - 请在合规前提下配置自己的 API Key 与推送渠道；不要将本项目用于绕过任何网站访问限制或大规模抓取。
-
-## 📄 License
-
-[MIT](LICENSE) © 2026 waowaowa
