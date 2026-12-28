@@ -1,10 +1,30 @@
 name: Daily Tech Brief
 
-# 每天北京时间 09:00（UTC 01:00）自动运行；也支持在 Actions 页面手动触发。
+# 触发说明（全部免费，public 仓库 GitHub Actions 不按分钟计费）：
+#  1) schedule 不是整点单条，而是在 UTC 01:00–03:37（= 北京时间 09:00–11:37）每 15 分钟排一条：
+#     GitHub 的 cron 在整点/高负载时经常排队几小时；多条错峰 cron + 下面的「今日已生成则跳过」守卫，
+#     能保证只要任意一条在北京时间 09:00 之后被实际执行，当天日报就会完成；后续 tick 自动跳过，不会重复推送。
+#  2) workflow_dispatch：可在 Actions 页面手动触发；勾选 force 可强制重跑（即使今天已生成）。
 on:
   schedule:
-    - cron: "0 1 * * *"
-  workflow_dispatch: {}
+    - cron: "7 1 * * *"
+    - cron: "22 1 * * *"
+    - cron: "37 1 * * *"
+    - cron: "52 1 * * *"
+    - cron: "7 2 * * *"
+    - cron: "22 2 * * *"
+    - cron: "37 2 * * *"
+    - cron: "52 2 * * *"
+    - cron: "7 3 * * *"
+    - cron: "22 3 * * *"
+    - cron: "37 3 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "强制重跑（即使今天已有数据）"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write   # 回写 data/ 数据提交
@@ -27,16 +47,39 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Check if today's brief already generated（幂等守卫）
+        id: guard
+        shell: bash
+        run: |
+          set -euo pipefail
+          today=$(TZ=Asia/Shanghai date +%F)
+          force="${{ github.event_name == 'workflow_dispatch' && inputs.force }}"
+          if [ "${force}" = "true" ]; then
+            echo "手动强制重跑（force=true），跳过今日已生成检查"
+            echo "skip=false" >> "${GITHUB_OUTPUT}"
+            exit 0
+          fi
+          if [ -f "data/${today}.jsonl" ]; then
+            echo "今日（${today}）日报已生成，跳过本次调度（避免重复推送与重复部署）"
+            echo "skip=true" >> "${GITHUB_OUTPUT}"
+          else
+            echo "今日（${today}）日报尚未生成，开始运行"
+            echo "skip=false" >> "${GITHUB_OUTPUT}"
+          fi
+
       - name: Set up Python 3.12
+        if: steps.guard.outputs.skip != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
 
       - name: Install dependencies
+        if: steps.guard.outputs.skip != 'true'
         run: pip install -r requirements.txt
 
       - name: Run daily pipeline (with retry)
+        if: steps.guard.outputs.skip != 'true'
         shell: bash
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
@@ -72,6 +115,7 @@ jobs:
           done
 
       - name: Commit data changes
+        if: steps.guard.outputs.skip != 'true'
         shell: bash
         run: |
           set -euo pipefail
@@ -88,13 +132,16 @@ jobs:
           git push origin "HEAD:${GITHUB_REF_NAME}"
 
       - name: Configure GitHub Pages
+        if: steps.guard.outputs.skip != 'true'
         uses: actions/configure-pages@v5
 
       - name: Upload Pages artifact
+        if: steps.guard.outputs.skip != 'true'
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
 
       - name: Deploy to GitHub Pages
         id: deployment
+        if: steps.guard.outputs.skip != 'true'
         uses: actions/deploy-pages@v4
