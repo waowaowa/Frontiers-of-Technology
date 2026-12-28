@@ -168,10 +168,31 @@ def detect_repo(explicit: str | None) -> str:
     return ask("请输入目标仓库（owner/repo，例：yourname/Frontiers-of-Technology）")
 
 
-def collect_settings(repo: str) -> dict[str, str]:
+def collect_settings(repo: str, non_interactive: bool = False) -> dict[str, str]:
     existing = load_existing_env()
     owner, _, name = repo.partition("/")
     default_site = existing.get("SITE_URL") or (f"https://{owner}.github.io/{name}/" if owner and name else "")
+
+    if non_interactive:
+        def preset(key: str) -> str:
+            return (os.environ.get(key) or existing.get(key) or "").strip()
+
+        deepseek_base = preset("DEEPSEEK_BASE_URL") or "https://api.deepseek.com"
+        if "api.deepseek.com" in deepseek_base.lower():
+            default_model = preset("DEEPSEEK_MODEL") or "deepseek-chat"
+        else:
+            default_model = preset("DEEPSEEK_MODEL") or "deepseek-v4-flash"
+        info("非交互模式：读取 .env / 环境变量中的现有值，缺省项自动补默认值（不会提问）。")
+        return {
+            "DEEPSEEK_API_KEY": preset("DEEPSEEK_API_KEY"),
+            "DEEPSEEK_BASE_URL": deepseek_base,
+            "DEEPSEEK_MODEL": default_model,
+            "GEMINI_API_KEY": preset("GEMINI_API_KEY"),
+            "GEMINI_MODEL": preset("GEMINI_MODEL") or "gemini-3.5-flash-lite",
+            "SERVERCHAN_SENDKEY": preset("SERVERCHAN_SENDKEY"),
+            "PUSHPLUS_TOKEN": preset("PUSHPLUS_TOKEN"),
+            "SITE_URL": preset("SITE_URL") or default_site,
+        }
 
     print()
     print(color("── LLM 配置 ─────────────────────────────────────────────", "1"))
@@ -302,6 +323,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--repo", help="目标仓库 owner/repo（默认自动识别当前仓库）")
     parser.add_argument("--skip-push", action="store_true", help="不执行 git push")
     parser.add_argument("--no-run", action="store_true", help="不触发第一次 workflow_dispatch")
+    parser.add_argument("--non-interactive", action="store_true", help="不提问：直接使用 .env / 环境变量里的现有值（适合自动化/复跑）")
     args = parser.parse_args(argv)
 
     print()
@@ -309,7 +331,7 @@ def main(argv: list[str] | None = None) -> int:
     print("本脚本只调用官方 `gh` CLI 与你交互的 Token；不会索要 GitHub 密码，也不会在屏幕上回显密钥。")
     check_environment()
     repo = detect_repo(args.repo)
-    values = collect_settings(repo)
+    values = collect_settings(repo, non_interactive=args.non_interactive)
 
     write_env(values)
     ok(f"本地 .env 已写入：{ENV_PATH}")
