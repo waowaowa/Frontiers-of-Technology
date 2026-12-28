@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-28T13:27:13+08:00",
+  "generated_at": "2026-12-28T13:53:19+08:00",
   "feeds": [
     {
       "id": "qbitai",
@@ -12,7 +12,7 @@
       "http_status": 200,
       "items_total": 10,
       "attempts": 1,
-      "duration_ms": 1516,
+      "duration_ms": 1385,
       "error": null
     },
     {
@@ -25,7 +25,7 @@
       "http_status": 200,
       "items_total": 20,
       "attempts": 1,
-      "duration_ms": 100,
+      "duration_ms": 63,
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "http_status": 200,
       "items_total": 10,
       "attempts": 1,
-      "duration_ms": 132,
+      "duration_ms": 84,
       "error": null
     },
     {
@@ -51,7 +51,7 @@
       "http_status": 200,
       "items_total": 20,
       "attempts": 1,
-      "duration_ms": 224,
+      "duration_ms": 105,
       "error": null
     },
     {
@@ -64,7 +64,7 @@
       "http_status": 200,
       "items_total": 50,
       "attempts": 1,
-      "duration_ms": 152,
+      "duration_ms": 76,
       "error": null
     },
     {
@@ -77,7 +77,7 @@
       "http_status": 200,
       "items_total": 20,
       "attempts": 1,
-      "duration_ms": 1726,
+      "duration_ms": 510,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "http_status": 200,
       "items_total": 10,
       "attempts": 1,
-      "duration_ms": 471,
+      "duration_ms": 557,
       "error": null
     },
     {
@@ -103,7 +103,7 @@
       "http_status": 200,
       "items_total": 20,
       "attempts": 1,
-      "duration_ms": 314,
+      "duration_ms": 276,
       "error": null
     },
     {
@@ -116,7 +116,7 @@
       "http_status": 200,
       "items_total": 12,
       "attempts": 1,
-      "duration_ms": 377,
+      "duration_ms": 281,
       "error": null
     },
     {
@@ -129,7 +129,7 @@
       "http_status": 200,
       "items_total": 15,
       "attempts": 1,
-      "duration_ms": 218,
+      "duration_ms": 98,
       "error": null
     },
     {
@@ -142,7 +142,7 @@
       "http_status": 200,
       "items_total": 50,
       "attempts": 1,
-      "duration_ms": 444,
+      "duration_ms": 287,
       "error": null
     },
     {
@@ -155,7 +155,7 @@
       "http_status": 200,
       "items_total": 50,
       "attempts": 1,
-      "duration_ms": 162,
+      "duration_ms": 182,
       "error": null
     },
     {
@@ -164,12 +164,12 @@
       "url": "https://export.arxiv.org/api/query?search_query=cat:cs.AI+OR+cat:cs.RO+OR+cat:cs.LG&sortBy=submittedDate&sortOrder=descending&max_results=15",
       "track": "C",
       "type": "rss",
-      "ok": false,
-      "http_status": 429,
-      "items_total": 0,
-      "attempts": 2,
-      "duration_ms": 17857,
-      "error": "ValueError: HTTP 429"
+      "ok": true,
+      "http_status": 200,
+      "items_total": 15,
+      "attempts": 1,
+      "duration_ms": 687,
+      "error": null
     },
     {
       "id": "nature",
@@ -181,7 +181,7 @@
       "http_status": 503,
       "items_total": 0,
       "attempts": 2,
-      "duration_ms": 2136,
+      "duration_ms": 2089,
       "error": "ValueError: HTTP 503"
     },
     {
@@ -194,7 +194,7 @@
       "http_status": 200,
       "items_total": 10,
       "attempts": 1,
-      "duration_ms": 184,
+      "duration_ms": 112,
       "error": null
     },
     {
@@ -207,7 +207,7 @@
       "http_status": 200,
       "items_total": 10,
       "attempts": 1,
-      "duration_ms": 187,
+      "duration_ms": 80,
       "error": null
     },
     {
@@ -220,7 +220,7 @@
       "http_status": 200,
       "items_total": 30,
       "attempts": 1,
-      "duration_ms": 370,
+      "duration_ms": 397,
       "error": null
     },
     {
@@ -233,7 +233,7 @@
       "http_status": 200,
       "items_total": 50,
       "attempts": 1,
-      "duration_ms": 813,
+      "duration_ms": 270,
       "error": null
     },
     {
@@ -246,7 +246,7 @@
       "http_status": 200,
       "items_total": 100,
       "attempts": 1,
-      "duration_ms": 598,
+      "duration_ms": 498,
       "error": null
     },
     {
@@ -259,7 +259,7 @@
       "http_status": 200,
       "items_total": 62,
       "attempts": 1,
-      "duration_ms": 588,
+      "duration_ms": 410,
       "error": null
     },
     {
@@ -272,7 +272,7 @@
       "http_status": 200,
       "items_total": 100,
       "attempts": 1,
-      "duration_ms": 620,
+      "duration_ms": 416,
       "error": null
     },
     {
@@ -283,9 +283,9 @@
       "type": "rss",
       "ok": true,
       "http_status": 200,
-      "items_total": 83,
+      "items_total": 84,
       "attempts": 1,
-      "duration_ms": 494,
+      "duration_ms": 406,
       "error": null
     },
     {
@@ -298,7 +298,7 @@
       "http_status": 200,
       "items_total": 100,
       "attempts": 1,
-      "duration_ms": 700,
+      "duration_ms": 573,
       "error": null
     },
     {
@@ -311,18 +311,18 @@
       "http_status": 200,
       "items_total": 100,
       "attempts": 1,
-      "duration_ms": 516,
+      "duration_ms": 463,
       "error": null
     }
   ],
-  "feeds_ok": 22,
+  "feeds_ok": 23,
   "feeds_total": 24,
-  "items_fetched": 932,
-  "items_after_window": 82,
-  "clusters": 82,
+  "items_fetched": 948,
+  "items_after_window": 84,
+  "clusters": 83,
   "items_selected": 15,
   "items_written": 15,
-  "entities_total": 205,
+  "entities_total": 216,
   "llm": {
     "provider": "deepseek",
     "model": "deepseek-v4-flash",
@@ -334,10 +334,10 @@
   "site_build": {
     "ok": true,
     "dist": "/home/runner/work/Frontiers-of-Technology/Frontiers-of-Technology/dist",
-    "generated_at": "2026-12-28T13:27:13+08:00",
+    "generated_at": "2026-12-28T13:53:19+08:00",
     "dates": 4,
     "latest": "2026-12-28",
-    "entities": 205,
+    "entities": 216,
     "weeks": 2,
     "alerts": [
       "Nature"
@@ -349,5 +349,5 @@
     "expired": [],
     "active": 6
   },
-  "deep_read_count": 3
+  "deep_read_count": 8
 }

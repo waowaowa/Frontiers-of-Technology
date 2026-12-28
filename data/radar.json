@@ -51,7 +51,7 @@
       "name": "AI 安全与对齐",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-28",
-      "count": 11,
+      "count": 10,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -104,19 +104,13 @@
         {
           "date": "2026-12-28",
           "signal_id": "c5837efec41d7",
-          "headline": "Anthropic 工程师被指在 Claude Desktop 中植入木马",
+          "headline": "Anthropic 工程师被指确认在 Claude Desktop 植入木马",
           "url": "https://twitter.com/addyosmani/status/2137276318526148657"
         },
         {
           "date": "2026-12-28",
-          "signal_id": "c5fa5715bf019",
-          "headline": "我国境内发现针对人工智能开发环境的木马病毒",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2YmVCZ2ZsUGZqU0kxMlJWMWlabjM2anl5ZTE4Zzg0elh0VlBCV2tVR1N6aTlzOWUwYXFkOHVXbEZ4WTA3aTFnVWw0UTczcXRqc1p5RkJtN3BWNE1MNWlyeA?oc=5"
-        },
-        {
-          "date": "2026-12-28",
           "signal_id": "c8e170930ce66",
-          "headline": "谷歌为 Gemini 加防护栏，防止其削弱密码学",
+          "headline": "谷歌为 Gemini 加装护栏，不让它削弱密码学",
           "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
         }
       ],
@@ -127,7 +121,7 @@
       "name": "大模型",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-28",
-      "count": 5,
+      "count": 6,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -149,6 +143,12 @@
         },
         {
           "date": "2026-12-28",
+          "signal_id": "c8e170930ce66",
+          "headline": "谷歌为 Gemini 加装护栏，不让它削弱密码学",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+        },
+        {
+          "date": "2026-12-28",
           "signal_id": "ca7c38f97b195",
           "headline": "Ling-3.3-flash 拿下开源 Flash 模型最高分 41 分",
           "url": "https://www.ifanr.com/1704735?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -156,7 +156,7 @@
         {
           "date": "2026-12-28",
           "signal_id": "ce60bec89d0b7",
-          "headline": "筷子科技把 AI 视频模型做成「人才市场」",
+          "headline": "筷子科技给 AI 视频模型开“人才市场”，按需上岗",
           "url": "https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign"
         }
       ],
@@ -182,8 +182,8 @@
     "智能体": {
       "name": "智能体",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-27",
-      "count": 3,
+      "last_seen": "2026-12-28",
+      "count": 4,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -202,6 +202,12 @@
           "signal_id": "ce8605b30aa64",
           "headline": "资深苹果开发者：AI 编码代理正改写软件开发，IDE 与游戏引擎或被重估",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGctak1BRUxiUE1NendoZWVxUGdmZkc1OE1JN05fZGIta1V0U05BTjZEZ2F1WXBfQXh6bGhyeGZ4clRrWWlQanktU2lSeURoQlRNaXBnalFBMXA5dWh2X1BLX1hmOG12Uk93SVVIbTNnZmQwb0JXcGJWQlk2ZWdUanREeW0wOFgwRjNkUFBUekxYZHZIWVpsT2VZMnh1TFl1SmlYR3dJR0pBZWVGdXpJY1hnWQ?oc=5"
+        },
+        {
+          "date": "2026-12-28",
+          "signal_id": "ce60bec89d0b7",
+          "headline": "筷子科技给 AI 视频模型开“人才市场”，按需上岗",
+          "url": "https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign"
         }
       ],
       "status": "tracked",
@@ -234,7 +240,7 @@
         {
           "date": "2026-12-28",
           "signal_id": "c5837efec41d7",
-          "headline": "Anthropic 工程师被指在 Claude Desktop 中植入木马",
+          "headline": "Anthropic 工程师被指确认在 Claude Desktop 植入木马",
           "url": "https://twitter.com/addyosmani/status/2137276318526148657"
         },
         {
@@ -246,7 +252,7 @@
         {
           "date": "2026-12-28",
           "signal_id": "c8e170930ce66",
-          "headline": "谷歌为 Gemini 加防护栏，防止其削弱密码学",
+          "headline": "谷歌为 Gemini 加装护栏，不让它削弱密码学",
           "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
         }
       ],
@@ -307,7 +313,7 @@
       "name": "消费电子",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-28",
-      "count": 9,
+      "count": 8,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -353,14 +359,8 @@
         },
         {
           "date": "2026-12-28",
-          "signal_id": "c191671681fd0",
-          "headline": "手机变「阔」，开发者怎么抢第一波红利",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nMHowNzYtZHBocktQc3ltWVhJdHlNbVlqNVA1LWFVQkdfS2xIUThfVVpBNWtvNU1GMVJJUzFXdjdOYUlWZ2VLVXBBUnJqYTEzeFM4WHBmeUtvcWV5THc?oc=5"
-        },
-        {
-          "date": "2026-12-28",
           "signal_id": "c7c3859b2ebca",
-          "headline": "The Verge：Yoto Mini 成了孩子唯一喜欢的设备",
+          "headline": "The Verge：新款 Yoto Mini 成了孩子唯一在用的设备",
           "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on"
         }
       ],
@@ -370,8 +370,8 @@
     "社会与伦理": {
       "name": "社会与伦理",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-27",
-      "count": 5,
+      "last_seen": "2026-12-28",
+      "count": 6,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -402,6 +402,12 @@
           "signal_id": "c6e499354eb9d",
           "headline": "马里兰大学最大规模元综述：哪些措施真能减少犯罪与暴力",
           "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and"
+        },
+        {
+          "date": "2026-12-28",
+          "signal_id": "c5a36439b6361",
+          "headline": "为何“写作”会带来“思考”：一篇被重提的旧文",
+          "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/"
         }
       ],
       "status": "tracked",
@@ -411,7 +417,7 @@
       "name": "人工智能",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-28",
-      "count": 17,
+      "count": 14,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -487,33 +493,15 @@
         },
         {
           "date": "2026-12-28",
-          "signal_id": "c5837efec41d7",
-          "headline": "Anthropic 工程师被指在 Claude Desktop 中植入木马",
-          "url": "https://twitter.com/addyosmani/status/2137276318526148657"
-        },
-        {
-          "date": "2026-12-28",
           "signal_id": "c5fa5715bf019",
           "headline": "我国境内发现针对人工智能开发环境的木马病毒",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2YmVCZ2ZsUGZqU0kxMlJWMWlabjM2anl5ZTE4Zzg0elh0VlBCV2tVR1N6aTlzOWUwYXFkOHVXbEZ4WTA3aTFnVWw0UTczcXRqc1p5RkJtN3BWNE1MNWlyeA?oc=5"
         },
         {
           "date": "2026-12-28",
-          "signal_id": "c8e170930ce66",
-          "headline": "谷歌为 Gemini 加防护栏，防止其削弱密码学",
-          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
-        },
-        {
-          "date": "2026-12-28",
           "signal_id": "ca7c38f97b195",
           "headline": "Ling-3.3-flash 拿下开源 Flash 模型最高分 41 分",
           "url": "https://www.ifanr.com/1704735?utm_source=rss&utm_medium=rss&utm_campaign"
-        },
-        {
-          "date": "2026-12-28",
-          "signal_id": "ce60bec89d0b7",
-          "headline": "筷子科技把 AI 视频模型做成「人才市场」",
-          "url": "https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign"
         }
       ],
       "status": "tracked",
@@ -678,20 +666,20 @@
         {
           "date": "2026-12-28",
           "signal_id": "c13d97235e446",
-          "headline": "The Verge：中国电动车已成为美国的生存级威胁",
+          "headline": "The Verge：中国电动车已成美国的生存性威胁",
           "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit"
         },
         {
           "date": "2026-12-28",
-          "signal_id": "c2524116ad116",
-          "headline": "零跑年销量突破百万辆，锚定 2027 年 140 万辆",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LR3Y3MG83d1F6aUs5NEhPNXk3akg0LXRpOEsxX1FLUnNuSjk1eEVrWXBNbHRXcWVveER2R2wzQUE1YjhTVmNIZFFzNnVqMkJuUVdFSnJoMXhhTlJLa2Y3Ml8zTDZRZw?oc=5"
+          "signal_id": "c707051974842",
+          "headline": "汽车行业深度洗牌：央国企整合提速，头部抱团与尾部出清并行",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEVXlVa01VZDlmMWdzVTdKNVc3cmJrZHUwUXZYOEczYUJZMzluamZ1RnozSFJEV3R1Y2RmTjZJVF9LcWNpRDNIb21YM1ltUlIxVS1pdnlwNjdOTkUzNUg0SzJ1SnROdw?oc=5"
         },
         {
           "date": "2026-12-28",
-          "signal_id": "c42e4b62c0777",
-          "headline": "比亚迪高管回应马斯克 15 年前嘲笑：「我不在乎」",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BalpISjNPTGVjLVN4U3I4ZmtMSHo5WjliMlJVZVNkSGkxb2xCeUthdlQ3bG5xZEx0eExtRFV6MGFwWG0zNV9wd0lkOXZQcGk3Wmc?oc=5"
+          "signal_id": "c7a82ae073f9c",
+          "headline": "大众中国对越南出口在华研发新能源车型",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93U2FITWJDS1Q1bS0wMWdsSENHeV9McnhqUmFOWV9aQWRuQjR6MFFDNVVhVmRMb2xaZzdWVFhtQWlyTnhlbWZUNTlJZV9jYXdDa3FfX3lxRnBmaUg1emNNY19PQ2M?oc=5"
         }
       ],
       "status": "active",
@@ -705,7 +693,7 @@
       "name": "科技政策与监管",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-28",
-      "count": 6,
+      "count": 7,
       "mentions": [
         {
           "date": "2026-12-26",
@@ -734,13 +722,19 @@
         {
           "date": "2026-12-28",
           "signal_id": "c13d97235e446",
-          "headline": "The Verge：中国电动车已成为美国的生存级威胁",
+          "headline": "The Verge：中国电动车已成美国的生存性威胁",
           "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit"
         },
         {
           "date": "2026-12-28",
+          "signal_id": "c707051974842",
+          "headline": "汽车行业深度洗牌：央国企整合提速，头部抱团与尾部出清并行",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEVXlVa01VZDlmMWdzVTdKNVc3cmJrZHUwUXZYOEczYUJZMzluamZ1RnozSFJEV3R1Y2RmTjZJVF9LcWNpRDNIb21YM1ltUlIxVS1pdnlwNjdOTkUzNUg0SzJ1SnROdw?oc=5"
+        },
+        {
+          "date": "2026-12-28",
           "signal_id": "c9c96e181c491",
-          "headline": "特朗普警告共和党：芯片出口法案会让对台动武「不可避免」",
+          "headline": "特朗普警告共和党人：芯片出口法案或使台海冲突“不可避免”",
           "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
         }
       ],
@@ -798,7 +792,7 @@
         {
           "date": "2026-12-28",
           "signal_id": "c4d6490711d7e",
-          "headline": "中亚媒体走进新疆额敏天鹅湖考察生态保护",
+          "headline": "中亚媒体走进新疆额敏天鹅湖，考察生态保护成效",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSmt4SGw1T05lM2pWWXluR3lRbkpvdm01RHRpak0xU2xHdDUyNVRhYnZEUHpzNXRrZ2ppS1B3S0JtRmo2X0laUnlpV2w3dUhuY0hpRjdvb2JiSXcyQlBPbDBSX0tLcEJ6OWN4cW1fZElrR1plMXY1LWFjQnVEZ3BkVHNaNA?oc=5"
         }
       ],
@@ -830,13 +824,13 @@
         {
           "date": "2026-12-28",
           "signal_id": "c88ef60b6de61",
-          "headline": "1984 年今天：南极发现著名火星陨石 Allan Hills 84001",
+          "headline": "南极发现著名火星陨石 Allan Hills 84001 的纪念日",
           "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026"
         },
         {
           "date": "2026-12-28",
           "signal_id": "ccadc1ac0ae3d",
-          "headline": "Space.com 选出 2026 年 6 张最佳读者天文摄影",
+          "headline": "Space.com 选出 2026 年读者贡献的 6 张天文照片",
           "url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you"
         }
       ],
@@ -932,91 +926,11 @@
         {
           "date": "2026-12-28",
           "signal_id": "c9c96e181c491",
-          "headline": "特朗普警告共和党：芯片出口法案会让对台动武「不可避免」",
+          "headline": "特朗普警告共和党人：芯片出口法案或使台海冲突“不可避免”",
           "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
         }
       ],
       "status": "tracked",
-      "auto_feeds": []
-    },
-    "行星科学": {
-      "name": "行星科学",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "count": 1,
-      "mentions": [
-        {
-          "date": "2026-12-28",
-          "signal_id": "c88ef60b6de61",
-          "headline": "1984 年今天：南极发现著名火星陨石 Allan Hills 84001",
-          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026"
-        }
-      ],
-      "status": "candidate",
-      "auto_feeds": []
-    },
-    "地缘政治": {
-      "name": "地缘政治",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "count": 1,
-      "mentions": [
-        {
-          "date": "2026-12-28",
-          "signal_id": "c9c96e181c491",
-          "headline": "特朗普警告共和党：芯片出口法案会让对台动武「不可避免」",
-          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
-        }
-      ],
-      "status": "candidate",
-      "auto_feeds": []
-    },
-    "移动互联网": {
-      "name": "移动互联网",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "count": 1,
-      "mentions": [
-        {
-          "date": "2026-12-28",
-          "signal_id": "c191671681fd0",
-          "headline": "手机变「阔」，开发者怎么抢第一波红利",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nMHowNzYtZHBocktQc3ltWVhJdHlNbVlqNVA1LWFVQkdfS2xIUThfVVpBNWtvNU1GMVJJUzFXdjdOYUlWZ2VLVXBBUnJqYTEzeFM4WHBmeUtvcWV5THc?oc=5"
-        }
-      ],
-      "status": "candidate",
-      "auto_feeds": []
-    },
-    "天文摄影": {
-      "name": "天文摄影",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "count": 1,
-      "mentions": [
-        {
-          "date": "2026-12-28",
-          "signal_id": "ccadc1ac0ae3d",
-          "headline": "Space.com 选出 2026 年 6 张最佳读者天文摄影",
-          "url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you"
-        }
-      ],
-      "status": "candidate",
-      "auto_feeds": []
-    },
-    "教育": {
-      "name": "教育",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "count": 1,
-      "mentions": [
-        {
-          "date": "2026-12-28",
-          "signal_id": "c5a36439b6361",
-          "headline": "Hacker News 热帖：写作带来思考",
-          "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/"
-        }
-      ],
-      "status": "candidate",
       "auto_feeds": []
     },
     "认知科学": {
@@ -1028,13 +942,29 @@
         {
           "date": "2026-12-28",
           "signal_id": "c5a36439b6361",
-          "headline": "Hacker News 热帖：写作带来思考",
+          "headline": "为何“写作”会带来“思考”：一篇被重提的旧文",
           "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/"
+        }
+      ],
+      "status": "candidate",
+      "auto_feeds": []
+    },
+    "游戏产业": {
+      "name": "游戏产业",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-28",
+          "signal_id": "c7bd250645fac",
+          "headline": "“羊了个羊”开发公司成被执行人",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObXJuSGE3UHBnS3Qzc2U4TFZBcmpQSjFPNmNWY3JMaEI5Nkp1T1NpaEJCZkVXeDVHSHBDN0xfVUNVYmoxOFRxTE0zR25IRkgzLVExVnZWdEhIRUVTcWFfQl9NNGpPYmhmQ3pJS0paWG9qUlZ1ZW9OSzFON0tRd1NTT0kzeVB3NnBPY2hEZW00cFhvYUk?oc=5"
         }
       ],
       "status": "candidate",
       "auto_feeds": []
     }
   },
-  "updated_at": "2026-12-28T13:27:11+08:00"
+  "updated_at": "2026-12-28T13:53:16+08:00"
 }
