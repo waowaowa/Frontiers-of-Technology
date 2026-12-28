@@ -580,6 +580,31 @@ def run_pipeline(
         entity_ledger.save_aliases(aliases_data)
     logger.info("实体账本已更新：%d 个实体（data/entities.json）", len(ledger.get("entities") or {}))
 
+    # 推送（放在静态站构建之前：健康页需要呈现本次运行的推送结果）
+    push_title, push_markdown = render_brief(records, int(settings["top_n"]), env("SITE_URL"), now)
+    push_result: dict[str, str] = {}
+    if no_push:
+        logger.info("--no-push：跳过微信推送。预览：\n%s", push_markdown)
+    else:
+        push_result = push.push(push_title, push_markdown)
+
+    health_extra: dict[str, Any] = {
+        "feeds_ok": len(ok_feeds),
+        "feeds_total": len(enabled_feeds),
+        "items_fetched": len(raw_items),
+        "items_after_window": len(fresh_items),
+        "clusters": len(clusters),
+        "items_selected": len(selected),
+        "items_written": len(records),
+        "entities_total": len(ledger.get("entities") or {}),
+        "llm": {"provider": result["provider"], "model": result["model"], "degraded": bool(result["degraded"])},
+        "push": push_result,
+        "site_build": None,
+        "radar": radar_info,
+    }
+    # 先写健康日志再构建静态站：站点健康页才能包含本次运行（否则当天健康状态会落后一天）
+    save_health(date_str, feed_health, health_extra)
+
     # 生成静态站（GitHub Pages 可直接托管 dist/）；失败不影响日报数据
     site_result: dict[str, Any] | None = None
     if build_site:
@@ -591,27 +616,8 @@ def run_pipeline(
             logger.exception("静态站生成失败（不影响日报数据与推送）：%s", exc)
             site_result = {"ok": False, "error": f"{type(exc).__name__}: {exc}"[:300]}
 
-    push_title, push_markdown = render_brief(records, int(settings["top_n"]), env("SITE_URL"), now)
-    push_result: dict[str, str] = {}
-    if no_push:
-        logger.info("--no-push：跳过微信推送。预览：\n%s", push_markdown)
-    else:
-        push_result = push.push(push_title, push_markdown)
-
-    save_health(date_str, feed_health, {
-        "feeds_ok": len(ok_feeds),
-        "feeds_total": len(enabled_feeds),
-        "items_fetched": len(raw_items),
-        "items_after_window": len(fresh_items),
-        "clusters": len(clusters),
-        "items_selected": len(selected),
-        "items_written": len(records),
-        "entities_total": len(ledger.get("entities") or {}),
-        "llm": {"provider": result["provider"], "model": result["model"], "degraded": bool(result["degraded"])},
-        "push": push_result,
-        "site_build": site_result,
-        "radar": radar_info,
-    })
+    health_extra["site_build"] = site_result
+    save_health(date_str, feed_health, health_extra)
 
     # 已配置推送渠道但全部失败 → 返回失败，便于 CI 触发重试/告警；未配置渠道不算失败
     push_all_failed = bool(push_result) and not any(status == "ok" for status in push_result.values())
