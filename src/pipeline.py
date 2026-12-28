@@ -283,15 +283,18 @@ def build_deep_reads(
     if not usable:
         logger.info("站内精读：Top %d 篇原文均未抓到可用正文（付费墙/反爬/超时），本轮跳过", len(articles))
         return {}
-    try:
-        summaries = llm.deep_read(usable, settings)
-    except llm.LLMUnavailable as exc:
-        logger.warning("站内精读 LLM 不可用，已跳过：%s", exc)
-        return {}
-    except Exception as exc:  # noqa: BLE001
-        logger.warning("站内精读 LLM 异常，已跳过：%s", exc)
-        return {}
-    logger.info("站内精读：抓取正文 %d/%d 篇，编译成功 %d 篇", len(usable), len(articles), len(summaries))
+    # 分批送 LLM（默认每批 5 篇）：避免单次调用超时或输出过长，某一批失败不影响其他批
+    batch_size = max(1, int(cfg.get("batch_size", 5)))
+    summaries: dict[str, str] = {}
+    for start in range(0, len(usable), batch_size):
+        batch = usable[start : start + batch_size]
+        try:
+            summaries.update(llm.deep_read(batch, settings))
+        except llm.LLMUnavailable as exc:
+            logger.warning("站内精读第 %d 批 LLM 不可用，已跳过：%s", start // batch_size + 1, exc)
+        except Exception as exc:  # noqa: BLE001
+            logger.warning("站内精读第 %d 批 LLM 异常，已跳过：%s", start // batch_size + 1, exc)
+    logger.info("站内精读：抓取正文 %d/%d 篇，编译成功 %d 篇（分 %d 批）", len(usable), len(articles), len(summaries), (len(usable) + batch_size - 1) // batch_size)
     return summaries
 
 

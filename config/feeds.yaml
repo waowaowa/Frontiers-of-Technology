@@ -63,9 +63,10 @@ settings:
   # 作用：微信内置浏览器打不开国外原文（开梯子又影响微信），在站内直接读完原文要点，不必跳转外网
   deep_read:
     enabled: true
-    top_n: 5                # 对 Top N 条最重要信号做原文抓取 + 编译（控制耗时与 Token）
+    top_n: 15               # 对 Top N 条最重要信号做原文抓取 + 编译（15 = 每条入选信号都做站内精读）
     max_chars: 2600         # 每篇送入 LLM 的正文摘录上限
     fetch_timeout: 15       # 单篇原文抓取超时（秒）
+    batch_size: 5           # 每批送 LLM 编译的篇数（分批避免单次调用超时/输出过长）
 
 tracks:
   A:

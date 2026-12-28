@@ -528,10 +528,17 @@
     var riskTag = inferred ? '[模型推断，未验证]' : '见报道簇';
     var riskBody = inferred ? risk.replace(/^\[模型推断，未验证\]\s*/, '') : risk;
     var sources = (record.links || []).map(function (link) {
-      return '<a class="source-link" href="' + esc(link.url) + '" target="_blank" rel="noopener noreferrer">' +
-        '<span class="source-title">' + esc(link.title) + '</span>' +
-        '<span class="source-tag' + (link.relation === '反方' ? ' oppose' : '') + '">' + esc(link.relation || '原始') +
-          (link.source ? ' · ' + esc(link.source) : '') + '</span></a>';
+      var url = link.url || '';
+      return '<div class="source-item">' +
+        '<a class="source-link" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' +
+          '<span class="source-title">' + esc(link.title) + '</span>' +
+          '<span class="source-tag' + (link.relation === '反方' ? ' oppose' : '') + '">' + esc(link.relation || '原始') +
+            (link.source ? ' · ' + esc(link.source) : '') + '</span></a>' +
+        '<div class="source-url-row">' +
+          '<code class="source-url">' + esc(url) + '</code>' +
+          '<button type="button" class="copy-btn" data-copy-url="' + esc(url) + '">复制链接</button>' +
+        '</div>' +
+      '</div>';
     }).join('');
 
     var body = $('drawer-body');
@@ -548,7 +555,9 @@
       (risk ? '<div class="risk-box"><div class="risk-box-head"><span class="label">反方 / 风险视角 · COUNTER-VIEW</span>' +
         '<span class="tag">' + esc(riskTag) + '</span></div><p>' + esc(riskBody) + '</p></div>' : '') +
       (record.concept ? '<div class="concept-box"><div class="section-label">大白话概念卡 · CONCEPT</div><p>' + esc(record.concept) + '</p></div>' : '') +
-      (sources ? '<div class="drawer-section"><div class="section-label">相关报道簇 · SOURCE CLUSTER · 外网原文需梯子</div><div class="source-list">' + sources + '</div></div>' : '') +
+      (sources ? '<div class="drawer-section"><div class="section-label">相关报道簇 · SOURCE CLUSTER · 外网原文需梯子</div>' +
+        '<p class="source-hint">外网原文在微信内可能打不开：可点「复制链接」，再用系统浏览器（开梯子或分应用代理）粘贴打开；站内精读已覆盖原文要点。</p>' +
+        '<div class="source-list">' + sources + '</div></div>' : '') +
       '<div class="drawer-section"><div class="section-label">SOURCE · 信源</div><p class="drawer-text">' +
         esc((record.source && record.source.name) || '—') + ' · ' + esc(fmtDateDot(record.date || '')) +
         (record.source && record.source.lang ? ' · ' + esc(record.source.lang) : '') + '</p></div>';
@@ -567,6 +576,60 @@
       try { window.history.replaceState(null, '', '#daily-brief'); } catch (err) { /* ignore */ }
     }
     state.currentSignal = null;
+  }
+
+  /* ---------- 复制原文链接 & 轻提示 ---------- */
+
+  var toastTimer = null;
+
+  function showToast(message) {
+    var toast = $('toast');
+    if (!toast) return;
+    toast.textContent = message;
+    toast.classList.add('show');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2400);
+  }
+
+  function copyToClipboard(text, button) {
+    if (!text) return;
+    function done(ok) {
+      if (button) {
+        var original = button.getAttribute('data-label') || button.textContent;
+        button.setAttribute('data-label', original);
+        button.textContent = ok ? '已复制 ✓' : '复制失败';
+        button.classList.toggle('copied', ok);
+        setTimeout(function () {
+          button.textContent = original;
+          button.classList.remove('copied');
+        }, 1800);
+      }
+      showToast(ok ? '链接已复制，可到系统浏览器粘贴打开' : '复制失败：请长按网址手动复制');
+    }
+    function fallback() {
+      try {
+        var area = document.createElement('textarea');
+        area.value = text;
+        area.setAttribute('readonly', '');
+        area.style.position = 'fixed';
+        area.style.left = '-9999px';
+        area.style.top = '0';
+        document.body.appendChild(area);
+        area.focus();
+        area.select();
+        area.setSelectionRange(0, text.length);
+        var ok = document.execCommand('copy');
+        document.body.removeChild(area);
+        done(ok);
+      } catch (err) {
+        done(false);
+      }
+    }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }).catch(fallback);
+    } else {
+      fallback();
+    }
   }
 
   /* ---------- 全局搜索 ---------- */
@@ -724,6 +787,12 @@
         var signalDate = searchResult.getAttribute('data-search-date');
         closeSearch();
         openDrawer(signalId, signalDate);
+        return;
+      }
+      var copyBtn = target.closest('[data-copy-url]');
+      if (copyBtn) {
+        event.preventDefault();
+        copyToClipboard(copyBtn.getAttribute('data-copy-url') || '', copyBtn);
         return;
       }
       if (target.closest('[data-close-drawer]')) { closeDrawer(); return; }
