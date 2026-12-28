@@ -244,14 +244,17 @@ def build_deep_reads(
     result: dict[str, Any],
     selected: list[Cluster],
     settings: dict[str, Any],
-) -> dict[str, str]:
-    """站内精读：抓取 Top N 原文正文并编译成中文长摘要（任何失败只返回空字典，不影响主流程）。"""
+) -> tuple[dict[str, str], dict[str, str]]:
+    """站内精读：抓取 Top N 原文正文并编译成中文长摘要；抓不到正文的条目用「标题+RSS摘要」生成受限速读兜底。
+    返回 (deep_read_map, resolved_urls)；任何失败都不会抛出，不影响主流程。
+    """
     cfg = settings.get("deep_read") or {}
     if not cfg.get("enabled", True) or result.get("degraded"):
-        return {}
-    top_n = max(1, int(cfg.get("top_n", 5)))
+        return {}, {}
+    top_n = max(1, int(cfg.get("top_n", 15)))
     max_chars = max(400, int(cfg.get("max_chars", 2600)))
     timeout = float(cfg.get("fetch_timeout", 15))
+    batch_size = max(1, int(cfg.get("batch_size", 5)))
     by_id = {cluster.id: cluster for cluster in selected}
     articles: list[dict[str, Any]] = []
     for llm_item in result.get("items", []):
@@ -269,33 +272,73 @@ def build_deep_reads(
                 "title": str(llm_item.get("headline") or rep.title),
                 "source": rep.source_name,
                 "url": rep.url,
+                "rss_summary": rep.summary or "",
             }
         )
     if not articles:
-        return {}
+        return {}, {}
+
     try:
-        texts = deepread.fetch_article_texts(articles, max_chars=max_chars, timeout=timeout)
+        details = deepread.fetch_article_details(articles, max_chars=max_chars, timeout=timeout)
     except Exception as exc:  # noqa: BLE001
-        logger.warning("站内精读正文抓取异常，已跳过：%s", exc)
-        return {}
-    usable = [dict(article, text=texts.get(article["id"], "")) for article in articles]
-    usable = [article for article in usable if len(article["text"]) >= 120]
-    if not usable:
-        logger.info("站内精读：Top %d 篇原文均未抓到可用正文（付费墙/反爬/超时），本轮跳过", len(articles))
-        return {}
-    # 分批送 LLM（默认每批 5 篇）：避免单次调用超时或输出过长，某一批失败不影响其他批
-    batch_size = max(1, int(cfg.get("batch_size", 5)))
-    summaries: dict[str, str] = {}
-    for start in range(0, len(usable), batch_size):
-        batch = usable[start : start + batch_size]
+        logger.warning("站内精读正文抓取异常，改用受限速读兜底：%s", exc)
+        details = {}
+
+    resolved_urls: dict[str, str] = {}
+    usable: list[dict[str, Any]] = []
+    partial: list[dict[str, Any]] = []
+    for article in articles:
+        info = details.get(article["id"]) or {}
+        text = str(info.get("text") or "")
+        if info.get("resolved_url"):
+            resolved_urls[article["id"]] = str(info["resolved_url"])
+        if len(text) >= 120:
+            usable.append({"id": article["id"], "title": article["title"], "source": article["source"], "url": article["url"], "text": text})
+        else:
+            fallback_text = (
+                "标题：" + str(article.get("title") or "") +
+                "\nRSS 摘要：" + (str(article.get("rss_summary") or "").strip() or "（无摘要）")
+            )
+            partial.append(
+                {
+                    "id": article["id"],
+                    "title": article["title"],
+                    "source": article["source"],
+                    "url": article["url"],
+                    "text": fallback_text,
+                    "partial": True,
+                }
+            )
+
+    def _compile(batch: list[dict[str, Any]], label: str) -> dict[str, str]:
+        out: dict[str, str] = {}
         try:
-            summaries.update(llm.deep_read(batch, settings))
+            out = llm.deep_read(batch, settings)
         except llm.LLMUnavailable as exc:
-            logger.warning("站内精读第 %d 批 LLM 不可用，已跳过：%s", start // batch_size + 1, exc)
+            logger.warning("站内精读%s LLM 不可用，已跳过：%s", label, exc)
         except Exception as exc:  # noqa: BLE001
-            logger.warning("站内精读第 %d 批 LLM 异常，已跳过：%s", start // batch_size + 1, exc)
-    logger.info("站内精读：抓取正文 %d/%d 篇，编译成功 %d 篇（分 %d 批）", len(usable), len(articles), len(summaries), (len(usable) + batch_size - 1) // batch_size)
-    return summaries
+            logger.warning("站内精读%s LLM 异常，已跳过：%s", label, exc)
+        return out
+
+    summaries: dict[str, str] = {}
+    # 1) 有完整正文的条目：分批编译
+    for start in range(0, len(usable), batch_size):
+        summaries.update(_compile(usable[start : start + batch_size], f"正文第 {start // batch_size + 1} 批"))
+    # 2) 抓取受限的条目（Twitter/付费墙/Google News 解析失败）：基于标题 + RSS 摘要生成受限速读兜底
+    partial_ids = {article["id"] for article in partial}
+    for start in range(0, len(partial), batch_size):
+        batch = partial[start : start + batch_size]
+        compiled = _compile(batch, f"受限速读第 {start // batch_size + 1} 批")
+        for article_id, text in compiled.items():
+            if article_id in partial_ids and text and not text.startswith("（原文抓取受限"):
+                text = "（原文抓取受限，以下基于标题与 RSS 摘要）" + text
+            summaries[article_id] = text
+
+    logger.info(
+        "站内精读：完整正文 %d 篇、受限速读兜底 %d 篇、解析出真实链接 %d 个；编译成功 %d 篇",
+        len(usable), len(partial), len(resolved_urls), len(summaries),
+    )
+    return summaries, resolved_urls
 
 
 def build_records(
@@ -305,6 +348,7 @@ def build_records(
     tracks: dict[str, Any],
     alias_index: entity_ledger.AliasIndex,
     deep_read_map: dict[str, str] | None = None,
+    resolved_urls: dict[str, str] | None = None,
 ) -> list[dict[str, Any]]:
     """把 LLM 输出与本地事件簇合并成落盘记录；URL 一律取自本地抓取结果，不信任模型给出的链接。"""
     by_id = {cluster.id: cluster for cluster in clusters}
@@ -317,6 +361,12 @@ def build_records(
             continue
         rep = cluster.representative
         links = cluster.links()
+        resolved = (resolved_urls or {}).get(cluster.id, "")
+        if resolved:
+            # 把 Google News 等跳转链接替换成解析出的真实发布页（方便复制原文链接、也让归属域名更准确）
+            for link in links:
+                if link["url"] == rep.url:
+                    link["url"] = resolved
 
         # [反方] 链接：只接受报道簇里真实存在的 URL（且不是代表条目本身）
         opposing_urls = {str(url).strip() for url in (llm_item.get("opposing_urls") or []) if str(url).strip()}
@@ -365,7 +415,7 @@ def build_records(
                 "deep_read": (deep_read_map or {}).get(cluster.id, ""),
                 "original_title": rep.title,
                 "summary_input": rep.summary,
-                "url": rep.url,
+                "url": resolved or rep.url,
                 "source": {"id": rep.source_id, "name": rep.source_name, "lang": rep.lang},
                 "sources": cluster.sources,
                 "published_at": rep.published_at,
@@ -607,11 +657,12 @@ def run_pipeline(
         result = build_fallback(selected)
 
     deep_read_map: dict[str, str] = {}
+    resolved_urls: dict[str, str] = {}
     try:
-        deep_read_map = build_deep_reads(result, selected, settings)
+        deep_read_map, resolved_urls = build_deep_reads(result, selected, settings)
     except Exception as exc:  # noqa: BLE001
         logger.warning("站内精读处理异常，已跳过：%s", exc)
-    records = build_records(date_str, selected, result, tracks, alias_index, deep_read_map)
+    records = build_records(date_str, selected, result, tracks, alias_index, deep_read_map, resolved_urls)
     data_path = save_jsonl(date_str, records)
     logger.info(
         "已写入 %s（%d 条，LLM=%s/%s，降级=%s）",
