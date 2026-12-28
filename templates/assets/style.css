@@ -371,6 +371,22 @@ main { position: relative; z-index: 10; background: transparent; }
 .entity-tabs .track-pill { max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
 .entity-tabs .pill-count { color: var(--text-muted); font-size: 11px; margin-left: 5px; }
 .entity-tabs .track-pill.active .pill-count { color: rgba(5, 6, 8, 0.6); }
+.entity-tabs.is-expanded { max-height: 260px; overflow-y: auto; padding-right: 4px; align-content: flex-start; }
+
+.entity-toggle-row { margin-top: 10px; }
+.entity-toggle {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 4px 13px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(6, 8, 12, 0.45);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  color: var(--text-secondary);
+  font-size: 12px; letter-spacing: 0.04em;
+  cursor: pointer; transition: all 0.2s ease;
+}
+.entity-toggle:hover { border-color: rgba(255, 255, 255, 0.4); color: #ffffff; }
+.entity-toggle-tri { font-size: 9px; line-height: 1; display: inline-block; transform: translateY(-0.5px); }
 
 .entity-timeline { margin-top: 26px; display: grid; grid-template-columns: 1fr; gap: 20px; }
 

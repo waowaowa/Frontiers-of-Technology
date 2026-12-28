@@ -16,6 +16,7 @@
   };
   var TRACK_ORDER = ['A', 'B', 'C'];
   var MONTHS = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
+  var ENTITY_COLLAPSED_LIMIT = 12;
 
   var state = {
     index: null,
@@ -30,6 +31,7 @@
     track: 'all',
     activeEntity: null,
     entityQuery: '',
+    entityExpanded: false,
     activeWeek: null,
     currentSignal: null
   };
@@ -259,28 +261,58 @@
 
   function renderEntityTabs() {
     var tabsEl = $('entity-tabs');
+    var toggleRow = $('entity-toggle-row');
     var timelineEl = $('entity-timeline-list');
     if (!tabsEl || !timelineEl) return;
     var all = (state.entities && state.entities.entities) || [];
     if (!all.length) {
       tabsEl.innerHTML = '';
+      if (toggleRow) toggleRow.innerHTML = '';
       timelineEl.innerHTML = '<div class="cosmic-glass glass-empty">实体账本为空：运行一期日报后，系统会从信号中抽取规范实体并记入 data/entities.json。</div>';
       return;
     }
     var filtered = filteredEntities();
     if (!filtered.length) {
       tabsEl.innerHTML = '<p class="radar-empty">没有匹配「' + esc(state.entityQuery) + '」的实体。</p>';
+      if (toggleRow) toggleRow.innerHTML = '';
       timelineEl.innerHTML = '';
       return;
     }
     if (!state.activeEntity || !filtered.some(function (entity) { return entity.name === state.activeEntity; })) {
       state.activeEntity = filtered[0].name;
     }
-    tabsEl.innerHTML = filtered.map(function (entity) {
+
+    var queryActive = state.entityQuery.length > 0;
+    var collapsible = !queryActive && filtered.length > ENTITY_COLLAPSED_LIMIT;
+    var visible = filtered;
+    if (collapsible && !state.entityExpanded) {
+      visible = filtered.slice(0, ENTITY_COLLAPSED_LIMIT);
+      // 确保当前选中的实体在折叠状态下也可见（例如从周报高频实体跳转过来）
+      if (!visible.some(function (entity) { return entity.name === state.activeEntity; })) {
+        var activeEntity = filtered.filter(function (entity) { return entity.name === state.activeEntity; })[0];
+        if (activeEntity) visible = visible.slice(0, ENTITY_COLLAPSED_LIMIT - 1).concat([activeEntity]);
+      }
+    }
+
+    tabsEl.innerHTML = visible.map(function (entity) {
       var active = entity.name === state.activeEntity;
       return '<button type="button" class="track-pill' + (active ? ' active' : '') + '" data-entity-tab="' + esc(entity.name) + '">' +
         esc(entity.name) + '<span class="pill-count">' + esc(entity.mention_count) + '</span></button>';
     }).join('');
+    tabsEl.classList.toggle('is-expanded', collapsible && state.entityExpanded);
+
+    if (toggleRow) {
+      if (collapsible) {
+        toggleRow.innerHTML =
+          '<button type="button" class="entity-toggle" data-toggle-entities aria-expanded="' + (state.entityExpanded ? 'true' : 'false') + '">' +
+            (state.entityExpanded
+              ? '收起实体列表 <span class="entity-toggle-tri">▲</span>'
+              : '展开全部 ' + filtered.length + ' 个实体 <span class="entity-toggle-tri">▼</span>') +
+          '</button>';
+      } else {
+        toggleRow.innerHTML = '';
+      }
+    }
     renderEntityTimeline();
   }
 
@@ -762,6 +794,12 @@
       if (trackBtn) {
         state.track = trackBtn.getAttribute('data-track');
         renderDaily();
+        return;
+      }
+      var toggleEntities = target.closest('[data-toggle-entities]');
+      if (toggleEntities) {
+        state.entityExpanded = !state.entityExpanded;
+        renderEntityTabs();
         return;
       }
       var entityTab = target.closest('[data-entity-tab]');
