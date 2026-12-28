@@ -334,6 +334,19 @@ def build_deep_reads(
                 text = "（原文抓取受限，以下基于标题与 RSS 摘要）" + text
             summaries[article_id] = text
 
+    # 确定性兜底：LLM 漏掉/返回空的条目也必须有一条可读的速读（不依赖模型稳定性）
+    for article in partial:
+        if not summaries.get(article["id"]):
+            title = str(article.get("title") or "").strip()
+            rss = str(article.get("rss_summary") or "").strip()
+            text = f"（原文抓取受限，以下基于标题与 RSS 摘要）{title}"
+            if rss and rss not in title:
+                text += "。" + rss
+            summaries[article["id"]] = text[:320]
+    for article in usable:
+        if not summaries.get(article["id"]):
+            summaries[article["id"]] = "（原文自动摘录，未经过 LLM 编译）" + str(article.get("text") or "")[:240]
+
     logger.info(
         "站内精读：完整正文 %d 篇、受限速读兜底 %d 篇、解析出真实链接 %d 个；编译成功 %d 篇",
         len(usable), len(partial), len(resolved_urls), len(summaries),
