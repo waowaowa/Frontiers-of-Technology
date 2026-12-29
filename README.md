@@ -142,6 +142,7 @@ python scripts/setup.py
   - 别人 Fork 后默认不会收到任何推送；`scripts/setup.py` 在填了他们自己的 Server酱 / PushPlus Token 后，会自动为**他们自己的仓库**设置 `PUSH_ENABLED=true`，之后只推给**他们自己的微信**（用他们自己的 Token）；
   - 上游仓库的更新不会触发别人 fork 里的工作流（本工作流只有 `schedule` 与 `workflow_dispatch`，没有 `push` 触发；fork 也不会继承原作者的 Secrets）。
 - **手动调试不推送**：在 Actions 页面 Run workflow 或 `gh workflow run daily_brief.yml -f force=true` 默认是「调试模式」——照常抓取、生成数据、提交并部署页面，但**不发微信**；要测试推送时再显式加 `-f push=true`（页面勾选 push）。
+- **幂等守卫不会吞掉当天的推送**：定时任务只有在「今日数据已生成 **且** 今日微信已推送成功（`data/health/今日.json` 的 `push` 为 ok）」时才跳过。白天跑过不发微信的调试运行后，后续定时 tick 仍会自动补齐当天的微信日报。
 
 ---
 

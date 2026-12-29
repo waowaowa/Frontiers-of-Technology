@@ -52,24 +52,54 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Check if today's brief already generated（幂等守卫）
+      - name: Check if today's brief already generated and delivered（幂等守卫）
         id: guard
         shell: bash
+        env:
+          PUSH_ENABLED_VAR: ${{ vars.PUSH_ENABLED }}
         run: |
           set -euo pipefail
           today=$(TZ=Asia/Shanghai date +%F)
           force="${{ github.event_name == 'workflow_dispatch' && inputs.force }}"
           if [ "${force}" = "true" ]; then
-            echo "手动强制重跑（force=true），跳过今日已生成检查"
+            echo "手动强制重跑（force=true），跳过幂等检查"
             echo "skip=false" >> "${GITHUB_OUTPUT}"
             exit 0
           fi
-          if [ -f "data/${today}.jsonl" ]; then
-            echo "今日（${today}）日报已生成，跳过本次调度（避免重复推送与重复部署）"
-            echo "skip=true" >> "${GITHUB_OUTPUT}"
+          has_data=false
+          [ -f "data/${today}.jsonl" ] && has_data=true
+          pushed=false
+          if [ -f "data/health/${today}.json" ]; then
+            pushed=$(python3 - "data/health/${today}.json" <<'PY'
+          import json, sys
+          try:
+              h = json.load(open(sys.argv[1], encoding="utf-8"))
+              push = h.get("push") or {}
+              print("true" if any(v == "ok" for v in push.values()) else "false")
+          except Exception:
+              print("false")
+          PY
+            )
+          fi
+          if [ "${GITHUB_EVENT_NAME}" = "schedule" ] && [ "${PUSH_ENABLED_VAR}" = "true" ]; then
+            # 定时任务且开启推送：只有「今日数据已生成」且「今日微信已推送成功」才跳过；
+            # 这样如果当天只跑过不发微信的调试运行，后续定时 tick 仍会补发日报。
+            if [ "${has_data}" = "true" ] && [ "${pushed}" = "true" ]; then
+              echo "今日（${today}）日报已生成且已推送，跳过本次调度"
+              echo "skip=true" >> "${GITHUB_OUTPUT}"
+            else
+              echo "今日（${today}）data=${has_data} pushed=${pushed} → 需要运行（生成/补发日报）"
+              echo "skip=false" >> "${GITHUB_OUTPUT}"
+            fi
           else
-            echo "今日（${today}）日报尚未生成，开始运行"
-            echo "skip=false" >> "${GITHUB_OUTPUT}"
+            # 未开启定时推送的仓库或普通手动触发：今日已有数据就跳过（避免重复生成/部署）
+            if [ "${has_data}" = "true" ]; then
+              echo "今日（${today}）日报已生成，跳过本次调度"
+              echo "skip=true" >> "${GITHUB_OUTPUT}"
+            else
+              echo "今日（${today}）日报尚未生成，开始运行"
+              echo "skip=false" >> "${GITHUB_OUTPUT}"
+            fi
           fi
 
       - name: Set up Python 3.12
