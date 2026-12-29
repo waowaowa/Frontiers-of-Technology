@@ -25,6 +25,11 @@ on:
         required: false
         type: boolean
         default: false
+      push:
+        description: "本次手动运行是否发送微信推送（默认不发，调试用）"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write   # 回写 data/ 数据提交
@@ -90,6 +95,8 @@ jobs:
           SERVERCHAN_SENDKEY: ${{ secrets.SERVERCHAN_SENDKEY }}
           PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
           SITE_URL: ${{ vars.SITE_URL }}
+          PUSH_ENABLED_VAR: ${{ vars.PUSH_ENABLED }}
+          DISPATCH_PUSH: ${{ inputs.push }}
         run: |
           set -euo pipefail
           # 未配置仓库变量 SITE_URL 时，自动使用 GitHub Pages 默认地址
@@ -97,10 +104,28 @@ jobs:
             export SITE_URL="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/"
           fi
           echo "SITE_URL=${SITE_URL}"
+          # 主从 / 调试隔离——谁该收到微信推送：
+          #   1) 定时任务（schedule）：仅当本仓库变量 PUSH_ENABLED=true 才推送（主控制器仓库为 true；
+          #      别人 fork 后必须自己通过 scripts/setup.py 或手动设置 PUSH_ENABLED=true 才会推给自己，且用的是他们自己的 Token）
+          #   2) 手动触发（workflow_dispatch）：默认不推送（调试模式：仍生成数据、提交、部署页面），
+          #      只有显式勾选 push=true 才推送
+          if [ "${GITHUB_EVENT_NAME}" = "schedule" ] && [ "${PUSH_ENABLED_VAR}" = "true" ]; then
+            PUSH_MODE="push"
+          elif [ "${DISPATCH_PUSH}" = "true" ]; then
+            PUSH_MODE="push"
+          else
+            PUSH_MODE="no-push"
+          fi
+          echo "本次运行推送模式: ${PUSH_MODE}"
           # 失败自动重试：单次运行失败（所有源失败 / 推送全部失败）最多尝试 3 次，间隔 30 秒
           for attempt in 1 2 3; do
-            echo "::group::流水线运行（第 ${attempt}/3 次）"
-            if python -m src.main; then
+            echo "::group::流水线运行（第 ${attempt}/3 次，模式 ${PUSH_MODE}）"
+            if [ "${PUSH_MODE}" = "push" ]; then
+              CMD=(python -m src.main)
+            else
+              CMD=(python -m src.main --no-push)
+            fi
+            if "${CMD[@]}"; then
               echo "::endgroup::"
               echo "流水线运行成功"
               exit 0

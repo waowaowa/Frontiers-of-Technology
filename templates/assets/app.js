@@ -17,6 +17,9 @@
   var TRACK_ORDER = ['A', 'B', 'C'];
   var MONTHS = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
   var ENTITY_COLLAPSED_LIMIT = 12;
+  var DAILY_COLLAPSED_EXTRA = 4;
+  var TIMELINE_COLLAPSED_LIMIT = 4;
+  var RADAR_CANDIDATE_LIMIT = 6;
 
   var state = {
     index: null,
@@ -32,6 +35,9 @@
     activeEntity: null,
     entityQuery: '',
     entityExpanded: false,
+    dailyExpanded: false,
+    entityTimelineExpanded: false,
+    radarCandidatesExpanded: false,
     activeWeek: null,
     currentSignal: null
   };
@@ -236,13 +242,28 @@
     }).join('');
 
     var list = state.track === 'all' ? records : records.filter(function (record) { return record.track === state.track; });
+    var toggleRow = $('daily-toggle-row');
     if (!list.length) {
       leadSlot.innerHTML = '<div class="cosmic-glass glass-empty">当前轨道当日暂无信号。</div>';
       gridSlot.innerHTML = '';
+      if (toggleRow) toggleRow.innerHTML = '';
       return;
     }
+    var rest = list.slice(1);
+    var collapsible = rest.length > DAILY_COLLAPSED_EXTRA;
+    var visibleRest = rest;
+    if (collapsible && !state.dailyExpanded) visibleRest = rest.slice(0, DAILY_COLLAPSED_EXTRA);
     leadSlot.innerHTML = leadCardHTML(list[0]);
-    gridSlot.innerHTML = list.slice(1).map(storyCardHTML).join('');
+    gridSlot.innerHTML = visibleRest.map(storyCardHTML).join('');
+    if (toggleRow) {
+      if (collapsible) {
+        toggleRow.innerHTML = '<button type="button" class="fold-toggle" data-toggle-daily aria-expanded="' + (state.dailyExpanded ? 'true' : 'false') + '">' +
+          (state.dailyExpanded ? '收起更多信号 <span class="fold-tri">▲</span>' : '展开其余 ' + (rest.length - DAILY_COLLAPSED_EXTRA) + ' 条信号 <span class="fold-tri">▼</span>') +
+          '</button>';
+      } else {
+        toggleRow.innerHTML = '';
+      }
+    }
   }
 
   /* ---------- 实体账本 ---------- */
@@ -332,7 +353,9 @@
       timelineEl.innerHTML = '<div class="cosmic-glass glass-empty">该实体暂无历史记录。</div>';
       return;
     }
-    timelineEl.innerHTML = history.map(function (entry, index) {
+    var timelineCollapsible = history.length > TIMELINE_COLLAPSED_LIMIT;
+    var visibleHistory = timelineCollapsible && !state.entityTimelineExpanded ? history.slice(0, TIMELINE_COLLAPSED_LIMIT) : history;
+    var timelineHTML = visibleHistory.map(function (entry, index) {
       var titleHtml = entry.url
         ? '<a class="timeline-title" href="' + esc(entry.url) + '" target="_blank" rel="noopener noreferrer">' + esc(entry.headline) + '</a>'
         : '<h3 class="timeline-title">' + esc(entry.headline) + '</h3>';
@@ -343,6 +366,14 @@
         (entry.fact ? '<p class="timeline-fact">' + esc(entry.fact) + '</p>' : '') +
         '</article>';
     }).join('');
+    if (timelineCollapsible) {
+      timelineHTML += '<button type="button" class="fold-toggle" data-toggle-timeline aria-expanded="' + (state.entityTimelineExpanded ? 'true' : 'false') + '">' +
+        (state.entityTimelineExpanded
+          ? '收起时间线 <span class="fold-tri">▲</span>'
+          : '展开全部 ' + history.length + ' 条时间线 <span class="fold-tri">▼</span>') +
+        '</button>';
+    }
+    timelineEl.innerHTML = timelineHTML;
   }
 
   /* ---------- 每周复盘 ---------- */
@@ -421,12 +452,23 @@
             (names ? '（' + esc(names) + '）' : '') + ' · 到期 ' + esc(fmtDateDot(item.expires_at)) + '</span></div>';
         }).join('')
       : '<p class="radar-empty">暂无活跃的自动探索主题：新领域达到阈值后，下一轮会自动加入探索源。</p>';
+    var radarCandidatesCollapsible = candidates.length > RADAR_CANDIDATE_LIMIT;
+    var visibleCandidates = radarCandidatesCollapsible && !state.radarCandidatesExpanded
+      ? candidates.slice(0, RADAR_CANDIDATE_LIMIT)
+      : candidates;
     var candidatesHTML = candidates.length
-      ? candidates.map(function (item) {
+      ? visibleCandidates.map(function (item) {
           return '<div class="radar-row"><span class="radar-name">' + esc(item.name) + '</span>' +
             '<span class="radar-meta">提及 ' + esc(item.count) + ' 次 · 最近 ' + esc(fmtDateDot(item.last_seen)) +
             (item.latest_headline ? ' · ' + esc(item.latest_headline) : '') + '</span></div>';
-        }).join('')
+        }).join('') +
+        (radarCandidatesCollapsible
+          ? '<button type="button" class="fold-toggle" data-toggle-radar aria-expanded="' + (state.radarCandidatesExpanded ? 'true' : 'false') + '">' +
+            (state.radarCandidatesExpanded
+              ? '收起候选 <span class="fold-tri">▲</span>'
+              : '展开其余 ' + (candidates.length - RADAR_CANDIDATE_LIMIT) + ' 个候选 <span class="fold-tri">▼</span>') +
+            '</button>'
+          : '')
       : '<p class="radar-empty">暂无新领域候选。</p>';
 
     var topEntities = report.top_entities || [];
@@ -793,7 +835,27 @@
       var trackBtn = target.closest('[data-track]');
       if (trackBtn) {
         state.track = trackBtn.getAttribute('data-track');
+        state.dailyExpanded = false;
         renderDaily();
+        return;
+      }
+      var toggleDaily = target.closest('[data-toggle-daily]');
+      if (toggleDaily) {
+        state.dailyExpanded = !state.dailyExpanded;
+        renderDaily();
+        return;
+      }
+      var toggleTimeline = target.closest('[data-toggle-timeline]');
+      if (toggleTimeline) {
+        state.entityTimelineExpanded = !state.entityTimelineExpanded;
+        renderEntityTimeline();
+        return;
+      }
+      var toggleRadar = target.closest('[data-toggle-radar]');
+      if (toggleRadar) {
+        state.radarCandidatesExpanded = !state.radarCandidatesExpanded;
+        var cachedReport = state.weekly[state.activeWeek];
+        if (cachedReport) renderWeeklyContent(cachedReport);
         return;
       }
       var toggleEntities = target.closest('[data-toggle-entities]');
@@ -804,7 +866,9 @@
       }
       var entityTab = target.closest('[data-entity-tab]');
       if (entityTab) {
-        state.activeEntity = entityTab.getAttribute('data-entity-tab');
+        var nextEntity = entityTab.getAttribute('data-entity-tab');
+        if (nextEntity !== state.activeEntity) state.entityTimelineExpanded = false;
+        state.activeEntity = nextEntity;
         renderEntityTabs();
         return;
       }
@@ -812,6 +876,7 @@
       if (entityJump) {
         state.activeEntity = entityJump.getAttribute('data-entity-jump');
         state.entityQuery = '';
+        state.entityTimelineExpanded = false;
         var entityInput = $('entity-search');
         if (entityInput) entityInput.value = '';
         renderEntityTabs();
@@ -842,6 +907,7 @@
     if (dateSelect) {
       dateSelect.addEventListener('change', function () {
         state.date = dateSelect.value;
+        state.dailyExpanded = false;
         loadDaily(state.date).then(function () { renderDaily(); });
       });
     }

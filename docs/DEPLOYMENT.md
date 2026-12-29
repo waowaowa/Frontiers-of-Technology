@@ -117,6 +117,19 @@ gh run watch
 - 多条错峰 + **幂等守卫**（若 `data/今天.jsonl` 已存在 → 跳过后续全部步骤）：只要 09:07–11:37 之间任意一条 tick 实际执行，当天日报就会完成；后续 tick 自动跳过，不会重复推送/部署；
 - 手动触发默认也会被守卫拦住（当天已有数据）；要强制重跑：`gh workflow run daily_brief.yml -f force=true`。
 
+### 主从隔离 / 调试不推送
+
+- 定时任务是否发微信由仓库变量 **`PUSH_ENABLED`** 控制：只有 `PUSH_ENABLED=true` 且 `GITHUB_EVENT_NAME=schedule` 时才会推送。
+  - 维护者主仓库应设置 `PUSH_ENABLED=true`；
+  - 别人 Fork 默认不会发任何微信；`scripts/setup.py` 在填了他们自己的推送 Token 后会在**他们自己的仓库**设置 `PUSH_ENABLED=true`，消息只发给他们自己；
+  - Fork 不会继承原仓库 Secrets；本工作流没有 `push` 触发器，上游更新不会触发别人的工作流。
+- **手动触发（workflow_dispatch）默认是调试模式：不推送微信**（仍会生成数据、提交、部署 Pages）。要测试推送时显式勾选/传入 `push=true`：
+
+  ```bash
+  gh workflow run daily_brief.yml -f force=true              # 调试重跑：不发微信
+  gh workflow run daily_brief.yml -f force=true -f push=true  # 重跑并测试微信推送
+  ```
+
 ### 想更接近 9:00 准点？
 
 用外部免费定时器在 09:00 调 GitHub API 触发 `workflow_dispatch`：
@@ -175,7 +188,7 @@ python -m src.entities merge 旧名 规范名  # 合并实体
 | Pages 生效慢 | 首次部署需 1–2 分钟；之后约 1 分钟 |
 | 收不到微信推送 | 查 Actions 日志 `push` 结果；核对 SendKey/Token；Server酱 需关注方糖服务号；PushPlus 错误码 903 = token 无效 |
 | LLM 不可用/降级 | 看日志 `LLM 调用/校验失败`；Key 无效/余额不足/模型名不可用；会自动切备用，全部失败降级为标题速览并照常出报 |
-| 某个源一直失败 | 已重试并隔离；在 `feeds.yaml` 修 URL 或 `enabled: false`；连续 3 天失败健康页标红 |
+| 某个源一直失败 | 已重试并隔离；在 `feeds.yaml` 修 URL 或 `enabled: false`；连续失败天数会记入 `data/health/`（公开页面不展示健康页） |
 | 某条没有站内精读 | 原文付费墙/反爬/Twitter 登录墙时：Google News 跳转链接会尝试解析真实页；仍失败会生成「（原文抓取受限…）」速读兜底 |
 | 想重跑当天 | `gh workflow run daily_brief.yml -f force=true`（会替换当日数据并重新部署） |
 | 周报没有新源候选 | 正常：只有报道簇链接出现未配置域名才会列出 |

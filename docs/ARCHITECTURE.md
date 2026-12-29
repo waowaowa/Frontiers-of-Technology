@@ -35,9 +35,9 @@ entities.py       实体账本按日期替换当日历史（幂等）
    ▼
 push.py           微信完整日报（Top 3 + 奇点 + 三轨全部信号 + 深链）
    ▼
-save_health       先写健康日志（含本次结果），供站点健康页读取
+save_health       先写健康日志（含本次结果），供维护者查看与 data/health.json 同步（公开页面不展示）
    ▼
-site.py           dist/：HORIZON INTEL 静态站（今日速览 / 实体账本 / 每周复盘+雷达 / 系统健康 + PWA）
+site.py           dist/：HORIZON INTEL 静态站（今日速览 / 实体账本 / 每周复盘+雷达 + PWA）
    ▼
 save_health       再次写入（补充 site_build 状态）
 ```
@@ -140,7 +140,7 @@ save_health       再次写入（补充 site_build 状态）
 
 ```
 dist/
-├── index.html                 # 单页：Hero / 今日速览 / 实体账本 / 每周复盘 / 系统健康
+├── index.html                 # 单页：Hero / 今日速览 / 实体账本 / 每周复盘
 ├── manifest.webmanifest       # PWA
 ├── sw.js                      # Service Worker（版本随构建注入；数据网络优先，离线回退缓存）
 ├── .nojekyll

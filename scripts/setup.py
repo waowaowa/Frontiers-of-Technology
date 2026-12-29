@@ -253,6 +253,12 @@ def apply_to_github(repo: str, values: dict[str, str]) -> None:
     if values.get("SITE_URL"):
         run(["gh", "variable", "set", "SITE_URL", "--repo", repo, "--body", values["SITE_URL"]])
         ok(f"仓库变量 SITE_URL = {values['SITE_URL']}")
+    # 主从隔离开关：只有本仓库显式开启 PUSH_ENABLED=true，定时任务才会发微信推送（手动调试默认不发）
+    if values.get("SERVERCHAN_SENDKEY") or values.get("PUSHPLUS_TOKEN"):
+        run(["gh", "variable", "set", "PUSH_ENABLED", "--repo", repo, "--body", "true"])
+        ok("已开启定时微信推送：仓库变量 PUSH_ENABLED=true（手动触发默认不推送，只有勾选 push=true 才发）")
+    else:
+        warn("未配置微信推送 Token：跳过 PUSH_ENABLED 开关（之后想开启推送，重新运行本脚本或手动设置仓库变量 PUSH_ENABLED=true）")
 
     info("检查/开启 GitHub Pages（GitHub Actions 模式）…")
     check = run(["gh", "api", f"repos/{repo}/pages"], check=False)
