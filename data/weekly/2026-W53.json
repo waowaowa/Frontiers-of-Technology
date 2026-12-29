@@ -2,18 +2,19 @@
   "week": "2026-W53",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-28T17:23:11+08:00",
-  "signal_count": 15,
+  "generated_at": "2026-12-29T09:05:20+08:00",
+  "signal_count": 30,
   "days_covered": [
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
   "track_counts": {
-    "A": 6,
-    "B": 7,
-    "C": 2
+    "A": 12,
+    "B": 12,
+    "C": 6
   },
-  "wildcard_count": 1,
-  "summary": "本周（2026-12-28 至 2027-01-03）共收录 15 条信号，覆盖 1 天：宏观共识 6 条、早期信号 7 条、奇点探索 2 条；共涉及 40 个实体。 发现 1 个待审批的新源候选域名。",
+  "wildcard_count": 2,
+  "summary": "本周（2026-12-28 至 2027-01-03）共收录 30 条信号，覆盖 2 天：宏观共识 12 条、早期信号 12 条、奇点探索 6 条；共涉及 80 个实体。 发现 3 个待审批的新源候选域名。",
   "highlights": [
     {
       "id": "c44d61201e927",
@@ -31,67 +32,75 @@
       "wildcard": true
     },
     {
-      "id": "c88ef60b6de61",
-      "date": "2026-12-28",
-      "track": "C",
-      "track_name": "奇点探索",
-      "headline": "1984 年南极发现火星陨石 Allan Hills 84001 回顾",
-      "fact": "Space.com 回顾 1984 年 12 月 27 日科学家在南极发现著名火星陨石 Allan Hills 84001，并说明其至今仍然重要的原因。",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
-      "source": {
-        "id": "space_com",
-        "name": "Space.com",
-        "lang": "en"
-      },
-      "wildcard": false
-    },
-    {
-      "id": "ccadc1ac0ae3d",
-      "date": "2026-12-28",
-      "track": "C",
-      "track_name": "奇点探索",
-      "headline": "Space.com 选出 2026 年 6 张读者天文摄影作品",
-      "fact": "Space.com 评选出 2026 年 6 张最喜爱的天文摄影作品，均来自读者与投稿者，内容包括极光与格陵兰日全食。",
-      "url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
-      "source": {
-        "id": "space_com",
-        "name": "Space.com",
-        "lang": "en"
-      },
-      "wildcard": false
-    },
-    {
-      "id": "c9c96e181c491",
-      "date": "2026-12-28",
+      "id": "ce8592df635a0",
+      "date": "2026-12-29",
       "track": "A",
       "track_name": "宏观共识",
-      "headline": "特朗普警告共和党：芯片出口法案或使台海冲突「不可避免」",
-      "fact": "据报道，代表特朗普发出的信息警告国会共和党人，新芯片出口管制「可能真的导致第三次世界大战」，并使攻击台湾「不可避免」。",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "headline": "科学家把鱼细胞改造成激光器",
+      "fact": "Ars Technica 报道，科学家将鱼细胞转化成了可发光的激光器。",
+      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
       "source": {
-        "id": "techcrunch_ai",
-        "name": "TechCrunch AI",
+        "id": "ars_technica",
+        "name": "Ars Technica",
+        "lang": "en"
+      },
+      "wildcard": true
+    },
+    {
+      "id": "c35799d0e9f4d",
+      "date": "2026-12-29",
+      "track": "C",
+      "track_name": "奇点探索",
+      "headline": "施普林格·自然遭网络攻击，Nature 等站点下线三天",
+      "fact": "施普林格·自然（Springer Nature）于12月24日检测到网络攻击，Nature、BioMed Central 等网站已连续三天不可用，官方披露信息极少。",
+      "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+      "source": {
+        "id": "science_news",
+        "name": "Science News",
         "lang": "en"
       },
       "wildcard": false
     },
     {
-      "id": "ced6f12299513",
-      "date": "2026-12-28",
-      "track": "A",
-      "track_name": "宏观共识",
-      "headline": "JiuwenRouter 夺得模型路由双榜第一，成本最高降 66.5%",
-      "fact": "openJiuwen 的 JiuwenRouter 拿下模型路由双榜第一，在质量不降的前提下实现显著降本，成本节省率最高达 66.5%。",
-      "url": "https://www.qbitai.com/2026/12/519915.html",
+      "id": "cacff034bb9ee",
+      "date": "2026-12-29",
+      "track": "C",
+      "track_name": "奇点探索",
+      "headline": "看不见的远紫外线或让室内空气更安全",
+      "fact": "MIT Technology Review 报道，除空气过滤与通风之外，远紫外线这束看不见的光可能让室内空气更安全。",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
       "source": {
-        "id": "qbitai",
-        "name": "量子位",
-        "lang": "zh"
+        "id": "mit_tech_review",
+        "name": "MIT Technology Review",
+        "lang": "en"
+      },
+      "wildcard": false
+    },
+    {
+      "id": "c159ea79d8866",
+      "date": "2026-12-29",
+      "track": "C",
+      "track_name": "奇点探索",
+      "headline": "2027年航天前瞻：太空时代将满70年",
+      "fact": "MIT Technology Review 展望2027年航天：1957年10月苏联发射首颗人造卫星 Sputnik 1，2027年将迎来太空时代70周年。",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "source": {
+        "id": "mit_tech_review",
+        "name": "MIT Technology Review",
+        "lang": "en"
       },
       "wildcard": false
     }
   ],
   "top_entities": [
+    {
+      "name": "Hacker News",
+      "count": 4
+    },
+    {
+      "name": "特朗普政府",
+      "count": 3
+    },
     {
       "name": "密码学",
       "count": 2
@@ -101,7 +110,11 @@
       "count": 2
     },
     {
-      "name": "Hacker News",
+      "name": "网络安全",
+      "count": 2
+    },
+    {
+      "name": "MIT Technology Review",
       "count": 2
     },
     {
@@ -117,19 +130,7 @@
       "count": 1
     },
     {
-      "name": "特朗普政府",
-      "count": 1
-    },
-    {
       "name": "台海",
-      "count": 1
-    },
-    {
-      "name": "openJiuwen",
-      "count": 1
-    },
-    {
-      "name": "JiuwenRouter",
       "count": 1
     }
   ],
@@ -140,11 +141,25 @@
       "example_url": "https://it.arizona.edu/incident",
       "example_title": "University of Arizona Systems Down After Cybersecurity Incident",
       "example_date": "2026-12-28"
+    },
+    {
+      "domain": "petervijeh.com",
+      "count": 1,
+      "example_url": "https://www.petervijeh.com/projects/cuba-strike",
+      "example_title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
+      "example_date": "2026-12-29"
+    },
+    {
+      "domain": "lamaterial.com",
+      "count": 1,
+      "example_url": "https://lamaterial.com/p/x2-six-flags-investigation",
+      "example_title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+      "example_date": "2026-12-29"
     }
   ],
   "new_domain_note": "候选域名来自本周报道簇链接中尚未配置为数据源的域名。人工确认后，在 config/feeds.yaml 的 feeds 列表末尾追加对应 RSS 即可；系统不会自动添加任何源。",
   "radar": {
-    "updated_at": "2026-12-28T17:23:09+08:00",
+    "updated_at": "2026-12-29T09:05:20+08:00",
     "focus_areas": [
       "AI 安全与对齐",
       "云计算",
@@ -170,6 +185,24 @@
       "量子计算"
     ],
     "candidates": [
+      {
+        "name": "低空经济与无人机",
+        "count": 1,
+        "first_seen": "2026-12-29",
+        "last_seen": "2026-12-29",
+        "latest_headline": "美对古巴无人机打击：专家质疑目标只是廉价机型",
+        "latest_url": "https://www.petervijeh.com/projects/cuba-strike",
+        "latest_date": "2026-12-29"
+      },
+      {
+        "name": "公共卫生",
+        "count": 1,
+        "first_seen": "2026-12-29",
+        "last_seen": "2026-12-29",
+        "latest_headline": "看不见的远紫外线或让室内空气更安全",
+        "latest_url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+        "latest_date": "2026-12-29"
+      },
       {
         "name": "关键矿产",
         "count": 1,
@@ -223,6 +256,15 @@
         "latest_headline": "佛山「小红车」安全科普课堂招募小读者",
         "latest_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUXBfcUw5TWlBVlk4emt6Njc2cWtYTHlsX3B1X25nMWRPY0dZUmhfVDNQTzUtZXZxeWRHV0R1ODlVNnRScEI3bks5UHhxQ3htWmtfMXpJeFRYb1U0S1ZnX2NQeE9iWUZVZVNsTUxVbzcyckJkWlEwY1RTSExoSDVUV2JsOHMyTXRy?oc=5",
         "latest_date": "2026-12-27"
+      },
+      {
+        "name": "科研基础设施",
+        "count": 1,
+        "first_seen": "2026-12-29",
+        "last_seen": "2026-12-29",
+        "latest_headline": "施普林格·自然遭网络攻击，Nature 等站点下线三天",
+        "latest_url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+        "latest_date": "2026-12-29"
       },
       {
         "name": "行星科学",
@@ -293,12 +335,12 @@
       },
       {
         "name": "汽车产业",
-        "count": 6,
+        "count": 8,
         "first_seen": "2026-12-26",
-        "last_seen": "2026-12-28",
-        "latest_headline": "史上最强 M：四电机纯电宝马 M3 下周首发，号称全面超越燃油版",
-        "latest_url": "https://www.ifanr.com/1704934?utm_source=rss&utm_medium=rss&utm_campaign",
-        "latest_date": "2026-12-28",
+        "last_seen": "2026-12-29",
+        "latest_headline": "比亚迪李柯：美国应邀请中国车企去造车",
+        "latest_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QUWczZk1qNEo5VnMxTzhDOWo4djhPQjZVSmZZekRtMVNRc2ZxX21Da0tvUnNxMm41alpZUGFpNWJWZXlOVG1nZ0RZOWhNM0s3bkVrSW4xVmM?oc=5",
+        "latest_date": "2026-12-29",
         "activated_at": "2026-12-26",
         "expires_at": "2027-01-09",
         "auto_feeds": [
@@ -307,12 +349,12 @@
       },
       {
         "name": "生态保护",
-        "count": 1,
+        "count": 2,
         "first_seen": "2026-12-26",
-        "last_seen": "2026-12-26",
-        "latest_headline": "全新世贝类钻食捕食频率研究，为保护古生物学立基线",
-        "latest_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EcmhUOXRpUTRnY3M3cFgxU28xaWNZcm9sVjJadmVWVmctMGllZVY1WkpFT0dqeERIMzk5Y1ZJZWprUHoyeE5HRW1fR3kzUHA0bXJNOHk4X2JSSFpIWWU2WmYzWGlFOGVWWFlBNVVR?oc=5",
-        "latest_date": "2026-12-26",
+        "last_seen": "2026-12-29",
+        "latest_headline": "太湖与青海湖展开生态保护对话",
+        "latest_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU1RZUkxRemhBTTBXLU41Z3VkVGp5ZU1lY1AyTm9LZ1JFZTNtVnFlMUF4cGcweE5tTl9nb0pwWThoVzZ5VFJ0RGk2cV9JMGVBeGZnZzFERXFoTm9fM29lWXNyUzZEQlVWYmgwSDlBV0M1SWhRZGlyZElMN0Z5eUlyMklZUzFhWXBS?oc=5",
+        "latest_date": "2026-12-29",
         "activated_at": "2026-12-26",
         "expires_at": "2027-01-09",
         "auto_feeds": [

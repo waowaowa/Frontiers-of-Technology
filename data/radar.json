@@ -28,8 +28,8 @@
     "生物医药": {
       "name": "生物医药",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-27",
-      "count": 2,
+      "last_seen": "2026-12-29",
+      "count": 4,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -42,6 +42,18 @@
           "signal_id": "ca2c63a5590a1",
           "headline": "研究：用户一反驳，AI 聊天机器人就放弃安全医疗建议",
           "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "cacff034bb9ee",
+          "headline": "看不见的远紫外线或让室内空气更安全",
+          "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "ce8592df635a0",
+          "headline": "科学家把鱼细胞改造成激光器",
+          "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/"
         }
       ],
       "status": "tracked",
@@ -50,8 +62,8 @@
     "AI 安全与对齐": {
       "name": "AI 安全与对齐",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-28",
-      "count": 9,
+      "last_seen": "2026-12-29",
+      "count": 10,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -106,6 +118,12 @@
           "signal_id": "c44d61201e927",
           "headline": "谷歌为 Gemini 加护栏：防止其削弱密码学，触碰数学红线直接拒答",
           "url": "https://www.qbitai.com/2026/12/519945.html"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "c89a3a6fec923",
+          "headline": "猜词游戏能否给AI设速限？Perplexity 提出能力测量新法",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
         }
       ],
       "status": "tracked",
@@ -114,8 +132,8 @@
     "大模型": {
       "name": "大模型",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-28",
-      "count": 4,
+      "last_seen": "2026-12-29",
+      "count": 5,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -140,6 +158,12 @@
           "signal_id": "ced6f12299513",
           "headline": "JiuwenRouter 夺得模型路由双榜第一，成本最高降 66.5%",
           "url": "https://www.qbitai.com/2026/12/519915.html"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "c89a3a6fec923",
+          "headline": "猜词游戏能否给AI设速限？Perplexity 提出能力测量新法",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
         }
       ],
       "status": "tracked",
@@ -198,8 +222,8 @@
     "网络安全": {
       "name": "网络安全",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-28",
-      "count": 5,
+      "last_seen": "2026-12-29",
+      "count": 7,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -230,6 +254,18 @@
           "signal_id": "cfbba19c6832d",
           "headline": "亚利桑那大学发生网络安全事件，系统下线",
           "url": "https://it.arizona.edu/incident"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "c35799d0e9f4d",
+          "headline": "施普林格·自然遭网络攻击，Nature 等站点下线三天",
+          "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "ca5afb46d3620",
+          "headline": "AI 2027年给打工人的礼物：更多等着补的安全漏洞",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
         }
       ],
       "status": "tracked",
@@ -288,8 +324,8 @@
     "消费电子": {
       "name": "消费电子",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-28",
-      "count": 10,
+      "last_seen": "2026-12-29",
+      "count": 11,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -350,6 +386,12 @@
           "signal_id": "cce8e40abb6cb",
           "headline": "当 AI 成为密码学「破壁人」，手机安全的底牌是什么",
           "url": "https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "cffca1c17f501",
+          "headline": "Apple Watch Series 12 回落至最佳价位",
+          "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale"
         }
       ],
       "status": "tracked",
@@ -358,8 +400,8 @@
     "社会与伦理": {
       "name": "社会与伦理",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-28",
-      "count": 6,
+      "last_seen": "2026-12-29",
+      "count": 8,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -396,6 +438,18 @@
           "signal_id": "cd026d5f2b16f",
           "headline": "HN 热帖《I'm Exhausted》：作者说知道不该把一切归咎于 AI",
           "url": "https://news.ycombinator.com/item?id=51083345"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "c1ade9793ca89",
+          "headline": "监管把六旗过山车脑损伤归咎于乘客",
+          "url": "https://lamaterial.com/p/x2-six-flags-investigation"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "cf1b3e2d559d8",
+          "headline": "Science News 编辑评出2026年最值得读报道",
+          "url": "https://www.science.org/content/article/most-compelling-cite-science-cite-news-stories-2026-picked-our-editors"
         }
       ],
       "status": "tracked",
@@ -404,8 +458,8 @@
     "人工智能": {
       "name": "人工智能",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-28",
-      "count": 16,
+      "last_seen": "2026-12-29",
+      "count": 18,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -502,6 +556,18 @@
           "signal_id": "ced6f12299513",
           "headline": "JiuwenRouter 夺得模型路由双榜第一，成本最高降 66.5%",
           "url": "https://www.qbitai.com/2026/12/519915.html"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "ca5afb46d3620",
+          "headline": "AI 2027年给打工人的礼物：更多等着补的安全漏洞",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "cf1b3e2d559d8",
+          "headline": "Science News 编辑评出2026年最值得读报道",
+          "url": "https://www.science.org/content/article/most-compelling-cite-science-cite-news-stories-2026-picked-our-editors"
         }
       ],
       "status": "tracked",
@@ -642,8 +708,8 @@
     "汽车产业": {
       "name": "汽车产业",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28",
-      "count": 6,
+      "last_seen": "2026-12-29",
+      "count": 8,
       "mentions": [
         {
           "date": "2026-12-26",
@@ -680,6 +746,18 @@
           "signal_id": "c903a7527e892",
           "headline": "史上最强 M：四电机纯电宝马 M3 下周首发，号称全面超越燃油版",
           "url": "https://www.ifanr.com/1704934?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "c5803738099b9",
+          "headline": "智驾供应商转做两轮车生意",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lZTZPT2poaW1XRkczOU1QZ3pTRnFZYWhKMVhXZW1ONHQtLUhuTWpna2pZS2JLWlQyZ1gzSFB6Y1dJZy1fa1hfVjV4cVBWOTQ?oc=5"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "cd79ad36ab72d",
+          "headline": "比亚迪李柯：美国应邀请中国车企去造车",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QUWczZk1qNEo5VnMxTzhDOWo4djhPQjZVSmZZekRtMVNRc2ZxX21Da0tvUnNxMm41alpZUGFpNWJWZXlOVG1nZ0RZOWhNM0s3bkVrSW4xVmM?oc=5"
         }
       ],
       "status": "active",
@@ -692,8 +770,8 @@
     "科技政策与监管": {
       "name": "科技政策与监管",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28",
-      "count": 5,
+      "last_seen": "2026-12-29",
+      "count": 10,
       "mentions": [
         {
           "date": "2026-12-26",
@@ -724,6 +802,36 @@
           "signal_id": "c9c96e181c491",
           "headline": "特朗普警告共和党：芯片出口法案或使台海冲突「不可避免」",
           "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "c15b7a4e9afca",
+          "headline": "特朗普拒签强化AI芯片出口管制法案，但将默许其生效",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "c1ade9793ca89",
+          "headline": "监管把六旗过山车脑损伤归咎于乘客",
+          "url": "https://lamaterial.com/p/x2-six-flags-investigation"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "cc1e338e4e327",
+          "headline": "特朗普力挺煤炭未见效，美国煤电同比降逾6%",
+          "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "ccdf327fc9e8c",
+          "headline": "美对古巴无人机打击：专家质疑目标只是廉价机型",
+          "url": "https://www.petervijeh.com/projects/cuba-strike"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "cd79ad36ab72d",
+          "headline": "比亚迪李柯：美国应邀请中国车企去造车",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QUWczZk1qNEo5VnMxTzhDOWo4djhPQjZVSmZZekRtMVNRc2ZxX21Da0tvUnNxMm41alpZUGFpNWJWZXlOVG1nZ0RZOWhNM0s3bkVrSW4xVmM?oc=5"
         }
       ],
       "status": "tracked",
@@ -768,14 +876,20 @@
     "生态保护": {
       "name": "生态保护",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "count": 1,
+      "last_seen": "2026-12-29",
+      "count": 2,
       "mentions": [
         {
           "date": "2026-12-26",
           "signal_id": "c33bccb1df55e",
           "headline": "全新世贝类钻食捕食频率研究，为保护古生物学立基线",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EcmhUOXRpUTRnY3M3cFgxU28xaWNZcm9sVjJadmVWVmctMGllZVY1WkpFT0dqeERIMzk5Y1ZJZWprUHoyeE5HRW1fR3kzUHA0bXJNOHk4X2JSSFpIWWU2WmYzWGlFOGVWWFlBNVVR?oc=5"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "cda5ed125ead0",
+          "headline": "太湖与青海湖展开生态保护对话",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU1RZUkxRemhBTTBXLU41Z3VkVGp5ZU1lY1AyTm9LZ1JFZTNtVnFlMUF4cGcweE5tTl9nb0pwWThoVzZ5VFJ0RGk2cV9JMGVBeGZnZzFERXFoTm9fM29lWXNyUzZEQlVWYmgwSDlBV0M1SWhRZGlyZElMN0Z5eUlyMklZUzFhWXBS?oc=5"
         }
       ],
       "status": "active",
@@ -788,8 +902,8 @@
     "航天与太空": {
       "name": "航天与太空",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28",
-      "count": 4,
+      "last_seen": "2026-12-29",
+      "count": 5,
       "mentions": [
         {
           "date": "2026-12-26",
@@ -814,6 +928,12 @@
           "signal_id": "ccadc1ac0ae3d",
           "headline": "Space.com 选出 2026 年 6 张读者天文摄影作品",
           "url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "c159ea79d8866",
+          "headline": "2027年航天前瞻：太空时代将满70年",
+          "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
         }
       ],
       "status": "tracked",
@@ -854,14 +974,20 @@
     "自动驾驶": {
       "name": "自动驾驶",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "count": 1,
+      "last_seen": "2026-12-29",
+      "count": 2,
       "mentions": [
         {
           "date": "2026-12-27",
           "signal_id": "c4d3d663ceef3",
           "headline": "柳州高新区智能驾驶新赛道入选国家级名单，广西唯一",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15VFpNcnRCVG9QOXpKeHVlaXlKdnQteUw5YjNiQ0FadEZDQk1oUEt4N3VLaUZyY01mcnJBMU9LR3J5WWxoMFRaUnBucVY0UTJvRXd4S3pkX3BuVF9udUU2Uw?oc=5"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "c5803738099b9",
+          "headline": "智驾供应商转做两轮车生意",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lZTZPT2poaW1XRkczOU1QZ3pTRnFZYWhKMVhXZW1ONHQtLUhuTWpna2pZS2JLWlQyZ1gzSFB6Y1dJZy1fa1hfVjV4cVBWOTQ?oc=5"
         }
       ],
       "status": "tracked",
@@ -902,14 +1028,20 @@
     "芯片与半导体": {
       "name": "芯片与半导体",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "count": 1,
+      "last_seen": "2026-12-29",
+      "count": 2,
       "mentions": [
         {
           "date": "2026-12-28",
           "signal_id": "c9c96e181c491",
           "headline": "特朗普警告共和党：芯片出口法案或使台海冲突「不可避免」",
           "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "c15b7a4e9afca",
+          "headline": "特朗普拒签强化AI芯片出口管制法案，但将默许其生效",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
         }
       ],
       "status": "tracked",
@@ -946,7 +1078,87 @@
       ],
       "status": "candidate",
       "auto_feeds": []
+    },
+    "科研基础设施": {
+      "name": "科研基础设施",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "c35799d0e9f4d",
+          "headline": "施普林格·自然遭网络攻击，Nature 等站点下线三天",
+          "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack"
+        }
+      ],
+      "status": "candidate",
+      "auto_feeds": []
+    },
+    "低空经济与无人机": {
+      "name": "低空经济与无人机",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "ccdf327fc9e8c",
+          "headline": "美对古巴无人机打击：专家质疑目标只是廉价机型",
+          "url": "https://www.petervijeh.com/projects/cuba-strike"
+        }
+      ],
+      "status": "candidate",
+      "auto_feeds": []
+    },
+    "能源与核聚变": {
+      "name": "能源与核聚变",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "cc1e338e4e327",
+          "headline": "特朗普力挺煤炭未见效，美国煤电同比降逾6%",
+          "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
+        }
+      ],
+      "status": "tracked",
+      "auto_feeds": []
+    },
+    "公共卫生": {
+      "name": "公共卫生",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "cacff034bb9ee",
+          "headline": "看不见的远紫外线或让室内空气更安全",
+          "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+        }
+      ],
+      "status": "candidate",
+      "auto_feeds": []
+    },
+    "材料科学": {
+      "name": "材料科学",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "ce8592df635a0",
+          "headline": "科学家把鱼细胞改造成激光器",
+          "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/"
+        }
+      ],
+      "status": "tracked",
+      "auto_feeds": []
     }
   },
-  "updated_at": "2026-12-28T17:23:09+08:00"
+  "updated_at": "2026-12-29T09:05:20+08:00"
 }

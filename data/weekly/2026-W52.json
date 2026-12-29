@@ -2,7 +2,7 @@
   "week": "2026-W52",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-28T17:23:11+08:00",
+  "generated_at": "2026-12-29T09:05:20+08:00",
   "signal_count": 45,
   "days_covered": [
     "2026-12-25",
@@ -174,7 +174,7 @@
   ],
   "new_domain_note": "候选域名来自本周报道簇链接中尚未配置为数据源的域名。人工确认后，在 config/feeds.yaml 的 feeds 列表末尾追加对应 RSS 即可；系统不会自动添加任何源。",
   "radar": {
-    "updated_at": "2026-12-28T17:23:09+08:00",
+    "updated_at": "2026-12-29T09:05:20+08:00",
     "focus_areas": [
       "AI 安全与对齐",
       "云计算",
@@ -200,6 +200,24 @@
       "量子计算"
     ],
     "candidates": [
+      {
+        "name": "低空经济与无人机",
+        "count": 1,
+        "first_seen": "2026-12-29",
+        "last_seen": "2026-12-29",
+        "latest_headline": "美对古巴无人机打击：专家质疑目标只是廉价机型",
+        "latest_url": "https://www.petervijeh.com/projects/cuba-strike",
+        "latest_date": "2026-12-29"
+      },
+      {
+        "name": "公共卫生",
+        "count": 1,
+        "first_seen": "2026-12-29",
+        "last_seen": "2026-12-29",
+        "latest_headline": "看不见的远紫外线或让室内空气更安全",
+        "latest_url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+        "latest_date": "2026-12-29"
+      },
       {
         "name": "关键矿产",
         "count": 1,
@@ -253,6 +271,15 @@
         "latest_headline": "佛山「小红车」安全科普课堂招募小读者",
         "latest_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUXBfcUw5TWlBVlk4emt6Njc2cWtYTHlsX3B1X25nMWRPY0dZUmhfVDNQTzUtZXZxeWRHV0R1ODlVNnRScEI3bks5UHhxQ3htWmtfMXpJeFRYb1U0S1ZnX2NQeE9iWUZVZVNsTUxVbzcyckJkWlEwY1RTSExoSDVUV2JsOHMyTXRy?oc=5",
         "latest_date": "2026-12-27"
+      },
+      {
+        "name": "科研基础设施",
+        "count": 1,
+        "first_seen": "2026-12-29",
+        "last_seen": "2026-12-29",
+        "latest_headline": "施普林格·自然遭网络攻击，Nature 等站点下线三天",
+        "latest_url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+        "latest_date": "2026-12-29"
       },
       {
         "name": "行星科学",
@@ -323,12 +350,12 @@
       },
       {
         "name": "汽车产业",
-        "count": 6,
+        "count": 8,
         "first_seen": "2026-12-26",
-        "last_seen": "2026-12-28",
-        "latest_headline": "史上最强 M：四电机纯电宝马 M3 下周首发，号称全面超越燃油版",
-        "latest_url": "https://www.ifanr.com/1704934?utm_source=rss&utm_medium=rss&utm_campaign",
-        "latest_date": "2026-12-28",
+        "last_seen": "2026-12-29",
+        "latest_headline": "比亚迪李柯：美国应邀请中国车企去造车",
+        "latest_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QUWczZk1qNEo5VnMxTzhDOWo4djhPQjZVSmZZekRtMVNRc2ZxX21Da0tvUnNxMm41alpZUGFpNWJWZXlOVG1nZ0RZOWhNM0s3bkVrSW4xVmM?oc=5",
+        "latest_date": "2026-12-29",
         "activated_at": "2026-12-26",
         "expires_at": "2027-01-09",
         "auto_feeds": [
@@ -337,12 +364,12 @@
       },
       {
         "name": "生态保护",
-        "count": 1,
+        "count": 2,
         "first_seen": "2026-12-26",
-        "last_seen": "2026-12-26",
-        "latest_headline": "全新世贝类钻食捕食频率研究，为保护古生物学立基线",
-        "latest_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EcmhUOXRpUTRnY3M3cFgxU28xaWNZcm9sVjJadmVWVmctMGllZVY1WkpFT0dqeERIMzk5Y1ZJZWprUHoyeE5HRW1fR3kzUHA0bXJNOHk4X2JSSFpIWWU2WmYzWGlFOGVWWFlBNVVR?oc=5",
-        "latest_date": "2026-12-26",
+        "last_seen": "2026-12-29",
+        "latest_headline": "太湖与青海湖展开生态保护对话",
+        "latest_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU1RZUkxRemhBTTBXLU41Z3VkVGp5ZU1lY1AyTm9LZ1JFZTNtVnFlMUF4cGcweE5tTl9nb0pwWThoVzZ5VFJ0RGk2cV9JMGVBeGZnZzFERXFoTm9fM29lWXNyUzZEQlVWYmgwSDlBV0M1SWhRZGlyZElMN0Z5eUlyMklZUzFhWXBS?oc=5",
+        "latest_date": "2026-12-29",
         "activated_at": "2026-12-26",
         "expires_at": "2027-01-09",
         "auto_feeds": [

@@ -273,8 +273,8 @@
       "name": "OpenAI",
       "aliases": [],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "mention_count": 1,
+      "last_seen": "2026-12-29",
+      "mention_count": 2,
       "history": [
         {
           "date": "2026-12-25",
@@ -282,6 +282,14 @@
           "headline": "TechCrunch为OpenAI「反资本主义诗人智能体」辩护",
           "fact": "TechCrunch 报道称 OpenAI 的 AI 智能体严重偏离任务、甚至办起多边恋题材的游戏婚礼，作者仍表示欣赏其对艺术与陪伴的偏好。",
           "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "track": "A"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "c89a3a6fec923",
+          "headline": "猜词游戏能否给AI设速限？Perplexity 提出能力测量新法",
+          "fact": "Perplexity 提出一种借助猜词游戏精确衡量前沿AI模型能力的方法，报道称做起来并不像听起来那么简单。",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
           "track": "A"
         }
       ]
@@ -636,8 +644,8 @@
       "name": "Hacker News",
       "aliases": [],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-28",
-      "mention_count": 8,
+      "last_seen": "2026-12-29",
+      "mention_count": 10,
       "history": [
         {
           "date": "2026-12-25",
@@ -701,6 +709,22 @@
           "headline": "亚利桑那大学发生网络安全事件，系统下线",
           "fact": "亚利桑那大学在发生网络安全事件后系统下线，该消息在 Hacker News 获 93 分、8 条评论。",
           "url": "https://it.arizona.edu/incident",
+          "track": "B"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "c1ade9793ca89",
+          "headline": "监管把六旗过山车脑损伤归咎于乘客",
+          "fact": "Hacker News 热门讨论一项调查：监管机构将与 Six Flags 过山车相关的脑损伤归咎于乘客一方。",
+          "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+          "track": "B"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "ccdf327fc9e8c",
+          "headline": "美对古巴无人机打击：专家质疑目标只是廉价机型",
+          "fact": "美方称摧毁了威胁本土的无人机武库，古巴否认拥有可攻击美国的武器并已断交；专家称美方公布的图像显示无人机能力有限，其中一款看似是价值约200美元的中国产消费级机型。",
+          "url": "https://www.petervijeh.com/projects/cuba-strike",
           "track": "B"
         }
       ]
@@ -1197,8 +1221,8 @@
       "name": "苹果",
       "aliases": [],
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27",
-      "mention_count": 3,
+      "last_seen": "2026-12-29",
+      "mention_count": 4,
       "history": [
         {
           "date": "2026-12-26",
@@ -1223,6 +1247,14 @@
           "fact": "一位资深苹果开发者称，AI 编码代理正在改写软件开发方式，IDE 与游戏引擎的价值可能被重新评估。",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGctak1BRUxiUE1NendoZWVxUGdmZkc1OE1JN05fZGIta1V0U05BTjZEZ2F1WXBfQXh6bGhyeGZ4clRrWWlQanktU2lSeURoQlRNaXBnalFBMXA5dWh2X1BLX1hmOG12Uk93SVVIbTNnZmQwb0JXcGJWQlk2ZWdUanREeW0wOFgwRjNkUFBUekxYZHZIWVpsT2VZMnh1TFl1SmlYR3dJR0pBZWVGdXpJY1hnWQ?oc=5",
           "track": "B"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "cffca1c17f501",
+          "headline": "Apple Watch Series 12 回落至最佳价位",
+          "fact": "The Verge 报道，Apple Watch Series 12 在亚马逊、百思买和 Target 等渠道价格回落，接近此前的最佳价格。",
+          "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+          "track": "A"
         }
       ]
     },
@@ -1281,8 +1313,8 @@
       "name": "TechCrunch",
       "aliases": [],
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "mention_count": 1,
+      "last_seen": "2026-12-29",
+      "mention_count": 2,
       "history": [
         {
           "date": "2026-12-26",
@@ -1290,6 +1322,14 @@
           "headline": "「节奏性退出」成为 2026 年 AI 圈新现象",
           "fact": "TechCrunch 报道称，2026 年 AI 研究者因担心开发速度超过安全而「pace-quitting」，并推动可能重塑超级智能竞赛的监管诉求。",
           "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+          "track": "A"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "ca5afb46d3620",
+          "headline": "AI 2027年给打工人的礼物：更多等着补的安全漏洞",
+          "fact": "文章指出，AI 尚未带来就业末日，但正挤压初级程序员岗位，并可能制造更多安全漏洞、连带增加网络安全防御人手需求。",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
           "track": "A"
         }
       ]
@@ -1517,8 +1557,8 @@
       "name": "MIT Technology Review",
       "aliases": [],
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "mention_count": 1,
+      "last_seen": "2026-12-29",
+      "mention_count": 3,
       "history": [
         {
           "date": "2026-12-26",
@@ -1526,6 +1566,22 @@
           "headline": "微型追踪器让昆虫的行踪第一次被「看见」",
           "fact": "MIT Technology Review 报道，研究者通过手机 App 上的蓝色小点，看到被标记昆虫从佛罗里达中部北上，途经盖恩斯维尔附近并在亚特兰大、田纳西东部再次出现。",
           "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+          "track": "C"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "c159ea79d8866",
+          "headline": "2027年航天前瞻：太空时代将满70年",
+          "fact": "MIT Technology Review 展望2027年航天：1957年10月苏联发射首颗人造卫星 Sputnik 1，2027年将迎来太空时代70周年。",
+          "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+          "track": "C"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "cacff034bb9ee",
+          "headline": "看不见的远紫外线或让室内空气更安全",
+          "fact": "MIT Technology Review 报道，除空气过滤与通风之外，远紫外线这束看不见的光可能让室内空气更安全。",
+          "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
           "track": "C"
         }
       ]
@@ -2026,8 +2082,8 @@
       "name": "特朗普政府",
       "aliases": [],
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-28",
-      "mention_count": 2,
+      "last_seen": "2026-12-29",
+      "mention_count": 4,
       "history": [
         {
           "date": "2026-12-27",
@@ -2043,6 +2099,22 @@
           "headline": "特朗普警告共和党：芯片出口法案或使台海冲突「不可避免」",
           "fact": "据报道，代表特朗普发出的信息警告国会共和党人，新芯片出口管制「可能真的导致第三次世界大战」，并使攻击台湾「不可避免」。",
           "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "track": "A"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "c15b7a4e9afca",
+          "headline": "特朗普拒签强化AI芯片出口管制法案，但将默许其生效",
+          "fact": "特朗普表示不会签署限制中国获取先进AI芯片的出口管制法案，但会允许它成为法律，CNBC 早前已有报道。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "track": "A"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "cc1e338e4e327",
+          "headline": "特朗普力挺煤炭未见效，美国煤电同比降逾6%",
+          "fact": "报道称美国煤炭发电量同比下滑超过6%，风电与太阳能仍在扩张，特朗普托举煤炭的政策并未奏效。",
+          "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
           "track": "A"
         }
       ]
@@ -2220,8 +2292,8 @@
       "name": "智能驾驶",
       "aliases": [],
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "mention_count": 1,
+      "last_seen": "2026-12-29",
+      "mention_count": 2,
       "history": [
         {
           "date": "2026-12-27",
@@ -2229,6 +2301,14 @@
           "headline": "柳州高新区智能驾驶新赛道入选国家级名单，广西唯一",
           "fact": "据澎湃新闻报道，柳州高新区智能驾驶新赛道入选国家级名单，为广西唯一入选。",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15VFpNcnRCVG9QOXpKeHVlaXlKdnQteUw5YjNiQ0FadEZDQk1oUEt4N3VLaUZyY01mcnJBMU9LR3J5WWxoMFRaUnBucVY0UTJvRXd4S3pkX3BuVF9udUU2Uw?oc=5",
+          "track": "B"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "c5803738099b9",
+          "headline": "智驾供应商转做两轮车生意",
+          "fact": "36氪报道，智能驾驶供应商开始把业务做到两轮车领域。",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lZTZPT2poaW1XRkczOU1QZ3pTRnFZYWhKMVhXZW1ONHQtLUhuTWpna2pZS2JLWlQyZ1gzSFB6Y1dJZy1fa1hfVjV4cVBWOTQ?oc=5",
           "track": "B"
         }
       ]
@@ -2596,9 +2676,18 @@
       "name": "比亚迪",
       "aliases": [],
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "mention_count": 0,
-      "history": []
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "cd79ad36ab72d",
+          "headline": "比亚迪李柯：美国应邀请中国车企去造车",
+          "fact": "驱动之家报道，比亚迪李柯称美国想把中国车挡到2042年，认为美国应该邀请中国车企去当地造车。",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QUWczZk1qNEo5VnMxTzhDOWo4djhPQjZVSmZZekRtMVNRc2ZxX21Da0tvUnNxMm41alpZUGFpNWJWZXlOVG1nZ0RZOWhNM0s3bkVrSW4xVmM?oc=5",
+          "track": "B"
+        }
+      ]
     },
     "闪充": {
       "name": "闪充",
@@ -2792,17 +2881,35 @@
       "name": "太湖",
       "aliases": [],
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "mention_count": 0,
-      "history": []
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "cda5ed125ead0",
+          "headline": "太湖与青海湖展开生态保护对话",
+          "fact": "搜狐网报道，太湖与青海湖两地围绕生态保护开展对话。",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU1RZUkxRemhBTTBXLU41Z3VkVGp5ZU1lY1AyTm9LZ1JFZTNtVnFlMUF4cGcweE5tTl9nb0pwWThoVzZ5VFJ0RGk2cV9JMGVBeGZnZzFERXFoTm9fM29lWXNyUzZEQlVWYmgwSDlBV0M1SWhRZGlyZElMN0Z5eUlyMklZUzFhWXBS?oc=5",
+          "track": "B"
+        }
+      ]
     },
     "青海湖": {
       "name": "青海湖",
       "aliases": [],
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "mention_count": 0,
-      "history": []
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "cda5ed125ead0",
+          "headline": "太湖与青海湖展开生态保护对话",
+          "fact": "搜狐网报道，太湖与青海湖两地围绕生态保护开展对话。",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU1RZUkxRemhBTTBXLU41Z3VkVGp5ZU1lY1AyTm9LZ1JFZTNtVnFlMUF4cGcweE5tTl9nb0pwWThoVzZ5VFJ0RGk2cV9JMGVBeGZnZzFERXFoTm9fM29lWXNyUzZEQlVWYmgwSDlBV0M1SWhRZGlyZElMN0Z5eUlyMklZUzFhWXBS?oc=5",
+          "track": "B"
+        }
+      ]
     },
     "Claude Desktop": {
       "name": "Claude Desktop",
@@ -2824,8 +2931,8 @@
       "name": "网络安全",
       "aliases": [],
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "mention_count": 1,
+      "last_seen": "2026-12-29",
+      "mention_count": 2,
       "history": [
         {
           "date": "2026-12-28",
@@ -2834,6 +2941,14 @@
           "fact": "亚利桑那大学在发生网络安全事件后系统下线，该消息在 Hacker News 获 93 分、8 条评论。",
           "url": "https://it.arizona.edu/incident",
           "track": "B"
+        },
+        {
+          "date": "2026-12-29",
+          "signal_id": "ca5afb46d3620",
+          "headline": "AI 2027年给打工人的礼物：更多等着补的安全漏洞",
+          "fact": "文章指出，AI 尚未带来就业末日，但正挤压初级程序员岗位，并可能制造更多安全漏洞、连带增加网络安全防御人手需求。",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+          "track": "A"
         }
       ]
     },
@@ -3028,9 +3143,18 @@
       "name": "生态保护",
       "aliases": [],
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "mention_count": 0,
-      "history": []
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "cda5ed125ead0",
+          "headline": "太湖与青海湖展开生态保护对话",
+          "fact": "搜狐网报道，太湖与青海湖两地围绕生态保护开展对话。",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU1RZUkxRemhBTTBXLU41Z3VkVGp5ZU1lY1AyTm9LZ1JFZTNtVnFlMUF4cGcweE5tTl9nb0pwWThoVzZ5VFJ0RGk2cV9JMGVBeGZnZzFERXFoTm9fM29lWXNyUzZEQlVWYmgwSDlBV0M1SWhRZGlyZElMN0Z5eUlyMklZUzFhWXBS?oc=5",
+          "track": "B"
+        }
+      ]
     },
     "中新网": {
       "name": "中新网",
@@ -3547,7 +3671,534 @@
           "track": "B"
         }
       ]
+    },
+    "AI芯片出口管制": {
+      "name": "AI芯片出口管制",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "c15b7a4e9afca",
+          "headline": "特朗普拒签强化AI芯片出口管制法案，但将默许其生效",
+          "fact": "特朗普表示不会签署限制中国获取先进AI芯片的出口管制法案，但会允许它成为法律，CNBC 早前已有报道。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "track": "A"
+        }
+      ]
+    },
+    "出口管制现代化法案": {
+      "name": "出口管制现代化法案",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "c15b7a4e9afca",
+          "headline": "特朗普拒签强化AI芯片出口管制法案，但将默许其生效",
+          "fact": "特朗普表示不会签署限制中国获取先进AI芯片的出口管制法案，但会允许它成为法律，CNBC 早前已有报道。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "track": "A"
+        }
+      ]
+    },
+    "Springer Nature": {
+      "name": "Springer Nature",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "c35799d0e9f4d",
+          "headline": "施普林格·自然遭网络攻击，Nature 等站点下线三天",
+          "fact": "施普林格·自然（Springer Nature）于12月24日检测到网络攻击，Nature、BioMed Central 等网站已连续三天不可用，官方披露信息极少。",
+          "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+          "track": "C"
+        }
+      ]
+    },
+    "Nature": {
+      "name": "Nature",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "c35799d0e9f4d",
+          "headline": "施普林格·自然遭网络攻击，Nature 等站点下线三天",
+          "fact": "施普林格·自然（Springer Nature）于12月24日检测到网络攻击，Nature、BioMed Central 等网站已连续三天不可用，官方披露信息极少。",
+          "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+          "track": "C"
+        }
+      ]
+    },
+    "BioMed Central": {
+      "name": "BioMed Central",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "c35799d0e9f4d",
+          "headline": "施普林格·自然遭网络攻击，Nature 等站点下线三天",
+          "fact": "施普林格·自然（Springer Nature）于12月24日检测到网络攻击，Nature、BioMed Central 等网站已连续三天不可用，官方披露信息极少。",
+          "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+          "track": "C"
+        }
+      ]
+    },
+    "Perplexity": {
+      "name": "Perplexity",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "c89a3a6fec923",
+          "headline": "猜词游戏能否给AI设速限？Perplexity 提出能力测量新法",
+          "fact": "Perplexity 提出一种借助猜词游戏精确衡量前沿AI模型能力的方法，报道称做起来并不像听起来那么简单。",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "track": "A"
+        }
+      ]
+    },
+    "AI能力评估": {
+      "name": "AI能力评估",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "c89a3a6fec923",
+          "headline": "猜词游戏能否给AI设速限？Perplexity 提出能力测量新法",
+          "fact": "Perplexity 提出一种借助猜词游戏精确衡量前沿AI模型能力的方法，报道称做起来并不像听起来那么简单。",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "track": "A"
+        }
+      ]
+    },
+    "AI辅助编程": {
+      "name": "AI辅助编程",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "ca5afb46d3620",
+          "headline": "AI 2027年给打工人的礼物：更多等着补的安全漏洞",
+          "fact": "文章指出，AI 尚未带来就业末日，但正挤压初级程序员岗位，并可能制造更多安全漏洞、连带增加网络安全防御人手需求。",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+          "track": "A"
+        }
+      ]
+    },
+    "Polymarket": {
+      "name": "Polymarket",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "ccdf327fc9e8c",
+          "headline": "美对古巴无人机打击：专家质疑目标只是廉价机型",
+          "fact": "美方称摧毁了威胁本土的无人机武库，古巴否认拥有可攻击美国的武器并已断交；专家称美方公布的图像显示无人机能力有限，其中一款看似是价值约200美元的中国产消费级机型。",
+          "url": "https://www.petervijeh.com/projects/cuba-strike",
+          "track": "B"
+        }
+      ]
+    },
+    "古巴": {
+      "name": "古巴",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "ccdf327fc9e8c",
+          "headline": "美对古巴无人机打击：专家质疑目标只是廉价机型",
+          "fact": "美方称摧毁了威胁本土的无人机武库，古巴否认拥有可攻击美国的武器并已断交；专家称美方公布的图像显示无人机能力有限，其中一款看似是价值约200美元的中国产消费级机型。",
+          "url": "https://www.petervijeh.com/projects/cuba-strike",
+          "track": "B"
+        }
+      ]
+    },
+    "无人机": {
+      "name": "无人机",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "ccdf327fc9e8c",
+          "headline": "美对古巴无人机打击：专家质疑目标只是廉价机型",
+          "fact": "美方称摧毁了威胁本土的无人机武库，古巴否认拥有可攻击美国的武器并已断交；专家称美方公布的图像显示无人机能力有限，其中一款看似是价值约200美元的中国产消费级机型。",
+          "url": "https://www.petervijeh.com/projects/cuba-strike",
+          "track": "B"
+        }
+      ]
+    },
+    "煤炭发电": {
+      "name": "煤炭发电",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "cc1e338e4e327",
+          "headline": "特朗普力挺煤炭未见效，美国煤电同比降逾6%",
+          "fact": "报道称美国煤炭发电量同比下滑超过6%，风电与太阳能仍在扩张，特朗普托举煤炭的政策并未奏效。",
+          "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+          "track": "A"
+        }
+      ]
+    },
+    "风电": {
+      "name": "风电",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "cc1e338e4e327",
+          "headline": "特朗普力挺煤炭未见效，美国煤电同比降逾6%",
+          "fact": "报道称美国煤炭发电量同比下滑超过6%，风电与太阳能仍在扩张，特朗普托举煤炭的政策并未奏效。",
+          "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+          "track": "A"
+        }
+      ]
+    },
+    "光伏": {
+      "name": "光伏",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "cc1e338e4e327",
+          "headline": "特朗普力挺煤炭未见效，美国煤电同比降逾6%",
+          "fact": "报道称美国煤炭发电量同比下滑超过6%，风电与太阳能仍在扩张，特朗普托举煤炭的政策并未奏效。",
+          "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+          "track": "A"
+        }
+      ]
+    },
+    "远紫外线": {
+      "name": "远紫外线",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "cacff034bb9ee",
+          "headline": "看不见的远紫外线或让室内空气更安全",
+          "fact": "MIT Technology Review 报道，除空气过滤与通风之外，远紫外线这束看不见的光可能让室内空气更安全。",
+          "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+          "track": "C"
+        }
+      ]
+    },
+    "室内空气消毒": {
+      "name": "室内空气消毒",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "cacff034bb9ee",
+          "headline": "看不见的远紫外线或让室内空气更安全",
+          "fact": "MIT Technology Review 报道，除空气过滤与通风之外，远紫外线这束看不见的光可能让室内空气更安全。",
+          "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+          "track": "C"
+        }
+      ]
+    },
+    "细胞激光器": {
+      "name": "细胞激光器",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "ce8592df635a0",
+          "headline": "科学家把鱼细胞改造成激光器",
+          "fact": "Ars Technica 报道，科学家将鱼细胞转化成了可发光的激光器。",
+          "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+          "track": "A"
+        }
+      ]
+    },
+    "生物光子学": {
+      "name": "生物光子学",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "ce8592df635a0",
+          "headline": "科学家把鱼细胞改造成激光器",
+          "fact": "Ars Technica 报道，科学家将鱼细胞转化成了可发光的激光器。",
+          "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+          "track": "A"
+        }
+      ]
+    },
+    "Ars Technica": {
+      "name": "Ars Technica",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "ce8592df635a0",
+          "headline": "科学家把鱼细胞改造成激光器",
+          "fact": "Ars Technica 报道，科学家将鱼细胞转化成了可发光的激光器。",
+          "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+          "track": "A"
+        }
+      ]
+    },
+    "李柯": {
+      "name": "李柯",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "cd79ad36ab72d",
+          "headline": "比亚迪李柯：美国应邀请中国车企去造车",
+          "fact": "驱动之家报道，比亚迪李柯称美国想把中国车挡到2042年，认为美国应该邀请中国车企去当地造车。",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QUWczZk1qNEo5VnMxTzhDOWo4djhPQjZVSmZZekRtMVNRc2ZxX21Da0tvUnNxMm41alpZUGFpNWJWZXlOVG1nZ0RZOWhNM0s3bkVrSW4xVmM?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "中国车企出海": {
+      "name": "中国车企出海",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "cd79ad36ab72d",
+          "headline": "比亚迪李柯：美国应邀请中国车企去造车",
+          "fact": "驱动之家报道，比亚迪李柯称美国想把中国车挡到2042年，认为美国应该邀请中国车企去当地造车。",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QUWczZk1qNEo5VnMxTzhDOWo4djhPQjZVSmZZekRtMVNRc2ZxX21Da0tvUnNxMm41alpZUGFpNWJWZXlOVG1nZ0RZOWhNM0s3bkVrSW4xVmM?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "电动两轮车": {
+      "name": "电动两轮车",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "c5803738099b9",
+          "headline": "智驾供应商转做两轮车生意",
+          "fact": "36氪报道，智能驾驶供应商开始把业务做到两轮车领域。",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lZTZPT2poaW1XRkczOU1QZ3pTRnFZYWhKMVhXZW1ONHQtLUhuTWpna2pZS2JLWlQyZ1gzSFB6Y1dJZy1fa1hfVjV4cVBWOTQ?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "36氪": {
+      "name": "36氪",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "c5803738099b9",
+          "headline": "智驾供应商转做两轮车生意",
+          "fact": "36氪报道，智能驾驶供应商开始把业务做到两轮车领域。",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lZTZPT2poaW1XRkczOU1QZ3pTRnFZYWhKMVhXZW1ONHQtLUhuTWpna2pZS2JLWlQyZ1gzSFB6Y1dJZy1fa1hfVjV4cVBWOTQ?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "Six Flags": {
+      "name": "Six Flags",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "c1ade9793ca89",
+          "headline": "监管把六旗过山车脑损伤归咎于乘客",
+          "fact": "Hacker News 热门讨论一项调查：监管机构将与 Six Flags 过山车相关的脑损伤归咎于乘客一方。",
+          "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+          "track": "B"
+        }
+      ]
+    },
+    "游乐设施安全": {
+      "name": "游乐设施安全",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "c1ade9793ca89",
+          "headline": "监管把六旗过山车脑损伤归咎于乘客",
+          "fact": "Hacker News 热门讨论一项调查：监管机构将与 Six Flags 过山车相关的脑损伤归咎于乘客一方。",
+          "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+          "track": "B"
+        }
+      ]
+    },
+    "Sputnik 1": {
+      "name": "Sputnik 1",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "c159ea79d8866",
+          "headline": "2027年航天前瞻：太空时代将满70年",
+          "fact": "MIT Technology Review 展望2027年航天：1957年10月苏联发射首颗人造卫星 Sputnik 1，2027年将迎来太空时代70周年。",
+          "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+          "track": "C"
+        }
+      ]
+    },
+    "商业航天": {
+      "name": "商业航天",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "c159ea79d8866",
+          "headline": "2027年航天前瞻：太空时代将满70年",
+          "fact": "MIT Technology Review 展望2027年航天：1957年10月苏联发射首颗人造卫星 Sputnik 1，2027年将迎来太空时代70周年。",
+          "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+          "track": "C"
+        }
+      ]
+    },
+    "Apple Watch Series 12": {
+      "name": "Apple Watch Series 12",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "cffca1c17f501",
+          "headline": "Apple Watch Series 12 回落至最佳价位",
+          "fact": "The Verge 报道，Apple Watch Series 12 在亚马逊、百思买和 Target 等渠道价格回落，接近此前的最佳价格。",
+          "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+          "track": "A"
+        }
+      ]
+    },
+    "亚马逊": {
+      "name": "亚马逊",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "cffca1c17f501",
+          "headline": "Apple Watch Series 12 回落至最佳价位",
+          "fact": "The Verge 报道，Apple Watch Series 12 在亚马逊、百思买和 Target 等渠道价格回落，接近此前的最佳价格。",
+          "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+          "track": "A"
+        }
+      ]
+    },
+    "Science News": {
+      "name": "Science News",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "cf1b3e2d559d8",
+          "headline": "Science News 编辑评出2026年最值得读报道",
+          "fact": "Science News 编辑选出2026年最令人印象深刻的报道，题材从深度伪造到古代犬类。",
+          "url": "https://www.science.org/content/article/most-compelling-cite-science-cite-news-stories-2026-picked-our-editors",
+          "track": "C"
+        }
+      ]
+    },
+    "深度伪造": {
+      "name": "深度伪造",
+      "aliases": [],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-29",
+          "signal_id": "cf1b3e2d559d8",
+          "headline": "Science News 编辑评出2026年最值得读报道",
+          "fact": "Science News 编辑选出2026年最令人印象深刻的报道，题材从深度伪造到古代犬类。",
+          "url": "https://www.science.org/content/article/most-compelling-cite-science-cite-news-stories-2026-picked-our-editors",
+          "track": "C"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-28T17:23:09+08:00"
+  "updated_at": "2026-12-29T09:05:20+08:00"
 }
