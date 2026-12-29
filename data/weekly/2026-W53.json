@@ -2,7 +2,7 @@
   "week": "2026-W53",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-29T09:05:20+08:00",
+  "generated_at": "2026-12-29T09:50:05+08:00",
   "signal_count": 30,
   "days_covered": [
     "2026-12-28",
@@ -14,7 +14,7 @@
     "C": 6
   },
   "wildcard_count": 2,
-  "summary": "本周（2026-12-28 至 2027-01-03）共收录 30 条信号，覆盖 2 天：宏观共识 12 条、早期信号 12 条、奇点探索 6 条；共涉及 80 个实体。 发现 3 个待审批的新源候选域名。",
+  "summary": "本周（2026-12-28 至 2027-01-03）共收录 30 条信号，覆盖 2 天：宏观共识 12 条、早期信号 12 条、奇点探索 6 条；共涉及 69 个实体。 发现 2 个待审批的新源候选域名。",
   "highlights": [
     {
       "id": "c44d61201e927",
@@ -37,7 +37,7 @@
       "track": "A",
       "track_name": "宏观共识",
       "headline": "科学家把鱼细胞改造成激光器",
-      "fact": "Ars Technica 报道，科学家将鱼细胞转化成了可发光的激光器。",
+      "fact": "Ars Technica报道，科学家将鱼细胞转化为可发光的激光器。",
       "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
       "source": {
         "id": "ars_technica",
@@ -47,16 +47,16 @@
       "wildcard": true
     },
     {
-      "id": "c35799d0e9f4d",
+      "id": "ce4f45ab82bef",
       "date": "2026-12-29",
       "track": "C",
       "track_name": "奇点探索",
-      "headline": "施普林格·自然遭网络攻击，Nature 等站点下线三天",
-      "fact": "施普林格·自然（Springer Nature）于12月24日检测到网络攻击，Nature、BioMed Central 等网站已连续三天不可用，官方披露信息极少。",
-      "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+      "headline": "类脑计算预计2027年进入消费级产品",
+      "fact": "IEEE Spectrum称，模仿大脑布线与低能耗特性的神经形态计算此前多停留在研究与细分应用，将在2027年走向消费级设备。",
+      "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
       "source": {
-        "id": "science_news",
-        "name": "Science News",
+        "id": "ieee_spectrum",
+        "name": "IEEE Spectrum",
         "lang": "en"
       },
       "wildcard": false
@@ -66,8 +66,8 @@
       "date": "2026-12-29",
       "track": "C",
       "track_name": "奇点探索",
-      "headline": "看不见的远紫外线或让室内空气更安全",
-      "fact": "MIT Technology Review 报道，除空气过滤与通风之外，远紫外线这束看不见的光可能让室内空气更安全。",
+      "headline": "MIT科技评论：远紫外线或让室内空气更安全",
+      "fact": "MIT科技评论报道，远紫外线被视为在空气过滤与通风之外，降低室内流感等呼吸道病毒传播风险的一条路径。",
       "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
       "source": {
         "id": "mit_tech_review",
@@ -81,8 +81,8 @@
       "date": "2026-12-29",
       "track": "C",
       "track_name": "奇点探索",
-      "headline": "2027年航天前瞻：太空时代将满70年",
-      "fact": "MIT Technology Review 展望2027年航天：1957年10月苏联发射首颗人造卫星 Sputnik 1，2027年将迎来太空时代70周年。",
+      "headline": "2027年将是太空时代70周年，MIT盘点下一年看点",
+      "fact": "MIT科技评论指出，2027年将迎来太空时代70周年——1957年10月苏联发射首颗人造卫星 Sputnik 1。",
       "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
       "source": {
         "id": "mit_tech_review",
@@ -98,10 +98,6 @@
       "count": 4
     },
     {
-      "name": "特朗普政府",
-      "count": 3
-    },
-    {
       "name": "密码学",
       "count": 2
     },
@@ -111,6 +107,10 @@
     },
     {
       "name": "网络安全",
+      "count": 2
+    },
+    {
+      "name": "东方财富",
       "count": 2
     },
     {
@@ -130,7 +130,7 @@
       "count": 1
     },
     {
-      "name": "台海",
+      "name": "特朗普政府",
       "count": 1
     }
   ],
@@ -143,23 +143,16 @@
       "example_date": "2026-12-28"
     },
     {
-      "domain": "petervijeh.com",
+      "domain": "stratosphereips.org",
       "count": 1,
-      "example_url": "https://www.petervijeh.com/projects/cuba-strike",
-      "example_title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
-      "example_date": "2026-12-29"
-    },
-    {
-      "domain": "lamaterial.com",
-      "count": 1,
-      "example_url": "https://lamaterial.com/p/x2-six-flags-investigation",
-      "example_title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+      "example_url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "example_title": "The recovery of the Morris Worm's original source code, after 38 years",
       "example_date": "2026-12-29"
     }
   ],
   "new_domain_note": "候选域名来自本周报道簇链接中尚未配置为数据源的域名。人工确认后，在 config/feeds.yaml 的 feeds 列表末尾追加对应 RSS 即可；系统不会自动添加任何源。",
   "radar": {
-    "updated_at": "2026-12-29T09:05:20+08:00",
+    "updated_at": "2026-12-29T09:50:04+08:00",
     "focus_areas": [
       "AI 安全与对齐",
       "云计算",
@@ -186,12 +179,12 @@
     ],
     "candidates": [
       {
-        "name": "低空经济与无人机",
+        "name": "乡村振兴",
         "count": 1,
         "first_seen": "2026-12-29",
         "last_seen": "2026-12-29",
-        "latest_headline": "美对古巴无人机打击：专家质疑目标只是廉价机型",
-        "latest_url": "https://www.petervijeh.com/projects/cuba-strike",
+        "latest_headline": "蔡伟在勐董镇刀董村调研：做强甜笋产业与生态保护",
+        "latest_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLVVGYmpzVDFTYjd0WHJQZTdKcEZwdGNRTHQ4TmVXdlE2OWlVb1V6d1VmLVZZa21lWEwzd0VzeDlTNzJDT0Y2Zmg2NkRUbmE5LVBiR01YdHBoWW5oZHBTN0ZIMHlEOW5relZZVm9iSXlCdFhjcnNZNEtRaTQ5enprdUVzeHM3bXhtOTZ3Wg?oc=5",
         "latest_date": "2026-12-29"
       },
       {
@@ -199,7 +192,7 @@
         "count": 1,
         "first_seen": "2026-12-29",
         "last_seen": "2026-12-29",
-        "latest_headline": "看不见的远紫外线或让室内空气更安全",
+        "latest_headline": "MIT科技评论：远紫外线或让室内空气更安全",
         "latest_url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
         "latest_date": "2026-12-29"
       },
@@ -220,6 +213,15 @@
         "latest_headline": "ZigZag：为机器刺绣提供现代工具的 Product Hunt 新品",
         "latest_url": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df",
         "latest_date": "2026-12-28"
+      },
+      {
+        "name": "国防科技",
+        "count": 1,
+        "first_seen": "2026-12-29",
+        "last_seen": "2026-12-29",
+        "latest_headline": "美方称摧毁古巴无人机武库，专家质疑机型能力有限",
+        "latest_url": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
+        "latest_date": "2026-12-29"
       },
       {
         "name": "天文观测",
@@ -256,15 +258,6 @@
         "latest_headline": "佛山「小红车」安全科普课堂招募小读者",
         "latest_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUXBfcUw5TWlBVlk4emt6Njc2cWtYTHlsX3B1X25nMWRPY0dZUmhfVDNQTzUtZXZxeWRHV0R1ODlVNnRScEI3bks5UHhxQ3htWmtfMXpJeFRYb1U0S1ZnX2NQeE9iWUZVZVNsTUxVbzcyckJkWlEwY1RTSExoSDVUV2JsOHMyTXRy?oc=5",
         "latest_date": "2026-12-27"
-      },
-      {
-        "name": "科研基础设施",
-        "count": 1,
-        "first_seen": "2026-12-29",
-        "last_seen": "2026-12-29",
-        "latest_headline": "施普林格·自然遭网络攻击，Nature 等站点下线三天",
-        "latest_url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
-        "latest_date": "2026-12-29"
       },
       {
         "name": "行星科学",
@@ -338,8 +331,8 @@
         "count": 8,
         "first_seen": "2026-12-26",
         "last_seen": "2026-12-29",
-        "latest_headline": "比亚迪李柯：美国应邀请中国车企去造车",
-        "latest_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QUWczZk1qNEo5VnMxTzhDOWo4djhPQjZVSmZZekRtMVNRc2ZxX21Da0tvUnNxMm41alpZUGFpNWJWZXlOVG1nZ0RZOWhNM0s3bkVrSW4xVmM?oc=5",
+        "latest_headline": "「十五五」期间汽车行业将制修订超1000项标准",
+        "latest_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DOEVCcm5lRWdGcG9vREgzMHR3engxRmxBM1hFQ1FnVXhrWS1IS2x6QjRKN3Z1eDhlQnVIQjBXUGdLaTBhODVkaXBoY1NqX0RUdzVrYU5zcHdHSFI1SkZUTUJ6VkVkdjJI?oc=5",
         "latest_date": "2026-12-29",
         "activated_at": "2026-12-26",
         "expires_at": "2027-01-09",
@@ -349,12 +342,12 @@
       },
       {
         "name": "生态保护",
-        "count": 2,
+        "count": 1,
         "first_seen": "2026-12-26",
-        "last_seen": "2026-12-29",
-        "latest_headline": "太湖与青海湖展开生态保护对话",
-        "latest_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU1RZUkxRemhBTTBXLU41Z3VkVGp5ZU1lY1AyTm9LZ1JFZTNtVnFlMUF4cGcweE5tTl9nb0pwWThoVzZ5VFJ0RGk2cV9JMGVBeGZnZzFERXFoTm9fM29lWXNyUzZEQlVWYmgwSDlBV0M1SWhRZGlyZElMN0Z5eUlyMklZUzFhWXBS?oc=5",
-        "latest_date": "2026-12-29",
+        "last_seen": "2026-12-26",
+        "latest_headline": "全新世贝类钻食捕食频率研究，为保护古生物学立基线",
+        "latest_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EcmhUOXRpUTRnY3M3cFgxU28xaWNZcm9sVjJadmVWVmctMGllZVY1WkpFT0dqeERIMzk5Y1ZJZWprUHoyeE5HRW1fR3kzUHA0bXJNOHk4X2JSSFpIWWU2WmYzWGlFOGVWWFlBNVVR?oc=5",
+        "latest_date": "2026-12-26",
         "activated_at": "2026-12-26",
         "expires_at": "2027-01-09",
         "auto_feeds": [
