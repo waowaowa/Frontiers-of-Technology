@@ -653,8 +653,8 @@
       "name": "Hacker News",
       "aliases": [],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-29",
-      "mention_count": 10,
+      "last_seen": "2026-12-30",
+      "mention_count": 12,
       "history": [
         {
           "date": "2026-12-25",
@@ -734,6 +734,22 @@
           "headline": "「Fraude」页面点名Anthropic，登Hacker News热榜",
           "fact": "名为 Fraude 的页面以「Anthropic Wall of Shame」为题，在 Hacker News 获 400 分、81 条评论。",
           "url": "https://edison-land.github.io/fraude/?lang=en",
+          "track": "B"
+        },
+        {
+          "date": "2026-12-30",
+          "signal_id": "c46ddb5d571c3",
+          "headline": "安全媒体KrebsOnSecurity迎来17周年",
+          "fact": "Hacker News用户分享KrebsOnSecurity.com十七周年纪念文章，帖文获137分、7条评论。",
+          "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+          "track": "B"
+        },
+        {
+          "date": "2026-12-30",
+          "signal_id": "ca94292768676",
+          "headline": "Hacker News热帖：为什么所有人都在做同一款游戏",
+          "fact": "Hacker News上题为《Why is everyone making the same game?》的帖文获326分、226条评论。",
+          "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
           "track": "B"
         }
       ]
@@ -936,8 +952,8 @@
       "name": "爱范儿",
       "aliases": [],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-28",
-      "mention_count": 7,
+      "last_seen": "2026-12-30",
+      "mention_count": 8,
       "history": [
         {
           "date": "2026-12-25",
@@ -993,6 +1009,14 @@
           "headline": "当 AI 成为密码学「破壁人」，手机安全的底牌是什么",
           "fact": "爱范儿文章讨论在 AI 成为密码学「破壁人」的背景下，全球密码体系加速迁移，移动终端应如何应对。",
           "url": "https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign",
+          "track": "A"
+        },
+        {
+          "date": "2026-12-30",
+          "signal_id": "ccaaef0cf6707",
+          "headline": "阿维塔T09开启盲订，试图重回50万元级",
+          "fact": "爱范儿报道阿维塔T09开启盲订，宣传语强调“没2.0T和三电机就是伪旗舰”，目标是把价格天花板顶回50万元级。",
+          "url": "https://www.ifanr.com/1705357?utm_source=rss&utm_medium=rss&utm_campaign",
           "track": "A"
         }
       ]
@@ -1330,8 +1354,8 @@
       "name": "TechCrunch",
       "aliases": [],
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-29",
-      "mention_count": 2,
+      "last_seen": "2026-12-30",
+      "mention_count": 3,
       "history": [
         {
           "date": "2026-12-26",
@@ -1347,6 +1371,14 @@
           "headline": "TechCrunch：2027年AI带来的「礼物」或是更多待补漏洞",
           "fact": "TechCrunch称AI尚未引发失业潮，但正挤压初级程序员，并创造更多修补类工作与网络安全防护需求。",
           "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+          "track": "A"
+        },
+        {
+          "date": "2026-12-30",
+          "signal_id": "c64ebc72ed8fe",
+          "headline": "TechCrunch盘点2026年最喜欢的自家独家报道",
+          "fact": "TechCrunch发文列出其2026年度最满意的独家报道，覆盖网络安全与国防、AI、电动车与自动驾驶、创投以及气候科技。",
+          "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
           "track": "A"
         }
       ]
@@ -1574,8 +1606,8 @@
       "name": "MIT Technology Review",
       "aliases": [],
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-29",
-      "mention_count": 3,
+      "last_seen": "2026-12-30",
+      "mention_count": 5,
       "history": [
         {
           "date": "2026-12-26",
@@ -1599,6 +1631,22 @@
           "headline": "MIT科技评论：远紫外线或让室内空气更安全",
           "fact": "MIT科技评论报道，远紫外线被视为在空气过滤与通风之外，降低室内流感等呼吸道病毒传播风险的一条路径。",
           "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+          "track": "C"
+        },
+        {
+          "date": "2026-12-30",
+          "signal_id": "c4578982f5daa",
+          "headline": "MIT科技评论给出2027年网络安全四项预测",
+          "fact": "MIT科技评论指出，2026年末几乎每天都有断网、数据泄露、漏洞或网络攻击的消息，连全球最大企业和政府机构也未能幸免，并据此提出2027年的四项预测。",
+          "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+          "track": "C"
+        },
+        {
+          "date": "2026-12-30",
+          "signal_id": "cf7fab74bd7a1",
+          "headline": "MIT科技评论：我们如何确认找到了地外生命",
+          "fact": "MIT科技评论的“Explains”系列文章讨论判定地外生命存在的生物标志物问题。",
+          "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
           "track": "C"
         }
       ]
@@ -1777,8 +1825,8 @@
       "name": "Meta",
       "aliases": [],
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27",
-      "mention_count": 2,
+      "last_seen": "2026-12-30",
+      "mention_count": 3,
       "history": [
         {
           "date": "2026-12-26",
@@ -1795,6 +1843,14 @@
           "fact": "Hacker News 帖文介绍马里兰大学一项「史上最大元综述」，梳理哪些措施有效、哪些无效地减少犯罪与暴力，获 41 分、42 条评论。",
           "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
           "track": "B"
+        },
+        {
+          "date": "2026-12-30",
+          "signal_id": "cfe00794231f4",
+          "headline": "Meta首席AI官私下称人类“愚蠢”，预言人类不再工作",
+          "fact": "TechCrunch与The Verge报道，Meta首席AI官Alexandr Wang在私人活动上对创业者称AI将“显然”超越人类能力，并预言人类不再工作的后AI社会。",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+          "track": "A"
         }
       ]
     },
@@ -2897,8 +2953,8 @@
       "name": "网络安全",
       "aliases": [],
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-29",
-      "mention_count": 2,
+      "last_seen": "2026-12-30",
+      "mention_count": 4,
       "history": [
         {
           "date": "2026-12-28",
@@ -2915,6 +2971,22 @@
           "fact": "TechCrunch称AI尚未引发失业潮，但正挤压初级程序员，并创造更多修补类工作与网络安全防护需求。",
           "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
           "track": "A"
+        },
+        {
+          "date": "2026-12-30",
+          "signal_id": "c4578982f5daa",
+          "headline": "MIT科技评论给出2027年网络安全四项预测",
+          "fact": "MIT科技评论指出，2026年末几乎每天都有断网、数据泄露、漏洞或网络攻击的消息，连全球最大企业和政府机构也未能幸免，并据此提出2027年的四项预测。",
+          "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+          "track": "C"
+        },
+        {
+          "date": "2026-12-30",
+          "signal_id": "c46ddb5d571c3",
+          "headline": "安全媒体KrebsOnSecurity迎来17周年",
+          "fact": "Hacker News用户分享KrebsOnSecurity.com十七周年纪念文章，帖文获137分、7条评论。",
+          "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+          "track": "B"
         }
       ]
     },
@@ -2986,9 +3058,26 @@
       "name": "新能源汽车",
       "aliases": [],
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "mention_count": 0,
-      "history": []
+      "last_seen": "2026-12-30",
+      "mention_count": 2,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "c1b2caf761427",
+          "headline": "李书福新年致辞：杜绝“短平快”理念造车",
+          "fact": "吉利董事长李书福发表新年致辞，提出杜绝短平快理念造车。",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zTWhSb2RacVowUzN3djRyaldURkJma3U1X0dkU09pMmt0X3ZwMjh2NWpGMnJIeTNBSVNXbF91bHFJOFk0TnpwcXhSNHBzeDNpUjdkOXMzRjk?oc=5",
+          "track": "B"
+        },
+        {
+          "date": "2026-12-30",
+          "signal_id": "ccaaef0cf6707",
+          "headline": "阿维塔T09开启盲订，试图重回50万元级",
+          "fact": "爱范儿报道阿维塔T09开启盲订，宣传语强调“没2.0T和三电机就是伪旗舰”，目标是把价格天花板顶回50万元级。",
+          "url": "https://www.ifanr.com/1705357?utm_source=rss&utm_medium=rss&utm_campaign",
+          "track": "A"
+        }
+      ]
     },
     "东方财富": {
       "name": "东方财富",
@@ -3319,9 +3408,18 @@
       "name": "21财经",
       "aliases": [],
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "mention_count": 0,
-      "history": []
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "c75d6f60769e3",
+          "headline": "小鹏总裁王凤英一个月内三度减持，再卖3.5万股",
+          "fact": "21财经报道，小鹏集团总裁王凤英减持3.5万股，为一个月内第三次减持。",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZXNBVkJkQmZWWERhUWl0bDZtQ1MxcEJHU2t0NnF1aUdyRW5RbDhEelJBNU15Z0t4NnpId0NfMmF0TjFrRTd2U2RIdlV5VlVNV05QNmZ5aXphTEdMcmItZi1lWTROWEN0aDRJc29ibXhlbzdsV1BFbmFGUy1oX2UzTGV1VGg1UTIyZnU5Mw?oc=5",
+          "track": "B"
+        }
+      ]
     },
     "openJiuwen": {
       "name": "openJiuwen",
@@ -3731,8 +3829,8 @@
       "name": "古巴",
       "aliases": [],
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "mention_count": 1,
+      "last_seen": "2026-12-30",
+      "mention_count": 2,
       "history": [
         {
           "date": "2026-12-29",
@@ -3740,6 +3838,14 @@
           "headline": "美方称摧毁古巴无人机武库，专家质疑机型能力有限",
           "fact": "WIRED称专家指美方公布的无人机影像能力与航程有限，含疑似来自中国的200美元爱好者机型；古巴否认有可攻击美国的武器并已断交。",
           "url": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
+          "track": "A"
+        },
+        {
+          "date": "2026-12-30",
+          "signal_id": "c5138f338ef81",
+          "headline": "美对古巴军事设施动武，关键能源航运通道受威胁",
+          "fact": "The Verge报道，特朗普政府本周对古巴军事设施发动攻击，令主要石油与天然气航运通道的安全突然成为疑问。",
+          "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
           "track": "A"
         }
       ]
@@ -3821,9 +3927,18 @@
       "name": "Ars Technica",
       "aliases": [],
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "mention_count": 0,
-      "history": []
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "c23cc1782141a",
+          "headline": "水凝胶海绵让鸡蛋从13米坠落仍保持完整",
+          "fact": "Ars Technica报道，在浸透水凝胶的海绵包裹下，鸡蛋含蛋黄在内经历13米坠落，六次测试中有五次保持完整。",
+          "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+          "track": "A"
+        }
+      ]
     },
     "李柯": {
       "name": "李柯",
@@ -4004,8 +4119,8 @@
       "name": "IEEE Spectrum",
       "aliases": [],
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "mention_count": 1,
+      "last_seen": "2026-12-30",
+      "mention_count": 2,
       "history": [
         {
           "date": "2026-12-29",
@@ -4013,6 +4128,14 @@
           "headline": "类脑计算预计2027年进入消费级产品",
           "fact": "IEEE Spectrum称，模仿大脑布线与低能耗特性的神经形态计算此前多停留在研究与细分应用，将在2027年走向消费级设备。",
           "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+          "track": "C"
+        },
+        {
+          "date": "2026-12-30",
+          "signal_id": "c713421283257",
+          "headline": "IEEE Spectrum：青少年导师带中学生进入STEM研究",
+          "fact": "IEEE Spectrum报道，七年级学生Tejaswini Adivi在IEEE MIT本科生研究体验活动上，报告了她合著的轴突退行性变研究论文。",
+          "url": "https://spectrum.ieee.org/teen-mentors-stem-research",
           "track": "C"
         }
       ]
@@ -4203,7 +4326,500 @@
           "track": "B"
         }
       ]
+    },
+    "Alexandr Wang": {
+      "name": "Alexandr Wang",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "cfe00794231f4",
+          "headline": "Meta首席AI官私下称人类“愚蠢”，预言人类不再工作",
+          "fact": "TechCrunch与The Verge报道，Meta首席AI官Alexandr Wang在私人活动上对创业者称AI将“显然”超越人类能力，并预言人类不再工作的后AI社会。",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+          "track": "A"
+        }
+      ]
+    },
+    "通用人工智能": {
+      "name": "通用人工智能",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "cfe00794231f4",
+          "headline": "Meta首席AI官私下称人类“愚蠢”，预言人类不再工作",
+          "fact": "TechCrunch与The Verge报道，Meta首席AI官Alexandr Wang在私人活动上对创业者称AI将“显然”超越人类能力，并预言人类不再工作的后AI社会。",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+          "track": "A"
+        }
+      ]
+    },
+    "关键基础设施": {
+      "name": "关键基础设施",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "c4578982f5daa",
+          "headline": "MIT科技评论给出2027年网络安全四项预测",
+          "fact": "MIT科技评论指出，2026年末几乎每天都有断网、数据泄露、漏洞或网络攻击的消息，连全球最大企业和政府机构也未能幸免，并据此提出2027年的四项预测。",
+          "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+          "track": "C"
+        }
+      ]
+    },
+    "液化天然气": {
+      "name": "液化天然气",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "c5138f338ef81",
+          "headline": "美对古巴军事设施动武，关键能源航运通道受威胁",
+          "fact": "The Verge报道，特朗普政府本周对古巴军事设施发动攻击，令主要石油与天然气航运通道的安全突然成为疑问。",
+          "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+          "track": "A"
+        }
+      ]
+    },
+    "油气航运": {
+      "name": "油气航运",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "c5138f338ef81",
+          "headline": "美对古巴军事设施动武，关键能源航运通道受威胁",
+          "fact": "The Verge报道，特朗普政府本周对古巴军事设施发动攻击，令主要石油与天然气航运通道的安全突然成为疑问。",
+          "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+          "track": "A"
+        }
+      ]
+    },
+    "吉利控股": {
+      "name": "吉利控股",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "c1b2caf761427",
+          "headline": "李书福新年致辞：杜绝“短平快”理念造车",
+          "fact": "吉利董事长李书福发表新年致辞，提出杜绝短平快理念造车。",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zTWhSb2RacVowUzN3djRyaldURkJma3U1X0dkU09pMmt0X3ZwMjh2NWpGMnJIeTNBSVNXbF91bHFJOFk0TnpwcXhSNHBzeDNpUjdkOXMzRjk?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "李书福": {
+      "name": "李书福",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "c1b2caf761427",
+          "headline": "李书福新年致辞：杜绝“短平快”理念造车",
+          "fact": "吉利董事长李书福发表新年致辞，提出杜绝短平快理念造车。",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zTWhSb2RacVowUzN3djRyaldURkJma3U1X0dkU09pMmt0X3ZwMjh2NWpGMnJIeTNBSVNXbF91bHFJOFk0TnpwcXhSNHBzeDNpUjdkOXMzRjk?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "阿维塔": {
+      "name": "阿维塔",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "ccaaef0cf6707",
+          "headline": "阿维塔T09开启盲订，试图重回50万元级",
+          "fact": "爱范儿报道阿维塔T09开启盲订，宣传语强调“没2.0T和三电机就是伪旗舰”，目标是把价格天花板顶回50万元级。",
+          "url": "https://www.ifanr.com/1705357?utm_source=rss&utm_medium=rss&utm_campaign",
+          "track": "A"
+        }
+      ]
+    },
+    "阿维塔 T09": {
+      "name": "阿维塔 T09",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "ccaaef0cf6707",
+          "headline": "阿维塔T09开启盲订，试图重回50万元级",
+          "fact": "爱范儿报道阿维塔T09开启盲订，宣传语强调“没2.0T和三电机就是伪旗舰”，目标是把价格天花板顶回50万元级。",
+          "url": "https://www.ifanr.com/1705357?utm_source=rss&utm_medium=rss&utm_campaign",
+          "track": "A"
+        }
+      ]
+    },
+    "小鹏汽车": {
+      "name": "小鹏汽车",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "c75d6f60769e3",
+          "headline": "小鹏总裁王凤英一个月内三度减持，再卖3.5万股",
+          "fact": "21财经报道，小鹏集团总裁王凤英减持3.5万股，为一个月内第三次减持。",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZXNBVkJkQmZWWERhUWl0bDZtQ1MxcEJHU2t0NnF1aUdyRW5RbDhEelJBNU15Z0t4NnpId0NfMmF0TjFrRTd2U2RIdlV5VlVNV05QNmZ5aXphTEdMcmItZi1lWTROWEN0aDRJc29ibXhlbzdsV1BFbmFGUy1oX2UzTGV1VGg1UTIyZnU5Mw?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "王凤英": {
+      "name": "王凤英",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "c75d6f60769e3",
+          "headline": "小鹏总裁王凤英一个月内三度减持，再卖3.5万股",
+          "fact": "21财经报道，小鹏集团总裁王凤英减持3.5万股，为一个月内第三次减持。",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZXNBVkJkQmZWWERhUWl0bDZtQ1MxcEJHU2t0NnF1aUdyRW5RbDhEelJBNU15Z0t4NnpId0NfMmF0TjFrRTd2U2RIdlV5VlVNV05QNmZ5aXphTEdMcmItZi1lWTROWEN0aDRJc29ibXhlbzdsV1BFbmFGUy1oX2UzTGV1VGg1UTIyZnU5Mw?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "永信至诚": {
+      "name": "永信至诚",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "c07567526b36a",
+          "headline": "软件开发板块短线走低，永信至诚跌超10%",
+          "fact": "新浪网报道，软件开发板块短线走低，永信至诚跌幅超过10%。",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45UFBKX1MySzZXX3h0OWRZUzFXQUVNTThURWstcG1qVUhta191Y2kwVU03OGM2REZtYlJjMS1EUVpYNGw5dllTY01Raw?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "软件开发板块": {
+      "name": "软件开发板块",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "c07567526b36a",
+          "headline": "软件开发板块短线走低，永信至诚跌超10%",
+          "fact": "新浪网报道，软件开发板块短线走低，永信至诚跌幅超过10%。",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45UFBKX1MySzZXX3h0OWRZUzFXQUVNTThURWstcG1qVUhta191Y2kwVU03OGM2REZtYlJjMS1EUVpYNGw5dllTY01Raw?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "新浪网": {
+      "name": "新浪网",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "c07567526b36a",
+          "headline": "软件开发板块短线走低，永信至诚跌超10%",
+          "fact": "新浪网报道，软件开发板块短线走低，永信至诚跌幅超过10%。",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45UFBKX1MySzZXX3h0OWRZUzFXQUVNTThURWstcG1qVUhta191Y2kwVU03OGM2REZtYlJjMS1EUVpYNGw5dllTY01Raw?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "水凝胶": {
+      "name": "水凝胶",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "c23cc1782141a",
+          "headline": "水凝胶海绵让鸡蛋从13米坠落仍保持完整",
+          "fact": "Ars Technica报道，在浸透水凝胶的海绵包裹下，鸡蛋含蛋黄在内经历13米坠落，六次测试中有五次保持完整。",
+          "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+          "track": "A"
+        }
+      ]
+    },
+    "冲击缓冲材料": {
+      "name": "冲击缓冲材料",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "c23cc1782141a",
+          "headline": "水凝胶海绵让鸡蛋从13米坠落仍保持完整",
+          "fact": "Ars Technica报道，在浸透水凝胶的海绵包裹下，鸡蛋含蛋黄在内经历13米坠落，六次测试中有五次保持完整。",
+          "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+          "track": "A"
+        }
+      ]
+    },
+    "抗抑郁药": {
+      "name": "抗抑郁药",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "c1fd12c35b2cf",
+          "headline": "党派立场压过亲身经历，抗抑郁药议题更极化",
+          "fact": "Ars Technica报道，接触RFK Jr.相关表态传播的信息，会使既有的抗抑郁药议题极化进一步恶化。",
+          "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+          "track": "A"
+        }
+      ]
+    },
+    "小罗伯特·肯尼迪": {
+      "name": "小罗伯特·肯尼迪",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "c1fd12c35b2cf",
+          "headline": "党派立场压过亲身经历，抗抑郁药议题更极化",
+          "fact": "Ars Technica报道，接触RFK Jr.相关表态传播的信息，会使既有的抗抑郁药议题极化进一步恶化。",
+          "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+          "track": "A"
+        }
+      ]
+    },
+    "公共卫生": {
+      "name": "公共卫生",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "c1fd12c35b2cf",
+          "headline": "党派立场压过亲身经历，抗抑郁药议题更极化",
+          "fact": "Ars Technica报道，接触RFK Jr.相关表态传播的信息，会使既有的抗抑郁药议题极化进一步恶化。",
+          "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+          "track": "A"
+        }
+      ]
+    },
+    "地外生命探测": {
+      "name": "地外生命探测",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "cf7fab74bd7a1",
+          "headline": "MIT科技评论：我们如何确认找到了地外生命",
+          "fact": "MIT科技评论的“Explains”系列文章讨论判定地外生命存在的生物标志物问题。",
+          "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+          "track": "C"
+        }
+      ]
+    },
+    "生物标志物": {
+      "name": "生物标志物",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "cf7fab74bd7a1",
+          "headline": "MIT科技评论：我们如何确认找到了地外生命",
+          "fact": "MIT科技评论的“Explains”系列文章讨论判定地外生命存在的生物标志物问题。",
+          "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+          "track": "C"
+        }
+      ]
+    },
+    "游戏开发": {
+      "name": "游戏开发",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "ca94292768676",
+          "headline": "Hacker News热帖：为什么所有人都在做同一款游戏",
+          "fact": "Hacker News上题为《Why is everyone making the same game?》的帖文获326分、226条评论。",
+          "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+          "track": "B"
+        }
+      ]
+    },
+    "KrebsOnSecurity": {
+      "name": "KrebsOnSecurity",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "c46ddb5d571c3",
+          "headline": "安全媒体KrebsOnSecurity迎来17周年",
+          "fact": "Hacker News用户分享KrebsOnSecurity.com十七周年纪念文章，帖文获137分、7条评论。",
+          "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+          "track": "B"
+        }
+      ]
+    },
+    "STEM教育": {
+      "name": "STEM教育",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "c713421283257",
+          "headline": "IEEE Spectrum：青少年导师带中学生进入STEM研究",
+          "fact": "IEEE Spectrum报道，七年级学生Tejaswini Adivi在IEEE MIT本科生研究体验活动上，报告了她合著的轴突退行性变研究论文。",
+          "url": "https://spectrum.ieee.org/teen-mentors-stem-research",
+          "track": "C"
+        }
+      ]
+    },
+    "MIT": {
+      "name": "MIT",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "c713421283257",
+          "headline": "IEEE Spectrum：青少年导师带中学生进入STEM研究",
+          "fact": "IEEE Spectrum报道，七年级学生Tejaswini Adivi在IEEE MIT本科生研究体验活动上，报告了她合著的轴突退行性变研究论文。",
+          "url": "https://spectrum.ieee.org/teen-mentors-stem-research",
+          "track": "C"
+        }
+      ]
+    },
+    "自动驾驶": {
+      "name": "自动驾驶",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "c64ebc72ed8fe",
+          "headline": "TechCrunch盘点2026年最喜欢的自家独家报道",
+          "fact": "TechCrunch发文列出其2026年度最满意的独家报道，覆盖网络安全与国防、AI、电动车与自动驾驶、创投以及气候科技。",
+          "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+          "track": "A"
+        }
+      ]
+    },
+    "气候科技": {
+      "name": "气候科技",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "c64ebc72ed8fe",
+          "headline": "TechCrunch盘点2026年最喜欢的自家独家报道",
+          "fact": "TechCrunch发文列出其2026年度最满意的独家报道，覆盖网络安全与国防、AI、电动车与自动驾驶、创投以及气候科技。",
+          "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+          "track": "A"
+        }
+      ]
+    },
+    "Science": {
+      "name": "Science",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "cd5bdd28751ff",
+          "headline": "《Science》评选2026年度最佳新闻摄影",
+          "fact": "《Science》数字媒体团队选出年度最喜欢的视觉作品，称这些影像帮助讲述了有说服力的故事。",
+          "url": "https://www.science.org/content/article/our-best-news-photography-2026",
+          "track": "C"
+        }
+      ]
+    },
+    "科学摄影": {
+      "name": "科学摄影",
+      "aliases": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "cd5bdd28751ff",
+          "headline": "《Science》评选2026年度最佳新闻摄影",
+          "fact": "《Science》数字媒体团队选出年度最喜欢的视觉作品，称这些影像帮助讲述了有说服力的故事。",
+          "url": "https://www.science.org/content/article/our-best-news-photography-2026",
+          "track": "C"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-29T09:50:04+08:00"
+  "updated_at": "2026-12-30T10:46:03+08:00"
 }

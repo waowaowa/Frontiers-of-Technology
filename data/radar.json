@@ -28,8 +28,8 @@
     "生物医药": {
       "name": "生物医药",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-29",
-      "count": 3,
+      "last_seen": "2026-12-30",
+      "count": 4,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -48,6 +48,12 @@
           "signal_id": "cacff034bb9ee",
           "headline": "MIT科技评论：远紫外线或让室内空气更安全",
           "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+        },
+        {
+          "date": "2026-12-30",
+          "signal_id": "c1fd12c35b2cf",
+          "headline": "党派立场压过亲身经历，抗抑郁药议题更极化",
+          "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/"
         }
       ],
       "status": "tracked",
@@ -216,8 +222,8 @@
     "网络安全": {
       "name": "网络安全",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-29",
-      "count": 7,
+      "last_seen": "2026-12-30",
+      "count": 9,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -260,6 +266,18 @@
           "signal_id": "ca5afb46d3620",
           "headline": "TechCrunch：2027年AI带来的「礼物」或是更多待补漏洞",
           "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+        },
+        {
+          "date": "2026-12-30",
+          "signal_id": "c4578982f5daa",
+          "headline": "MIT科技评论给出2027年网络安全四项预测",
+          "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
+        },
+        {
+          "date": "2026-12-30",
+          "signal_id": "c46ddb5d571c3",
+          "headline": "安全媒体KrebsOnSecurity迎来17周年",
+          "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
         }
       ],
       "status": "tracked",
@@ -394,8 +412,8 @@
     "社会与伦理": {
       "name": "社会与伦理",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-29",
-      "count": 8,
+      "last_seen": "2026-12-30",
+      "count": 10,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -444,6 +462,18 @@
           "signal_id": "cf1b3e2d559d8",
           "headline": "Science News编辑选出2026年最值得关注的报道",
           "url": "https://www.science.org/content/article/most-compelling-cite-science-cite-news-stories-2026-picked-our-editors"
+        },
+        {
+          "date": "2026-12-30",
+          "signal_id": "c1fd12c35b2cf",
+          "headline": "党派立场压过亲身经历，抗抑郁药议题更极化",
+          "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/"
+        },
+        {
+          "date": "2026-12-30",
+          "signal_id": "cfe00794231f4",
+          "headline": "Meta首席AI官私下称人类“愚蠢”，预言人类不再工作",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
         }
       ],
       "status": "tracked",
@@ -452,8 +482,8 @@
     "人工智能": {
       "name": "人工智能",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-29",
-      "count": 19,
+      "last_seen": "2026-12-30",
+      "count": 20,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -568,6 +598,12 @@
           "signal_id": "cf1b3e2d559d8",
           "headline": "Science News编辑选出2026年最值得关注的报道",
           "url": "https://www.science.org/content/article/most-compelling-cite-science-cite-news-stories-2026-picked-our-editors"
+        },
+        {
+          "date": "2026-12-30",
+          "signal_id": "cfe00794231f4",
+          "headline": "Meta首席AI官私下称人类“愚蠢”，预言人类不再工作",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
         }
       ],
       "status": "tracked",
@@ -676,14 +712,20 @@
     "创投与融资": {
       "name": "创投与融资",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "count": 1,
+      "last_seen": "2026-12-30",
+      "count": 2,
       "mentions": [
         {
           "date": "2026-12-25",
           "signal_id": "c38658bf80afd",
           "headline": "Anthropic暴涨近11%，软件开发指数盘中拉升1.8%",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrVjk4em5HLU1uX19kZmt0OEFFbmtSb2M1dlhsVXVCSTEydzNkRzJZLTI0UlJ4Zm9Gb0MtYjdacEktVnFqTEJ6MGU0U0QxZnkyTkRlZjY1dmlLR3JKNnVHY0p6T3pndHdGZnhydVhiZnpFdw?oc=5"
+        },
+        {
+          "date": "2026-12-30",
+          "signal_id": "c75d6f60769e3",
+          "headline": "小鹏总裁王凤英一个月内三度减持，再卖3.5万股",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZXNBVkJkQmZWWERhUWl0bDZtQ1MxcEJHU2t0NnF1aUdyRW5RbDhEelJBNU15Z0t4NnpId0NfMmF0TjFrRTd2U2RIdlV5VlVNV05QNmZ5aXphTEdMcmItZi1lWTROWEN0aDRJc29ibXhlbzdsV1BFbmFGUy1oX2UzTGV1VGg1UTIyZnU5Mw?oc=5"
         }
       ],
       "status": "tracked",
@@ -708,8 +750,8 @@
     "汽车产业": {
       "name": "汽车产业",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-29",
-      "count": 8,
+      "last_seen": "2026-12-30",
+      "count": 10,
       "mentions": [
         {
           "date": "2026-12-26",
@@ -758,6 +800,18 @@
           "signal_id": "c5fd34036ec53",
           "headline": "「十五五」期间汽车行业将制修订超1000项标准",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DOEVCcm5lRWdGcG9vREgzMHR3engxRmxBM1hFQ1FnVXhrWS1IS2x6QjRKN3Z1eDhlQnVIQjBXUGdLaTBhODVkaXBoY1NqX0RUdzVrYU5zcHdHSFI1SkZUTUJ6VkVkdjJI?oc=5"
+        },
+        {
+          "date": "2026-12-30",
+          "signal_id": "c1b2caf761427",
+          "headline": "李书福新年致辞：杜绝“短平快”理念造车",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zTWhSb2RacVowUzN3djRyaldURkJma3U1X0dkU09pMmt0X3ZwMjh2NWpGMnJIeTNBSVNXbF91bHFJOFk0TnpwcXhSNHBzeDNpUjdkOXMzRjk?oc=5"
+        },
+        {
+          "date": "2026-12-30",
+          "signal_id": "ccaaef0cf6707",
+          "headline": "阿维塔T09开启盲订，试图重回50万元级",
+          "url": "https://www.ifanr.com/1705357?utm_source=rss&utm_medium=rss&utm_campaign"
         }
       ],
       "status": "active",
@@ -878,8 +932,8 @@
     "航天与太空": {
       "name": "航天与太空",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-29",
-      "count": 5,
+      "last_seen": "2026-12-30",
+      "count": 6,
       "mentions": [
         {
           "date": "2026-12-26",
@@ -910,6 +964,12 @@
           "signal_id": "c159ea79d8866",
           "headline": "2027年将是太空时代70周年，MIT盘点下一年看点",
           "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
+        },
+        {
+          "date": "2026-12-30",
+          "signal_id": "cf7fab74bd7a1",
+          "headline": "MIT科技评论：我们如何确认找到了地外生命",
+          "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/"
         }
       ],
       "status": "tracked",
@@ -1052,14 +1112,20 @@
     "能源与核聚变": {
       "name": "能源与核聚变",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "count": 1,
+      "last_seen": "2026-12-30",
+      "count": 2,
       "mentions": [
         {
           "date": "2026-12-29",
           "signal_id": "cc1e338e4e327",
           "headline": "特朗普扶持煤炭的政策未见成效",
           "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
+        },
+        {
+          "date": "2026-12-30",
+          "signal_id": "c5138f338ef81",
+          "headline": "美对古巴军事设施动武，关键能源航运通道受威胁",
+          "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
         }
       ],
       "status": "tracked",
@@ -1084,14 +1150,20 @@
     "材料科学": {
       "name": "材料科学",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "count": 1,
+      "last_seen": "2026-12-30",
+      "count": 2,
       "mentions": [
         {
           "date": "2026-12-29",
           "signal_id": "ce8592df635a0",
           "headline": "科学家把鱼细胞改造成激光器",
           "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/"
+        },
+        {
+          "date": "2026-12-30",
+          "signal_id": "c23cc1782141a",
+          "headline": "水凝胶海绵让鸡蛋从13米坠落仍保持完整",
+          "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/"
         }
       ],
       "status": "tracked",
@@ -1144,7 +1216,119 @@
       ],
       "status": "candidate",
       "auto_feeds": []
+    },
+    "地缘政治": {
+      "name": "地缘政治",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "c5138f338ef81",
+          "headline": "美对古巴军事设施动武，关键能源航运通道受威胁",
+          "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
+        }
+      ],
+      "status": "candidate",
+      "auto_feeds": []
+    },
+    "资本市场": {
+      "name": "资本市场",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "c07567526b36a",
+          "headline": "软件开发板块短线走低，永信至诚跌超10%",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45UFBKX1MySzZXX3h0OWRZUzFXQUVNTThURWstcG1qVUhta191Y2kwVU03OGM2REZtYlJjMS1EUVpYNGw5dllTY01Raw?oc=5"
+        }
+      ],
+      "status": "candidate",
+      "auto_feeds": []
+    },
+    "天体生物学": {
+      "name": "天体生物学",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "cf7fab74bd7a1",
+          "headline": "MIT科技评论：我们如何确认找到了地外生命",
+          "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/"
+        }
+      ],
+      "status": "candidate",
+      "auto_feeds": []
+    },
+    "游戏开发": {
+      "name": "游戏开发",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "ca94292768676",
+          "headline": "Hacker News热帖：为什么所有人都在做同一款游戏",
+          "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
+        }
+      ],
+      "status": "candidate",
+      "auto_feeds": []
+    },
+    "STEM教育": {
+      "name": "STEM教育",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "c713421283257",
+          "headline": "IEEE Spectrum：青少年导师带中学生进入STEM研究",
+          "url": "https://spectrum.ieee.org/teen-mentors-stem-research"
+        }
+      ],
+      "status": "candidate",
+      "auto_feeds": []
+    },
+    "媒体与传播": {
+      "name": "媒体与传播",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "c64ebc72ed8fe",
+          "headline": "TechCrunch盘点2026年最喜欢的自家独家报道",
+          "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+        }
+      ],
+      "status": "candidate",
+      "auto_feeds": []
+    },
+    "科学传播": {
+      "name": "科学传播",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-30",
+          "signal_id": "cd5bdd28751ff",
+          "headline": "《Science》评选2026年度最佳新闻摄影",
+          "url": "https://www.science.org/content/article/our-best-news-photography-2026"
+        }
+      ],
+      "status": "candidate",
+      "auto_feeds": []
     }
   },
-  "updated_at": "2026-12-29T09:50:04+08:00"
+  "updated_at": "2026-12-30T10:46:03+08:00"
 }
