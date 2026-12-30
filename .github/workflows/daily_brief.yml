@@ -1,23 +1,44 @@
 name: Daily Tech Brief
 
 # 触发说明（全部免费，public 仓库 GitHub Actions 不按分钟计费）：
-#  1) schedule 不是整点单条，而是在 UTC 01:00–03:37（= 北京时间 09:00–11:37）每 15 分钟排一条：
-#     GitHub 的 cron 在整点/高负载时经常排队几小时；多条错峰 cron + 下面的「今日已生成则跳过」守卫，
-#     能保证只要任意一条在北京时间 09:00 之后被实际执行，当天日报就会完成；后续 tick 自动跳过，不会重复推送。
-#  2) workflow_dispatch：可在 Actions 页面手动触发；勾选 force 可强制重跑（即使今天已生成）。
+#  1) GitHub 的 schedule cron 在免费公共仓库上经常整体延迟 5–8 小时（本仓库实测：01:07 UTC 的 tick 到 08:07 UTC 才执行），
+#     所以不能只排 09:00 附近几条。这里把 cron 铺成「宽窗口」：
+#       UTC 16:00–23:30（= 北京 00:00–07:30）+ UTC 00:00–04:30 每 30 分钟一条，共 26 条；
+#     配合守卫里的「北京时间 < 09:00 直接跳过」和「今天已生成且已推送成功才跳过」：
+#       - 若 GitHub 准点执行：北京时间 01:00（UTC 01:00）那条通过时间闸门 → 开始生成并推送；
+#       - 若 GitHub 延迟 5–8 小时：前一天 UTC 16:00–23:30 的 tick 落到北京 05:00–10:00+，过闸门的那条会补发；
+#       - 今天已推送成功后，后续所有 tick 全部跳过，不会重复发微信。
+#  2) 想要严格 9:00 准点：可用外部免费定时器（Cloudflare Worker Cron / cron-job.org）在 09:00 调
+#     workflow_dispatch；见 docs/EXTERNAL_CRON.md。
+#  3) workflow_dispatch：手动触发默认是调试模式（不发微信）；force 强制重跑；push=true 才发微信。
 on:
   schedule:
-    - cron: "7 1 * * *"
-    - cron: "22 1 * * *"
-    - cron: "37 1 * * *"
-    - cron: "52 1 * * *"
-    - cron: "7 2 * * *"
-    - cron: "22 2 * * *"
-    - cron: "37 2 * * *"
-    - cron: "52 2 * * *"
-    - cron: "7 3 * * *"
-    - cron: "22 3 * * *"
-    - cron: "37 3 * * *"
+    - cron: "0 16 * * *"
+    - cron: "30 16 * * *"
+    - cron: "0 17 * * *"
+    - cron: "30 17 * * *"
+    - cron: "0 18 * * *"
+    - cron: "30 18 * * *"
+    - cron: "0 19 * * *"
+    - cron: "30 19 * * *"
+    - cron: "0 20 * * *"
+    - cron: "30 20 * * *"
+    - cron: "0 21 * * *"
+    - cron: "30 21 * * *"
+    - cron: "0 22 * * *"
+    - cron: "30 22 * * *"
+    - cron: "0 23 * * *"
+    - cron: "30 23 * * *"
+    - cron: "0 0 * * *"
+    - cron: "30 0 * * *"
+    - cron: "0 1 * * *"
+    - cron: "30 1 * * *"
+    - cron: "0 2 * * *"
+    - cron: "30 2 * * *"
+    - cron: "0 3 * * *"
+    - cron: "30 3 * * *"
+    - cron: "0 4 * * *"
+    - cron: "30 4 * * *"
   workflow_dispatch:
     inputs:
       force:
@@ -65,6 +86,15 @@ jobs:
             echo "手动强制重跑（force=true），跳过幂等检查"
             echo "skip=false" >> "${GITHUB_OUTPUT}"
             exit 0
+          fi
+          # 时间闸门：北京时间 09:00 之前不生成/不推送（宽窗口里很早的 tick 若准点执行，提前跳过等后续 tick）
+          if [ "${GITHUB_EVENT_NAME}" = "schedule" ]; then
+            bj_hour=$(TZ=Asia/Shanghai date +%H)
+            if [ $((10#${bj_hour})) -lt 9 ]; then
+              echo "北京时间 ${bj_hour} 点，尚未到 09:00，跳过本次提前的 tick"
+              echo "skip=true" >> "${GITHUB_OUTPUT}"
+              exit 0
+            fi
           fi
           has_data=false
           [ -f "data/${today}.jsonl" ] && has_data=true

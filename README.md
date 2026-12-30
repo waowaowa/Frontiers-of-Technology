@@ -255,6 +255,7 @@ settings:
 ## 📚 文档
 
 - [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) — 部署手册（脚本 / 手动、Secrets、Pages、微信推送、cron 与幂等守卫、排障）
+- [docs/EXTERNAL_CRON.md](docs/EXTERNAL_CRON.md) — 严格 9:00 准点触发（Cloudflare Worker / cron-job.org 免费方案）
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — 流水线、模块职责、数据 Schema、扩展指南（面向开发者与二次开发，普通使用者可忽略）
 - [CONTRIBUTING.md](CONTRIBUTING.md) — 参与贡献
 - [SECURITY.md](SECURITY.md) — 安全策略
