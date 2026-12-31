@@ -28,8 +28,8 @@
     "生物医药": {
       "name": "生物医药",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-30",
-      "count": 4,
+      "last_seen": "2026-12-31",
+      "count": 5,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -54,6 +54,12 @@
           "signal_id": "c1fd12c35b2cf",
           "headline": "党派立场压过亲身经历，抗抑郁药议题更极化",
           "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/"
+        },
+        {
+          "date": "2026-12-31",
+          "signal_id": "c443f8329e5c1",
+          "headline": "MIT科技评论：新职业「神经植入物训练师」",
+          "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
         }
       ],
       "status": "tracked",
@@ -132,8 +138,8 @@
     "大模型": {
       "name": "大模型",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-29",
-      "count": 5,
+      "last_seen": "2026-12-31",
+      "count": 8,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -164,6 +170,24 @@
           "signal_id": "c89a3a6fec923",
           "headline": "Perplexity提出用猜词游戏测量前沿AI能力",
           "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+        },
+        {
+          "date": "2026-12-31",
+          "signal_id": "c2c2199deaf7d",
+          "headline": "微软开发者布道师称对软件失去兴趣：几句提示词就能做应用",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdFF2R3JzMzVXS0ZOSEQ0X3RCaWxjRUdvc2xQRFdXTVFZVVpiOVhGUmN1NzhXWldNVUtXU3d0emlOM1M4eFY3Z3k2MkhRbm5Jb2l4dF9DSi1BOUFtY3E1VlpnNC12d2xQcm51V2kyOGdyTE5aSlAzcHpWb0N1R3Y3MWttNTJ2X0MwSVNncw?oc=5"
+        },
+        {
+          "date": "2026-12-31",
+          "signal_id": "c72f529447ab6",
+          "headline": "爱范儿早报：华为营收将破万亿，1.8万仓库「拒绝Claude」",
+          "url": "https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "date": "2026-12-31",
+          "signal_id": "cd790ec403df2",
+          "headline": "TechCrunch 教用户关掉 Google Docs 里的 Gemini 弹窗",
+          "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
         }
       ],
       "status": "tracked",
@@ -222,8 +246,8 @@
     "网络安全": {
       "name": "网络安全",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-30",
-      "count": 9,
+      "last_seen": "2026-12-31",
+      "count": 11,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -278,6 +302,18 @@
           "signal_id": "c46ddb5d571c3",
           "headline": "安全媒体KrebsOnSecurity迎来17周年",
           "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
+        },
+        {
+          "date": "2026-12-31",
+          "signal_id": "c72f529447ab6",
+          "headline": "爱范儿早报：华为营收将破万亿，1.8万仓库「拒绝Claude」",
+          "url": "https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "date": "2026-12-31",
+          "signal_id": "cb3d738b4e099",
+          "headline": "NIST 加密算法迁移项目登 Hacker News 238 分",
+          "url": "https://csrc.nist.gov/projects/crypto-transitions"
         }
       ],
       "status": "tracked",
@@ -336,8 +372,8 @@
     "消费电子": {
       "name": "消费电子",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-29",
-      "count": 11,
+      "last_seen": "2026-12-31",
+      "count": 13,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -404,6 +440,18 @@
           "signal_id": "cffca1c17f501",
           "headline": "Apple Watch Series 12 新年降至历史低价",
           "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale"
+        },
+        {
+          "date": "2026-12-31",
+          "signal_id": "c2518023afbab",
+          "headline": "Hacker News 热帖：在 SteamOS 上安装 Anubis",
+          "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/"
+        },
+        {
+          "date": "2026-12-31",
+          "signal_id": "cd790ec403df2",
+          "headline": "TechCrunch 教用户关掉 Google Docs 里的 Gemini 弹窗",
+          "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
         }
       ],
       "status": "tracked",
@@ -412,8 +460,8 @@
     "社会与伦理": {
       "name": "社会与伦理",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-30",
-      "count": 10,
+      "last_seen": "2026-12-31",
+      "count": 12,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -474,6 +522,18 @@
           "signal_id": "cfe00794231f4",
           "headline": "Meta首席AI官私下称人类“愚蠢”，预言人类不再工作",
           "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+        },
+        {
+          "date": "2026-12-31",
+          "signal_id": "c96841d53f4b5",
+          "headline": "EPA 暂不关闭其可检索的在线档案库",
+          "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
+        },
+        {
+          "date": "2026-12-31",
+          "signal_id": "cbc25b8d46514",
+          "headline": "特朗普签署法律，禁止预测市场押注战争与死亡",
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
         }
       ],
       "status": "tracked",
@@ -482,8 +542,8 @@
     "人工智能": {
       "name": "人工智能",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-30",
-      "count": 20,
+      "last_seen": "2026-12-31",
+      "count": 22,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -604,6 +664,18 @@
           "signal_id": "cfe00794231f4",
           "headline": "Meta首席AI官私下称人类“愚蠢”，预言人类不再工作",
           "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+        },
+        {
+          "date": "2026-12-31",
+          "signal_id": "c2c2199deaf7d",
+          "headline": "微软开发者布道师称对软件失去兴趣：几句提示词就能做应用",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdFF2R3JzMzVXS0ZOSEQ0X3RCaWxjRUdvc2xQRFdXTVFZVVpiOVhGUmN1NzhXWldNVUtXU3d0emlOM1M4eFY3Z3k2MkhRbm5Jb2l4dF9DSi1BOUFtY3E1VlpnNC12d2xQcm51V2kyOGdyTE5aSlAzcHpWb0N1R3Y3MWttNTJ2X0MwSVNncw?oc=5"
+        },
+        {
+          "date": "2026-12-31",
+          "signal_id": "c72f529447ab6",
+          "headline": "爱范儿早报：华为营收将破万亿，1.8万仓库「拒绝Claude」",
+          "url": "https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign"
         }
       ],
       "status": "tracked",
@@ -696,14 +768,20 @@
     "量子计算": {
       "name": "量子计算",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "count": 1,
+      "last_seen": "2026-12-31",
+      "count": 2,
       "mentions": [
         {
           "date": "2026-12-25",
           "signal_id": "ce605e24953c0",
           "headline": "微软后量子密码迁移提速，相关软件开发指数涨2.28%",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oUUxLa2RZVFNLRTAwd0phYnBKZ0tFZUxpRG9tSlhBV0xfa29VSFJldEl5NzEtZHlvSWFtTUNUU1hNTWpXdlBXekNrY2lJSm5haWEyRWVxWVdmLXFNN3BfQjkyZ3hhQ1F0MlBaMFZiSml5UQ?oc=5"
+        },
+        {
+          "date": "2026-12-31",
+          "signal_id": "cb3d738b4e099",
+          "headline": "NIST 加密算法迁移项目登 Hacker News 238 分",
+          "url": "https://csrc.nist.gov/projects/crypto-transitions"
         }
       ],
       "status": "tracked",
@@ -734,14 +812,20 @@
     "脑机接口": {
       "name": "脑机接口",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "count": 1,
+      "last_seen": "2026-12-31",
+      "count": 2,
       "mentions": [
         {
           "date": "2026-12-26",
           "signal_id": "c5b302570843f",
           "headline": "早报：AI 智能体冒充空军上校渗透国防系统",
           "url": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "date": "2026-12-31",
+          "signal_id": "c443f8329e5c1",
+          "headline": "MIT科技评论：新职业「神经植入物训练师」",
+          "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
         }
       ],
       "status": "tracked",
@@ -750,8 +834,8 @@
     "汽车产业": {
       "name": "汽车产业",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-30",
-      "count": 10,
+      "last_seen": "2026-12-31",
+      "count": 12,
       "mentions": [
         {
           "date": "2026-12-26",
@@ -812,6 +896,18 @@
           "signal_id": "ccaaef0cf6707",
           "headline": "阿维塔T09开启盲订，试图重回50万元级",
           "url": "https://www.ifanr.com/1705357?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "date": "2026-12-31",
+          "signal_id": "c189178d4849a",
+          "headline": "多项汽车新规 1 月起实施，涉及纯电动商用车",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpdC1DT3c5VnA5aTlsTXdXTTIwS3BuMm9rM2tNYjFqVkFuSk5JX01XSzJFWUwxQlV2Q0IxRUo2RnJaYVBXeTQzQURPUUpVUnVKN29lY0wtSEhZSlY0d002ejdGZzhiMkhyRzZVVkNYR2I1dw?oc=5"
+        },
+        {
+          "date": "2026-12-31",
+          "signal_id": "c24ae83866c9a",
+          "headline": "经济参考报：中国汽车产业要「迈向价值深耕」",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRmFrc1h2NGdIUF9fWFdqS090djBTU0FhbTlEYk96S1NiS3pxdklaR1pMX0c4VWFwRlRLaDZwUTNTWjRHOTZpNkpQQ1JoRjM1TDZpVV9IcEcxbEtMUjItd0RUYmlVYWozOUdmS3UwaTRJRFJ0YmZJMjdNNldDUk5aUg?oc=5"
         }
       ],
       "status": "active",
@@ -824,8 +920,8 @@
     "科技政策与监管": {
       "name": "科技政策与监管",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-29",
-      "count": 7,
+      "last_seen": "2026-12-31",
+      "count": 11,
       "mentions": [
         {
           "date": "2026-12-26",
@@ -868,6 +964,30 @@
           "signal_id": "ce9084ce59db4",
           "headline": "美方称摧毁古巴无人机武库，专家质疑机型能力有限",
           "url": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/"
+        },
+        {
+          "date": "2026-12-31",
+          "signal_id": "c189178d4849a",
+          "headline": "多项汽车新规 1 月起实施，涉及纯电动商用车",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpdC1DT3c5VnA5aTlsTXdXTTIwS3BuMm9rM2tNYjFqVkFuSk5JX01XSzJFWUwxQlV2Q0IxRUo2RnJaYVBXeTQzQURPUUpVUnVKN29lY0wtSEhZSlY0d002ejdGZzhiMkhyRzZVVkNYR2I1dw?oc=5"
+        },
+        {
+          "date": "2026-12-31",
+          "signal_id": "c96841d53f4b5",
+          "headline": "EPA 暂不关闭其可检索的在线档案库",
+          "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
+        },
+        {
+          "date": "2026-12-31",
+          "signal_id": "cbc25b8d46514",
+          "headline": "特朗普签署法律，禁止预测市场押注战争与死亡",
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+        },
+        {
+          "date": "2026-12-31",
+          "signal_id": "ccb5f06b929e0",
+          "headline": "Ars Technica：特朗普政府的科学政策不是一套，而是四套",
+          "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/"
         }
       ],
       "status": "tracked",
@@ -1112,8 +1232,8 @@
     "能源与核聚变": {
       "name": "能源与核聚变",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-30",
-      "count": 2,
+      "last_seen": "2026-12-31",
+      "count": 3,
       "mentions": [
         {
           "date": "2026-12-29",
@@ -1126,6 +1246,12 @@
           "signal_id": "c5138f338ef81",
           "headline": "美对古巴军事设施动武，关键能源航运通道受威胁",
           "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
+        },
+        {
+          "date": "2026-12-31",
+          "signal_id": "c1d9594aaa21e",
+          "headline": "IEEE Spectrum 列出 2027 年 11 项工程里程碑，聚变在列",
+          "url": "https://spectrum.ieee.org/engineering-milestones-in-2027"
         }
       ],
       "status": "tracked",
@@ -1316,19 +1442,57 @@
     "科学传播": {
       "name": "科学传播",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "count": 1,
+      "last_seen": "2026-12-31",
+      "count": 2,
       "mentions": [
         {
           "date": "2026-12-30",
           "signal_id": "cd5bdd28751ff",
           "headline": "《Science》评选2026年度最佳新闻摄影",
           "url": "https://www.science.org/content/article/our-best-news-photography-2026"
+        },
+        {
+          "date": "2026-12-31",
+          "signal_id": "c94bb679db670",
+          "headline": "Ars Technica 分析「Spinal Tap 诅咒」：鼓手死亡风险更高吗",
+          "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/"
+        }
+      ],
+      "status": "candidate",
+      "auto_feeds": []
+    },
+    "科技趋势预测": {
+      "name": "科技趋势预测",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-31",
+          "signal_id": "c0b12f0f16bec",
+          "headline": "IEEE Spectrum 发布「Top Tech 2027」年度预测",
+          "url": "https://spectrum.ieee.org/special-reports/top-tech-2027/"
+        }
+      ],
+      "status": "candidate",
+      "auto_feeds": []
+    },
+    "气候变化": {
+      "name": "气候变化",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2026-12-31",
+          "signal_id": "c911b0418227d",
+          "headline": "MIT科技评论盘点 2026 年气候领域的高光与低谷",
+          "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/"
         }
       ],
       "status": "candidate",
       "auto_feeds": []
     }
   },
-  "updated_at": "2026-12-30T10:46:03+08:00"
+  "updated_at": "2026-12-31T09:14:19+08:00"
 }

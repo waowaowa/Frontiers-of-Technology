@@ -2,7 +2,7 @@
   "week": "2026-W52",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-30T10:46:05+08:00",
+  "generated_at": "2026-12-31T09:14:20+08:00",
   "signal_count": 45,
   "days_covered": [
     "2026-12-25",
@@ -174,7 +174,7 @@
   ],
   "new_domain_note": "候选域名来自本周报道簇链接中尚未配置为数据源的域名。人工确认后，在 config/feeds.yaml 的 feeds 列表末尾追加对应 RSS 即可；系统不会自动添加任何源。",
   "radar": {
-    "updated_at": "2026-12-30T10:46:03+08:00",
+    "updated_at": "2026-12-31T09:14:19+08:00",
     "focus_areas": [
       "AI 安全与对齐",
       "云计算",
@@ -200,6 +200,15 @@
       "量子计算"
     ],
     "candidates": [
+      {
+        "name": "科学传播",
+        "count": 2,
+        "first_seen": "2026-12-30",
+        "last_seen": "2026-12-31",
+        "latest_headline": "Ars Technica 分析「Spinal Tap 诅咒」：鼓手死亡风险更高吗",
+        "latest_url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+        "latest_date": "2026-12-31"
+      },
       {
         "name": "STEM教育",
         "count": 1,
@@ -291,6 +300,15 @@
         "latest_date": "2026-12-30"
       },
       {
+        "name": "气候变化",
+        "count": 1,
+        "first_seen": "2026-12-31",
+        "last_seen": "2026-12-31",
+        "latest_headline": "MIT科技评论盘点 2026 年气候领域的高光与低谷",
+        "latest_url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+        "latest_date": "2026-12-31"
+      },
+      {
         "name": "游戏开发",
         "count": 1,
         "first_seen": "2026-12-30",
@@ -316,24 +334,6 @@
         "latest_headline": "记者试了 Instagram 负责人的 300 美元内格罗尼配方",
         "latest_url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
         "latest_date": "2026-12-26"
-      },
-      {
-        "name": "科学传播",
-        "count": 1,
-        "first_seen": "2026-12-30",
-        "last_seen": "2026-12-30",
-        "latest_headline": "《Science》评选2026年度最佳新闻摄影",
-        "latest_url": "https://www.science.org/content/article/our-best-news-photography-2026",
-        "latest_date": "2026-12-30"
-      },
-      {
-        "name": "科普教育",
-        "count": 1,
-        "first_seen": "2026-12-27",
-        "last_seen": "2026-12-27",
-        "latest_headline": "佛山「小红车」安全科普课堂招募小读者",
-        "latest_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUXBfcUw5TWlBVlk4emt6Njc2cWtYTHlsX3B1X25nMWRPY0dZUmhfVDNQTzUtZXZxeWRHV0R1ODlVNnRScEI3bks5UHhxQ3htWmtfMXpJeFRYb1U0S1ZnX2NQeE9iWUZVZVNsTUxVbzcyckJkWlEwY1RTSExoSDVUV2JsOHMyTXRy?oc=5",
-        "latest_date": "2026-12-27"
       }
     ],
     "active_explorations": [
@@ -395,12 +395,12 @@
       },
       {
         "name": "汽车产业",
-        "count": 10,
+        "count": 12,
         "first_seen": "2026-12-26",
-        "last_seen": "2026-12-30",
-        "latest_headline": "阿维塔T09开启盲订，试图重回50万元级",
-        "latest_url": "https://www.ifanr.com/1705357?utm_source=rss&utm_medium=rss&utm_campaign",
-        "latest_date": "2026-12-30",
+        "last_seen": "2026-12-31",
+        "latest_headline": "经济参考报：中国汽车产业要「迈向价值深耕」",
+        "latest_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRmFrc1h2NGdIUF9fWFdqS090djBTU0FhbTlEYk96S1NiS3pxdklaR1pMX0c4VWFwRlRLaDZwUTNTWjRHOTZpNkpQQ1JoRjM1TDZpVV9IcEcxbEtMUjItd0RUYmlVYWozOUdmS3UwaTRJRFJ0YmZJMjdNNldDUk5aUg?oc=5",
+        "latest_date": "2026-12-31",
         "activated_at": "2026-12-26",
         "expires_at": "2027-01-09",
         "auto_feeds": [
