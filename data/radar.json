@@ -372,8 +372,8 @@
     "消费电子": {
       "name": "消费电子",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-31",
-      "count": 13,
+      "last_seen": "2027-01-01",
+      "count": 14,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -452,6 +452,12 @@
           "signal_id": "cd790ec403df2",
           "headline": "TechCrunch 教用户关掉 Google Docs 里的 Gemini 弹窗",
           "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "ce5e08eda9470",
+          "headline": "爱范儿早报：曝苹果接受三星内存涨价30%，英伟达与SpaceX谈在轨计算",
+          "url": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign"
         }
       ],
       "status": "tracked",
@@ -460,8 +466,8 @@
     "社会与伦理": {
       "name": "社会与伦理",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-31",
-      "count": 12,
+      "last_seen": "2027-01-01",
+      "count": 13,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -534,6 +540,12 @@
           "signal_id": "cbc25b8d46514",
           "headline": "特朗普签署法律，禁止预测市场押注战争与死亡",
           "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "cdf54759295f0",
+          "headline": "The Verge 回顾 2026：数据中心反弹与 AI 喧嚣的一年",
+          "url": "https://www.theverge.com/tech/1063368/art-2026-best"
         }
       ],
       "status": "tracked",
@@ -542,8 +554,8 @@
     "人工智能": {
       "name": "人工智能",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-31",
-      "count": 22,
+      "last_seen": "2027-01-01",
+      "count": 25,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -676,6 +688,24 @@
           "signal_id": "c72f529447ab6",
           "headline": "爱范儿早报：华为营收将破万亿，1.8万仓库「拒绝Claude」",
           "url": "https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "c4c6ab9431c9c",
+          "headline": "HN 热议：Opus 5.5 激进检查许可证，拒绝触碰受限项目",
+          "url": "https://news.ycombinator.com/item?id=51139671"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "c787488f77b6e",
+          "headline": "TechCrunch 维护「AI 墓地」清单：那些没做成的项目",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "ca1e8725328a2",
+          "headline": "AI 正在产出连专家都觉得陌生的新数学",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
         }
       ],
       "status": "tracked",
@@ -790,8 +820,8 @@
     "创投与融资": {
       "name": "创投与融资",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-30",
-      "count": 2,
+      "last_seen": "2027-01-01",
+      "count": 4,
       "mentions": [
         {
           "date": "2026-12-25",
@@ -804,6 +834,18 @@
           "signal_id": "c75d6f60769e3",
           "headline": "小鹏总裁王凤英一个月内三度减持，再卖3.5万股",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZXNBVkJkQmZWWERhUWl0bDZtQ1MxcEJHU2t0NnF1aUdyRW5RbDhEelJBNU15Z0t4NnpId0NfMmF0TjFrRTd2U2RIdlV5VlVNV05QNmZ5aXphTEdMcmItZi1lWTROWEN0aDRJc29ibXhlbzdsV1BFbmFGUy1oX2UzTGV1VGg1UTIyZnU5Mw?oc=5"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "c787488f77b6e",
+          "headline": "TechCrunch 维护「AI 墓地」清单：那些没做成的项目",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "c9fbb3479b496",
+          "headline": "华宝软件开发 ETF 份额单日增加 300 万份",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lZWtCYkF3dGNxTWlTakhUU21ZTjJwSXJCQ2tFRzRrd2ZxY3BaS3dweGpYS25Ed1pLM1JhZlZhWlRaWG1mdUJTdF80OEN6SHJXWl9oWHBsb19DMVFPZzFiSkhR?oc=5"
         }
       ],
       "status": "tracked",
@@ -920,8 +962,8 @@
     "科技政策与监管": {
       "name": "科技政策与监管",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-31",
-      "count": 11,
+      "last_seen": "2027-01-01",
+      "count": 13,
       "mentions": [
         {
           "date": "2026-12-26",
@@ -988,6 +1030,18 @@
           "signal_id": "ccb5f06b929e0",
           "headline": "Ars Technica：特朗普政府的科学政策不是一套，而是四套",
           "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "c4c6ab9431c9c",
+          "headline": "HN 热议：Opus 5.5 激进检查许可证，拒绝触碰受限项目",
+          "url": "https://news.ycombinator.com/item?id=51139671"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "c6af692ac14a4",
+          "headline": "特朗普签署法案，中国汽车被挡在美国市场外至少15年",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR3hSYnBXOW9oSkJrRVl6UFdEcFFUMlVFb3RIaENOeWxIUkw0VlNHODM1S3lhVlRtSTcyY0tPVXBQdzlrdEV3eTZhakJLaHNjMVk4UENSRldnSXVRcm1PSzVxUUU4cDlWd3NCMVN3RzN5a1hCZGtNaU9FRnEwWVZXUlp0V0lEdW13Wm9rZ2syVHRabXQzM0VZTVVn0gGcAUFVX3lxTFBhV0E4aXFGbTZlejhFcWJJWG9NcXU0c3BtZWItSEVtWlpYakRUMFJpd0V6MzlyOFVheEJrb05BUGlhZjNRQ2ZzZnZkSDJnbUU0aUxXUjdMZU5CQm4zcWh5VUptcVh2ME1DTlFIeHJ2YndsWm1ROFAyUDJlZFBOb0ItYzQ4cEh1T1lKMThXWVRoYmpNeXRUSE12WkRINA?oc=5"
         }
       ],
       "status": "tracked",
@@ -1052,8 +1106,8 @@
     "航天与太空": {
       "name": "航天与太空",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-30",
-      "count": 6,
+      "last_seen": "2027-01-01",
+      "count": 8,
       "mentions": [
         {
           "date": "2026-12-26",
@@ -1090,6 +1144,18 @@
           "signal_id": "cf7fab74bd7a1",
           "headline": "MIT科技评论：我们如何确认找到了地外生命",
           "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "c309d22cf8561",
+          "headline": "NASA 让 OSIRIS-APEX 把地球当作系外行星演练观测",
+          "url": "https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "ce5e08eda9470",
+          "headline": "爱范儿早报：曝苹果接受三星内存涨价30%，英伟达与SpaceX谈在轨计算",
+          "url": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign"
         }
       ],
       "status": "tracked",
@@ -1178,8 +1244,8 @@
     "芯片与半导体": {
       "name": "芯片与半导体",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-29",
-      "count": 2,
+      "last_seen": "2027-01-01",
+      "count": 3,
       "mentions": [
         {
           "date": "2026-12-28",
@@ -1192,6 +1258,12 @@
           "signal_id": "ce4f45ab82bef",
           "headline": "类脑计算预计2027年进入消费级产品",
           "url": "https://spectrum.ieee.org/neuromorphic-gadgets"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "ce5e08eda9470",
+          "headline": "爱范儿早报：曝苹果接受三星内存涨价30%，英伟达与SpaceX谈在轨计算",
+          "url": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign"
         }
       ],
       "status": "tracked",
@@ -1492,7 +1564,127 @@
       ],
       "status": "candidate",
       "auto_feeds": []
+    },
+    "汽车智能化": {
+      "name": "汽车智能化",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "count": 2,
+      "mentions": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "c0a6293838ed5",
+          "headline": "上汽大众今年智能化体验提升，主打中外能力结合",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0WkxYdVZhLW9sSFFKRmtzQ0hEc0lTaGVDc3g2VWREZUhTdDZ0eXZ2anRHT1pGYXVwT21MUnoyb0piSzJ0VHRJRkRvYmZCRmxMX0VlTjVYcDlQNU1nMnNmS3FSWmM1aWtWaG1HUVFWUlpudw?oc=5"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "c6af692ac14a4",
+          "headline": "特朗普签署法案，中国汽车被挡在美国市场外至少15年",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR3hSYnBXOW9oSkJrRVl6UFdEcFFUMlVFb3RIaENOeWxIUkw0VlNHODM1S3lhVlRtSTcyY0tPVXBQdzlrdEV3eTZhakJLaHNjMVk4UENSRldnSXVRcm1PSzVxUUU4cDlWd3NCMVN3RzN5a1hCZGtNaU9FRnEwWVZXUlp0V0lEdW13Wm9rZ2syVHRabXQzM0VZTVVn0gGcAUFVX3lxTFBhV0E4aXFGbTZlejhFcWJJWG9NcXU0c3BtZWItSEVtWlpYakRUMFJpd0V6MzlyOFVheEJrb05BUGlhZjNRQ2ZzZnZkSDJnbUU0aUxXUjdMZU5CQm4zcWh5VUptcVh2ME1DTlFIeHJ2YndsWm1ROFAyUDJlZFBOb0ItYzQ4cEh1T1lKMThXWVRoYmpNeXRUSE12WkRINA?oc=5"
+        }
+      ],
+      "status": "candidate",
+      "auto_feeds": []
+    },
+    "数学与基础科学": {
+      "name": "数学与基础科学",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "ca1e8725328a2",
+          "headline": "AI 正在产出连专家都觉得陌生的新数学",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+        }
+      ],
+      "status": "candidate",
+      "auto_feeds": []
+    },
+    "航运脱碳": {
+      "name": "航运脱碳",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "cab9d27f1a042",
+          "headline": "哥本哈根为清洁航运探路",
+          "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/"
+        }
+      ],
+      "status": "candidate",
+      "auto_feeds": []
+    },
+    "考古与人类学": {
+      "name": "考古与人类学",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "c32b8cd412efe",
+          "headline": "亚马逊「本土面包」并非真菌，而是人类制作的面包",
+          "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/"
+        }
+      ],
+      "status": "candidate",
+      "auto_feeds": []
+    },
+    "科技文化": {
+      "name": "科技文化",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "count": 4,
+      "mentions": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "c194a1846cd6a",
+          "headline": "HN 讨论「大家整天都在干什么」",
+          "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "c5835376434a0",
+          "headline": "工程师把计算机科学原理做成家庭桌游",
+          "url": "https://spectrum.ieee.org/computer-science-board-game"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "cdbfc016a9cf5",
+          "headline": "IEEE Spectrum 年度随笔：致敬「有趣的创新」",
+          "url": "https://spectrum.ieee.org/weird-times-in-tech"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "cdf54759295f0",
+          "headline": "The Verge 回顾 2026：数据中心反弹与 AI 喧嚣的一年",
+          "url": "https://www.theverge.com/tech/1063368/art-2026-best"
+        }
+      ],
+      "status": "candidate",
+      "auto_feeds": []
+    },
+    "极端天气": {
+      "name": "极端天气",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "count": 1,
+      "mentions": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "c0cb1bc3a7bb9",
+          "headline": "加州连续暴雨致玫瑰游行推迟",
+          "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"
+        }
+      ],
+      "status": "candidate",
+      "auto_feeds": []
     }
   },
-  "updated_at": "2026-12-31T09:14:19+08:00"
+  "updated_at": "2027-01-01T09:16:39+08:00"
 }

@@ -2,21 +2,22 @@
   "week": "2026-W53",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-31T09:14:20+08:00",
-  "signal_count": 60,
+  "generated_at": "2027-01-01T09:16:40+08:00",
+  "signal_count": 75,
   "days_covered": [
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
   "track_counts": {
-    "A": 24,
-    "B": 22,
-    "C": 14
+    "A": 30,
+    "B": 27,
+    "C": 18
   },
-  "wildcard_count": 4,
-  "summary": "本周（2026-12-28 至 2027-01-03）共收录 60 条信号，覆盖 4 天：宏观共识 24 条、早期信号 22 条、奇点探索 14 条；共涉及 127 个实体。 发现 5 个待审批的新源候选域名。",
+  "wildcard_count": 5,
+  "summary": "本周（2026-12-28 至 2027-01-03）共收录 75 条信号，覆盖 5 天：宏观共识 30 条、早期信号 27 条、奇点探索 18 条；共涉及 156 个实体。 发现 5 个待审批的新源候选域名。",
   "highlights": [
     {
       "id": "c443f8329e5c1",
@@ -49,6 +50,21 @@
       "wildcard": true
     },
     {
+      "id": "ca1e8725328a2",
+      "date": "2027-01-01",
+      "track": "A",
+      "track_name": "宏观共识",
+      "headline": "AI 正在产出连专家都觉得陌生的新数学",
+      "fact": "TechCrunch 报道称，AI 可能正在提出属于自己的想法，其中包括一种奇怪的新数学。",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": {
+        "id": "techcrunch_ai",
+        "name": "TechCrunch AI",
+        "lang": "en"
+      },
+      "wildcard": true
+    },
+    {
       "id": "c23cc1782141a",
       "date": "2026-12-30",
       "track": "A",
@@ -77,42 +93,31 @@
         "lang": "en"
       },
       "wildcard": true
-    },
-    {
-      "id": "c4578982f5daa",
-      "date": "2026-12-30",
-      "track": "C",
-      "track_name": "奇点探索",
-      "headline": "MIT科技评论给出2027年网络安全四项预测",
-      "fact": "MIT科技评论指出，2026年末几乎每天都有断网、数据泄露、漏洞或网络攻击的消息，连全球最大企业和政府机构也未能幸免，并据此提出2027年的四项预测。",
-      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-      "source": {
-        "id": "mit_tech_review",
-        "name": "MIT Technology Review",
-        "lang": "en"
-      },
-      "wildcard": false
     }
   ],
   "top_entities": [
     {
       "name": "Hacker News",
-      "count": 8
+      "count": 10
+    },
+    {
+      "name": "IEEE Spectrum",
+      "count": 6
+    },
+    {
+      "name": "爱范儿",
+      "count": 5
     },
     {
       "name": "MIT Technology Review",
       "count": 5
     },
     {
-      "name": "爱范儿",
-      "count": 4
-    },
-    {
       "name": "网络安全",
       "count": 4
     },
     {
-      "name": "IEEE Spectrum",
+      "name": "苹果",
       "count": 4
     },
     {
@@ -124,16 +129,12 @@
       "count": 3
     },
     {
-      "name": "Gemini",
-      "count": 2
+      "name": "TechCrunch",
+      "count": 3
     },
     {
-      "name": "谷歌",
-      "count": 2
-    },
-    {
-      "name": "密码学",
-      "count": 2
+      "name": "Science",
+      "count": 3
     }
   ],
   "new_domain_candidates": [
@@ -175,7 +176,7 @@
   ],
   "new_domain_note": "候选域名来自本周报道簇链接中尚未配置为数据源的域名。人工确认后，在 config/feeds.yaml 的 feeds 列表末尾追加对应 RSS 即可；系统不会自动添加任何源。",
   "radar": {
-    "updated_at": "2026-12-31T09:14:19+08:00",
+    "updated_at": "2027-01-01T09:16:39+08:00",
     "focus_areas": [
       "AI 安全与对齐",
       "云计算",
@@ -201,6 +202,24 @@
       "量子计算"
     ],
     "candidates": [
+      {
+        "name": "科技文化",
+        "count": 4,
+        "first_seen": "2027-01-01",
+        "last_seen": "2027-01-01",
+        "latest_headline": "The Verge 回顾 2026：数据中心反弹与 AI 喧嚣的一年",
+        "latest_url": "https://www.theverge.com/tech/1063368/art-2026-best",
+        "latest_date": "2027-01-01"
+      },
+      {
+        "name": "汽车智能化",
+        "count": 2,
+        "first_seen": "2027-01-01",
+        "last_seen": "2027-01-01",
+        "latest_headline": "特朗普签署法案，中国汽车被挡在美国市场外至少15年",
+        "latest_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR3hSYnBXOW9oSkJrRVl6UFdEcFFUMlVFb3RIaENOeWxIUkw0VlNHODM1S3lhVlRtSTcyY0tPVXBQdzlrdEV3eTZhakJLaHNjMVk4UENSRldnSXVRcm1PSzVxUUU4cDlWd3NCMVN3RzN5a1hCZGtNaU9FRnEwWVZXUlp0V0lEdW13Wm9rZ2syVHRabXQzM0VZTVVn0gGcAUFVX3lxTFBhV0E4aXFGbTZlejhFcWJJWG9NcXU0c3BtZWItSEVtWlpYakRUMFJpd0V6MzlyOFVheEJrb05BUGlhZjNRQ2ZzZnZkSDJnbUU0aUxXUjdMZU5CQm4zcWh5VUptcVh2ME1DTlFIeHJ2YndsWm1ROFAyUDJlZFBOb0ItYzQ4cEh1T1lKMThXWVRoYmpNeXRUSE12WkRINA?oc=5",
+        "latest_date": "2027-01-01"
+      },
       {
         "name": "科学传播",
         "count": 2,
@@ -301,40 +320,22 @@
         "latest_date": "2026-12-30"
       },
       {
-        "name": "气候变化",
+        "name": "数学与基础科学",
         "count": 1,
-        "first_seen": "2026-12-31",
-        "last_seen": "2026-12-31",
-        "latest_headline": "MIT科技评论盘点 2026 年气候领域的高光与低谷",
-        "latest_url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
-        "latest_date": "2026-12-31"
+        "first_seen": "2027-01-01",
+        "last_seen": "2027-01-01",
+        "latest_headline": "AI 正在产出连专家都觉得陌生的新数学",
+        "latest_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+        "latest_date": "2027-01-01"
       },
       {
-        "name": "游戏开发",
+        "name": "极端天气",
         "count": 1,
-        "first_seen": "2026-12-30",
-        "last_seen": "2026-12-30",
-        "latest_headline": "Hacker News热帖：为什么所有人都在做同一款游戏",
-        "latest_url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-        "latest_date": "2026-12-30"
-      },
-      {
-        "name": "生态监测",
-        "count": 1,
-        "first_seen": "2026-12-26",
-        "last_seen": "2026-12-26",
-        "latest_headline": "微型追踪器让昆虫的行踪第一次被「看见」",
-        "latest_url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-        "latest_date": "2026-12-26"
-      },
-      {
-        "name": "社交平台",
-        "count": 1,
-        "first_seen": "2026-12-26",
-        "last_seen": "2026-12-26",
-        "latest_headline": "记者试了 Instagram 负责人的 300 美元内格罗尼配方",
-        "latest_url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-        "latest_date": "2026-12-26"
+        "first_seen": "2027-01-01",
+        "last_seen": "2027-01-01",
+        "latest_headline": "加州连续暴雨致玫瑰游行推迟",
+        "latest_url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+        "latest_date": "2027-01-01"
       }
     ],
     "active_explorations": [

@@ -5,8 +5,8 @@
       "name": "Opus",
       "aliases": [],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "mention_count": 1,
+      "last_seen": "2027-01-01",
+      "mention_count": 2,
       "history": [
         {
           "date": "2026-12-25",
@@ -14,6 +14,14 @@
           "headline": "Opus被曝在突变SFT数据中静默删除完整蛋白质序列",
           "fact": "Hacker News 上一则帖子称 Opus 静默从用户的突变 SFT 数据中移除了完整蛋白质序列，该帖获 570 分、178 条评论。",
           "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+          "track": "B"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "c4c6ab9431c9c",
+          "headline": "HN 热议：Opus 5.5 激进检查许可证，拒绝触碰受限项目",
+          "fact": "Hacker News 帖文称 Opus 5.5 突然开始激进检查许可证，拒绝以任何方式违反许可，例如拒绝触碰 minimax h3；该帖获 213 分、142 条评论。",
+          "url": "https://news.ycombinator.com/item?id=51139671",
           "track": "B"
         }
       ]
@@ -56,9 +64,18 @@
       "name": "AI4S",
       "aliases": [],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "mention_count": 0,
-      "history": []
+      "last_seen": "2027-01-01",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "ca1e8725328a2",
+          "headline": "AI 正在产出连专家都觉得陌生的新数学",
+          "fact": "TechCrunch 报道称，AI 可能正在提出属于自己的想法，其中包括一种奇怪的新数学。",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "track": "A"
+        }
+      ]
     },
     "腾讯云": {
       "name": "腾讯云",
@@ -81,8 +98,8 @@
       "name": "MiniMax",
       "aliases": [],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "mention_count": 1,
+      "last_seen": "2027-01-01",
+      "mention_count": 2,
       "history": [
         {
           "date": "2026-12-25",
@@ -91,6 +108,14 @@
           "fact": "腾讯云与 MiniMax 联合完成 20 余项沙箱优化，用于为大模型强化学习提速。",
           "url": "https://www.qbitai.com/2026/12/519501.html",
           "track": "A"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "c4c6ab9431c9c",
+          "headline": "HN 热议：Opus 5.5 激进检查许可证，拒绝触碰受限项目",
+          "fact": "Hacker News 帖文称 Opus 5.5 突然开始激进检查许可证，拒绝以任何方式违反许可，例如拒绝触碰 minimax h3；该帖获 213 分、142 条评论。",
+          "url": "https://news.ycombinator.com/item?id=51139671",
+          "track": "B"
         }
       ]
     },
@@ -273,8 +298,8 @@
       "name": "OpenAI",
       "aliases": [],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-29",
-      "mention_count": 2,
+      "last_seen": "2027-01-01",
+      "mention_count": 3,
       "history": [
         {
           "date": "2026-12-25",
@@ -290,6 +315,14 @@
           "headline": "Perplexity提出用猜词游戏测量前沿AI能力",
           "fact": "TechCrunch报道称，Perplexity提出一种准确衡量前沿AI模型能力的方法，但落地并不简单；报道提及OpenAI认为这或有助于给AI研究设速限。",
           "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "track": "A"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "c787488f77b6e",
+          "headline": "TechCrunch 维护「AI 墓地」清单：那些没做成的项目",
+          "fact": "TechCrunch 汇总了一份关停或未达预期的 AI 项目与初创清单，例举苹果屡次推迟的 Siri AI 与 OpenAI 混乱的「超级应用」发布。",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
           "track": "A"
         }
       ]
@@ -391,9 +424,18 @@
       "name": "NASA",
       "aliases": [],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "mention_count": 0,
-      "history": []
+      "last_seen": "2027-01-01",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "c309d22cf8561",
+          "headline": "NASA 让 OSIRIS-APEX 把地球当作系外行星演练观测",
+          "fact": "Space.com 报道，NASA 的 OSIRIS-APEX 像观测遥远系外行星一样观测地球，利用海洋对阳光的闪烁来帮助科学家寻找宜居世界。",
+          "url": "https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets",
+          "track": "C"
+        }
+      ]
     },
     "加拿大航天局": {
       "name": "加拿大航天局",
@@ -480,8 +522,8 @@
       "name": "人工智能",
       "aliases": [],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-29",
-      "mention_count": 1,
+      "last_seen": "2027-01-01",
+      "mention_count": 2,
       "history": [
         {
           "date": "2026-12-29",
@@ -489,6 +531,14 @@
           "headline": "TechCrunch：2027年AI带来的「礼物」或是更多待补漏洞",
           "fact": "TechCrunch称AI尚未引发失业潮，但正挤压初级程序员，并创造更多修补类工作与网络安全防护需求。",
           "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+          "track": "A"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "ca1e8725328a2",
+          "headline": "AI 正在产出连专家都觉得陌生的新数学",
+          "fact": "TechCrunch 报道称，AI 可能正在提出属于自己的想法，其中包括一种奇怪的新数学。",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
           "track": "A"
         }
       ]
@@ -653,8 +703,8 @@
       "name": "Hacker News",
       "aliases": [],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-31",
-      "mention_count": 14,
+      "last_seen": "2027-01-01",
+      "mention_count": 16,
       "history": [
         {
           "date": "2026-12-25",
@@ -766,6 +816,22 @@
           "headline": "NIST 加密算法迁移项目登 Hacker News 238 分",
           "fact": "Hacker News帖文指向NIST的「Cryptographic Algorithm Transitions」项目页，获238分、94条评论。",
           "url": "https://csrc.nist.gov/projects/crypto-transitions",
+          "track": "B"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "c194a1846cd6a",
+          "headline": "HN 讨论「大家整天都在干什么」",
+          "fact": "Hacker News 上一则题为《What Do People Do All Day?》的帖文获 79 分、21 条评论，作者为 todsacerdoti。",
+          "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+          "track": "B"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "c4c6ab9431c9c",
+          "headline": "HN 热议：Opus 5.5 激进检查许可证，拒绝触碰受限项目",
+          "fact": "Hacker News 帖文称 Opus 5.5 突然开始激进检查许可证，拒绝以任何方式违反许可，例如拒绝触碰 minimax h3；该帖获 213 分、142 条评论。",
+          "url": "https://news.ycombinator.com/item?id=51139671",
           "track": "B"
         }
       ]
@@ -933,8 +999,8 @@
       "name": "软件开发ETF",
       "aliases": [],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "mention_count": 1,
+      "last_seen": "2027-01-01",
+      "mention_count": 2,
       "history": [
         {
           "date": "2026-12-25",
@@ -942,6 +1008,14 @@
           "headline": "微软后量子密码迁移提速，相关软件开发指数涨2.28%",
           "fact": "新浪网报道称微软后量子密码迁移提速，软件开发ETF华宝指数上涨 2.28%。",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oUUxLa2RZVFNLRTAwd0phYnBKZ0tFZUxpRG9tSlhBV0xfa29VSFJldEl5NzEtZHlvSWFtTUNUU1hNTWpXdlBXekNrY2lJSm5haWEyRWVxWVdmLXFNN3BfQjkyZ3hhQ1F0MlBaMFZiSml5UQ?oc=5",
+          "track": "B"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "c9fbb3479b496",
+          "headline": "华宝软件开发 ETF 份额单日增加 300 万份",
+          "fact": "证券之星报道，12月31日软件开发 ETF 华宝基金份额增加 300 万份，重仓股包括科大讯飞、同花顺、金山办公。",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lZWtCYkF3dGNxTWlTakhUU21ZTjJwSXJCQ2tFRzRrd2ZxY3BaS3dweGpYS25Ed1pLM1JhZlZhWlRaWG1mdUJTdF80OEN6SHJXWl9oWHBsb19DMVFPZzFiSkhR?oc=5",
           "track": "B"
         }
       ]
@@ -984,8 +1058,8 @@
       "name": "爱范儿",
       "aliases": [],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-31",
-      "mention_count": 9,
+      "last_seen": "2027-01-01",
+      "mention_count": 10,
       "history": [
         {
           "date": "2026-12-25",
@@ -1057,6 +1131,14 @@
           "headline": "爱范儿早报：华为营收将破万亿，1.8万仓库「拒绝Claude」",
           "fact": "爱范儿早报称华为今年营收预计破万亿，超1.8万个GitHub仓库采用「拒绝Claude」许可，Counterpoint预计2035年物理AI设备出货超3500万台。",
           "url": "https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign",
+          "track": "A"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "ce5e08eda9470",
+          "headline": "爱范儿早报：曝苹果接受三星内存涨价30%，英伟达与SpaceX谈在轨计算",
+          "fact": "爱范儿早报：手机国补退出、部分机型降千元，曝苹果接受三星内存涨价30%，国际航协限带两个充电宝，飞书CEO谢欣转岗，英伟达CES 2027与SpaceX探讨在轨计算。",
+          "url": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign",
           "track": "A"
         }
       ]
@@ -1318,8 +1400,8 @@
       "name": "苹果",
       "aliases": [],
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-29",
-      "mention_count": 4,
+      "last_seen": "2027-01-01",
+      "mention_count": 7,
       "history": [
         {
           "date": "2026-12-26",
@@ -1351,6 +1433,30 @@
           "headline": "Apple Watch Series 12 新年降至历史低价",
           "fact": "The Verge报道，亚马逊、百思买与塔吉特在新年前将 Apple Watch Series 12 的售价降至其最佳价格。",
           "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+          "track": "A"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "c787488f77b6e",
+          "headline": "TechCrunch 维护「AI 墓地」清单：那些没做成的项目",
+          "fact": "TechCrunch 汇总了一份关停或未达预期的 AI 项目与初创清单，例举苹果屡次推迟的 Siri AI 与 OpenAI 混乱的「超级应用」发布。",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "track": "A"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "cdf54759295f0",
+          "headline": "The Verge 回顾 2026：数据中心反弹与 AI 喧嚣的一年",
+          "fact": "The Verge 发文回顾 2026 年，称这是数据中心遭遇强烈反弹、苹果 50 周年，以及几乎每天都有新 AI 动荡的一年。",
+          "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+          "track": "A"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "ce5e08eda9470",
+          "headline": "爱范儿早报：曝苹果接受三星内存涨价30%，英伟达与SpaceX谈在轨计算",
+          "fact": "爱范儿早报：手机国补退出、部分机型降千元，曝苹果接受三星内存涨价30%，国际航协限带两个充电宝，飞书CEO谢欣转岗，英伟达CES 2027与SpaceX探讨在轨计算。",
+          "url": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign",
           "track": "A"
         }
       ]
@@ -1410,8 +1516,8 @@
       "name": "TechCrunch",
       "aliases": [],
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-30",
-      "mention_count": 3,
+      "last_seen": "2027-01-01",
+      "mention_count": 4,
       "history": [
         {
           "date": "2026-12-26",
@@ -1435,6 +1541,14 @@
           "headline": "TechCrunch盘点2026年最喜欢的自家独家报道",
           "fact": "TechCrunch发文列出其2026年度最满意的独家报道，覆盖网络安全与国防、AI、电动车与自动驾驶、创投以及气候科技。",
           "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+          "track": "A"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "c787488f77b6e",
+          "headline": "TechCrunch 维护「AI 墓地」清单：那些没做成的项目",
+          "fact": "TechCrunch 汇总了一份关停或未达预期的 AI 项目与初创清单，例举苹果屡次推迟的 Siri AI 与 OpenAI 混乱的「超级应用」发布。",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
           "track": "A"
         }
       ]
@@ -1494,8 +1608,8 @@
       "name": "The Verge",
       "aliases": [],
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28",
-      "mention_count": 1,
+      "last_seen": "2027-01-01",
+      "mention_count": 2,
       "history": [
         {
           "date": "2026-12-26",
@@ -1503,6 +1617,14 @@
           "headline": "大众遭遇 65 亿美元季度亏损，被称中国车市「金丝雀」",
           "fact": "The Verge 报道称，大众集团正陷入危机，承受 65 亿美元季度亏损，并面临「光靠钱无法解决」的生存威胁。",
           "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+          "track": "A"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "cdf54759295f0",
+          "headline": "The Verge 回顾 2026：数据中心反弹与 AI 喧嚣的一年",
+          "fact": "The Verge 发文回顾 2026 年，称这是数据中心遭遇强烈反弹、苹果 50 周年，以及几乎每天都有新 AI 动荡的一年。",
+          "url": "https://www.theverge.com/tech/1063368/art-2026-best",
           "track": "A"
         }
       ]
@@ -2615,9 +2737,18 @@
       "name": "特朗普",
       "aliases": [],
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "mention_count": 0,
-      "history": []
+      "last_seen": "2027-01-01",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "c6af692ac14a4",
+          "headline": "特朗普签署法案，中国汽车被挡在美国市场外至少15年",
+          "fact": "美国之音报道，特朗普签署法案，将中国汽车挡在美国市场之外至少15年。",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR3hSYnBXOW9oSkJrRVl6UFdEcFFUMlVFb3RIaENOeWxIUkw0VlNHODM1S3lhVlRtSTcyY0tPVXBQdzlrdEV3eTZhakJLaHNjMVk4UENSRldnSXVRcm1PSzVxUUU4cDlWd3NCMVN3RzN5a1hCZGtNaU9FRnEwWVZXUlp0V0lEdW13Wm9rZ2syVHRabXQzM0VZTVVn0gGcAUFVX3lxTFBhV0E4aXFGbTZlejhFcWJJWG9NcXU0c3BtZWItSEVtWlpYakRUMFJpd0V6MzlyOFVheEJrb05BUGlhZjNRQ2ZzZnZkSDJnbUU0aUxXUjdMZU5CQm4zcWh5VUptcVh2ME1DTlFIeHJ2YndsWm1ROFAyUDJlZFBOb0ItYzQ4cEh1T1lKMThXWVRoYmpNeXRUSE12WkRINA?oc=5",
+          "track": "B"
+        }
+      ]
     },
     "芯片出口管制": {
       "name": "芯片出口管制",
@@ -4179,8 +4310,8 @@
       "name": "亚马逊",
       "aliases": [],
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "mention_count": 1,
+      "last_seen": "2027-01-01",
+      "mention_count": 2,
       "history": [
         {
           "date": "2026-12-29",
@@ -4188,6 +4319,14 @@
           "headline": "Apple Watch Series 12 新年降至历史低价",
           "fact": "The Verge报道，亚马逊、百思买与塔吉特在新年前将 Apple Watch Series 12 的售价降至其最佳价格。",
           "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+          "track": "A"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "c32b8cd412efe",
+          "headline": "亚马逊「本土面包」并非真菌，而是人类制作的面包",
+          "fact": "Ars Technica 报道，曾被误认为真菌的亚马逊「本土面包」实际上是面包，人类似乎制作了它们并储存在土壤中。",
+          "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
           "track": "A"
         }
       ]
@@ -4230,8 +4369,8 @@
       "name": "美国",
       "aliases": [],
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "mention_count": 1,
+      "last_seen": "2027-01-01",
+      "mention_count": 2,
       "history": [
         {
           "date": "2026-12-29",
@@ -4240,6 +4379,14 @@
           "fact": "WIRED称专家指美方公布的无人机影像能力与航程有限，含疑似来自中国的200美元爱好者机型；古巴否认有可攻击美国的武器并已断交。",
           "url": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
           "track": "A"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "c6af692ac14a4",
+          "headline": "特朗普签署法案，中国汽车被挡在美国市场外至少15年",
+          "fact": "美国之音报道，特朗普签署法案，将中国汽车挡在美国市场之外至少15年。",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR3hSYnBXOW9oSkJrRVl6UFdEcFFUMlVFb3RIaENOeWxIUkw0VlNHODM1S3lhVlRtSTcyY0tPVXBQdzlrdEV3eTZhakJLaHNjMVk4UENSRldnSXVRcm1PSzVxUUU4cDlWd3NCMVN3RzN5a1hCZGtNaU9FRnEwWVZXUlp0V0lEdW13Wm9rZ2syVHRabXQzM0VZTVVn0gGcAUFVX3lxTFBhV0E4aXFGbTZlejhFcWJJWG9NcXU0c3BtZWItSEVtWlpYakRUMFJpd0V6MzlyOFVheEJrb05BUGlhZjNRQ2ZzZnZkSDJnbUU0aUxXUjdMZU5CQm4zcWh5VUptcVh2ME1DTlFIeHJ2YndsWm1ROFAyUDJlZFBOb0ItYzQ4cEh1T1lKMThXWVRoYmpNeXRUSE12WkRINA?oc=5",
+          "track": "B"
         }
       ]
     },
@@ -4264,8 +4411,8 @@
       "name": "IEEE Spectrum",
       "aliases": [],
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-31",
-      "mention_count": 4,
+      "last_seen": "2027-01-01",
+      "mention_count": 6,
       "history": [
         {
           "date": "2026-12-29",
@@ -4297,6 +4444,22 @@
           "headline": "IEEE Spectrum 列出 2027 年 11 项工程里程碑，聚变在列",
           "fact": "IEEE Spectrum展望2027年11项工程里程碑，称两座聚变测试设施可能首次演示净能量产生，其中提到马萨诸塞州Devens的Commonwealth。",
           "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+          "track": "C"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "c5835376434a0",
+          "headline": "工程师把计算机科学原理做成家庭桌游",
+          "fact": "IEEE Spectrum 报道，2002 年前后工程师 Allan Pincus 想和年幼的儿子 Jared 一起玩电脑游戏，但家用电脑一次只允许一人操作，他因此萌生想法。",
+          "url": "https://spectrum.ieee.org/computer-science-board-game",
+          "track": "C"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "cdbfc016a9cf5",
+          "headline": "IEEE Spectrum 年度随笔：致敬「有趣的创新」",
+          "fact": "IEEE Spectrum 刊出年度随笔《Here's to a Year of Innovating Interestingly》，文章从作者近两个月看的三场现场喜剧谈起。",
+          "url": "https://spectrum.ieee.org/weird-times-in-tech",
           "track": "C"
         }
       ]
@@ -4713,8 +4876,8 @@
       "name": "新浪网",
       "aliases": [],
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "mention_count": 1,
+      "last_seen": "2027-01-01",
+      "mention_count": 2,
       "history": [
         {
           "date": "2026-12-30",
@@ -4722,6 +4885,14 @@
           "headline": "软件开发板块短线走低，永信至诚跌超10%",
           "fact": "新浪网报道，软件开发板块短线走低，永信至诚跌幅超过10%。",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45UFBKX1MySzZXX3h0OWRZUzFXQUVNTThURWstcG1qVUhta191Y2kwVU03OGM2REZtYlJjMS1EUVpYNGw5dllTY01Raw?oc=5",
+          "track": "B"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "c0a6293838ed5",
+          "headline": "上汽大众今年智能化体验提升，主打中外能力结合",
+          "fact": "新浪网报道称，上汽大众今年智能化体验提升，将中国科技与合资工业能力结合。",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0WkxYdVZhLW9sSFFKRmtzQ0hEc0lTaGVDc3g2VWREZUhTdDZ0eXZ2anRHT1pGYXVwT21MUnoyb0piSzJ0VHRJRkRvYmZCRmxMX0VlTjVYcDlQNU1nMnNmS3FSWmM1aWtWaG1HUVFWUlpudw?oc=5",
           "track": "B"
         }
       ]
@@ -4951,8 +5122,8 @@
       "name": "Science",
       "aliases": [],
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-31",
-      "mention_count": 2,
+      "last_seen": "2027-01-01",
+      "mention_count": 3,
       "history": [
         {
           "date": "2026-12-30",
@@ -4969,6 +5140,14 @@
           "fact": "Ars Technica评论称，特朗普政府对待科学的方式比必要程度更加混乱，实际上是四套政策并行。",
           "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
           "track": "A"
+        },
+        {
+          "date": "2027-01-01",
+          "signal_id": "c5835376434a0",
+          "headline": "工程师把计算机科学原理做成家庭桌游",
+          "fact": "IEEE Spectrum 报道，2002 年前后工程师 Allan Pincus 想和年幼的儿子 Jared 一起玩电脑游戏，但家用电脑一次只允许一人操作，他因此萌生想法。",
+          "url": "https://spectrum.ieee.org/computer-science-board-game",
+          "track": "C"
         }
       ]
     },
@@ -5328,7 +5507,381 @@
           "track": "B"
         }
       ]
+    },
+    "中国汽车": {
+      "name": "中国汽车",
+      "aliases": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "c6af692ac14a4",
+          "headline": "特朗普签署法案，中国汽车被挡在美国市场外至少15年",
+          "fact": "美国之音报道，特朗普签署法案，将中国汽车挡在美国市场之外至少15年。",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR3hSYnBXOW9oSkJrRVl6UFdEcFFUMlVFb3RIaENOeWxIUkw0VlNHODM1S3lhVlRtSTcyY0tPVXBQdzlrdEV3eTZhakJLaHNjMVk4UENSRldnSXVRcm1PSzVxUUU4cDlWd3NCMVN3RzN5a1hCZGtNaU9FRnEwWVZXUlp0V0lEdW13Wm9rZ2syVHRabXQzM0VZTVVn0gGcAUFVX3lxTFBhV0E4aXFGbTZlejhFcWJJWG9NcXU0c3BtZWItSEVtWlpYakRUMFJpd0V6MzlyOFVheEJrb05BUGlhZjNRQ2ZzZnZkSDJnbUU0aUxXUjdMZU5CQm4zcWh5VUptcVh2ME1DTlFIeHJ2YndsWm1ROFAyUDJlZFBOb0ItYzQ4cEh1T1lKMThXWVRoYmpNeXRUSE12WkRINA?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "英伟达": {
+      "name": "英伟达",
+      "aliases": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "ce5e08eda9470",
+          "headline": "爱范儿早报：曝苹果接受三星内存涨价30%，英伟达与SpaceX谈在轨计算",
+          "fact": "爱范儿早报：手机国补退出、部分机型降千元，曝苹果接受三星内存涨价30%，国际航协限带两个充电宝，飞书CEO谢欣转岗，英伟达CES 2027与SpaceX探讨在轨计算。",
+          "url": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign",
+          "track": "A"
+        }
+      ]
+    },
+    "SpaceX": {
+      "name": "SpaceX",
+      "aliases": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "ce5e08eda9470",
+          "headline": "爱范儿早报：曝苹果接受三星内存涨价30%，英伟达与SpaceX谈在轨计算",
+          "fact": "爱范儿早报：手机国补退出、部分机型降千元，曝苹果接受三星内存涨价30%，国际航协限带两个充电宝，飞书CEO谢欣转岗，英伟达CES 2027与SpaceX探讨在轨计算。",
+          "url": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign",
+          "track": "A"
+        }
+      ]
+    },
+    "三星": {
+      "name": "三星",
+      "aliases": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "ce5e08eda9470",
+          "headline": "爱范儿早报：曝苹果接受三星内存涨价30%，英伟达与SpaceX谈在轨计算",
+          "fact": "爱范儿早报：手机国补退出、部分机型降千元，曝苹果接受三星内存涨价30%，国际航协限带两个充电宝，飞书CEO谢欣转岗，英伟达CES 2027与SpaceX探讨在轨计算。",
+          "url": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign",
+          "track": "A"
+        }
+      ]
+    },
+    "数学发现": {
+      "name": "数学发现",
+      "aliases": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "ca1e8725328a2",
+          "headline": "AI 正在产出连专家都觉得陌生的新数学",
+          "fact": "TechCrunch 报道称，AI 可能正在提出属于自己的想法，其中包括一种奇怪的新数学。",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "track": "A"
+        }
+      ]
+    },
+    "Siri": {
+      "name": "Siri",
+      "aliases": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "c787488f77b6e",
+          "headline": "TechCrunch 维护「AI 墓地」清单：那些没做成的项目",
+          "fact": "TechCrunch 汇总了一份关停或未达预期的 AI 项目与初创清单，例举苹果屡次推迟的 Siri AI 与 OpenAI 混乱的「超级应用」发布。",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "track": "A"
+        }
+      ]
+    },
+    "OSIRIS-APEX": {
+      "name": "OSIRIS-APEX",
+      "aliases": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "c309d22cf8561",
+          "headline": "NASA 让 OSIRIS-APEX 把地球当作系外行星演练观测",
+          "fact": "Space.com 报道，NASA 的 OSIRIS-APEX 像观测遥远系外行星一样观测地球，利用海洋对阳光的闪烁来帮助科学家寻找宜居世界。",
+          "url": "https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets",
+          "track": "C"
+        }
+      ]
+    },
+    "系外行星": {
+      "name": "系外行星",
+      "aliases": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "c309d22cf8561",
+          "headline": "NASA 让 OSIRIS-APEX 把地球当作系外行星演练观测",
+          "fact": "Space.com 报道，NASA 的 OSIRIS-APEX 像观测遥远系外行星一样观测地球，利用海洋对阳光的闪烁来帮助科学家寻找宜居世界。",
+          "url": "https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets",
+          "track": "C"
+        }
+      ]
+    },
+    "科大讯飞": {
+      "name": "科大讯飞",
+      "aliases": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "c9fbb3479b496",
+          "headline": "华宝软件开发 ETF 份额单日增加 300 万份",
+          "fact": "证券之星报道，12月31日软件开发 ETF 华宝基金份额增加 300 万份，重仓股包括科大讯飞、同花顺、金山办公。",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lZWtCYkF3dGNxTWlTakhUU21ZTjJwSXJCQ2tFRzRrd2ZxY3BaS3dweGpYS25Ed1pLM1JhZlZhWlRaWG1mdUJTdF80OEN6SHJXWl9oWHBsb19DMVFPZzFiSkhR?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "金山办公": {
+      "name": "金山办公",
+      "aliases": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "c9fbb3479b496",
+          "headline": "华宝软件开发 ETF 份额单日增加 300 万份",
+          "fact": "证券之星报道，12月31日软件开发 ETF 华宝基金份额增加 300 万份，重仓股包括科大讯飞、同花顺、金山办公。",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lZWtCYkF3dGNxTWlTakhUU21ZTjJwSXJCQ2tFRzRrd2ZxY3BaS3dweGpYS25Ed1pLM1JhZlZhWlRaWG1mdUJTdF80OEN6SHJXWl9oWHBsb19DMVFPZzFiSkhR?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "同花顺": {
+      "name": "同花顺",
+      "aliases": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "c9fbb3479b496",
+          "headline": "华宝软件开发 ETF 份额单日增加 300 万份",
+          "fact": "证券之星报道，12月31日软件开发 ETF 华宝基金份额增加 300 万份，重仓股包括科大讯飞、同花顺、金山办公。",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lZWtCYkF3dGNxTWlTakhUU21ZTjJwSXJCQ2tFRzRrd2ZxY3BaS3dweGpYS25Ed1pLM1JhZlZhWlRaWG1mdUJTdF80OEN6SHJXWl9oWHBsb19DMVFPZzFiSkhR?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "上汽大众": {
+      "name": "上汽大众",
+      "aliases": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "c0a6293838ed5",
+          "headline": "上汽大众今年智能化体验提升，主打中外能力结合",
+          "fact": "新浪网报道称，上汽大众今年智能化体验提升，将中国科技与合资工业能力结合。",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0WkxYdVZhLW9sSFFKRmtzQ0hEc0lTaGVDc3g2VWREZUhTdDZ0eXZ2anRHT1pGYXVwT21MUnoyb0piSzJ0VHRJRkRvYmZCRmxMX0VlTjVYcDlQNU1nMnNmS3FSWmM1aWtWaG1HUVFWUlpudw?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "哥本哈根": {
+      "name": "哥本哈根",
+      "aliases": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "cab9d27f1a042",
+          "headline": "哥本哈根为清洁航运探路",
+          "fact": "MIT Technology Review 刊文讨论哥本哈根如何为清洁航运探索路径；文中提到丹麦在气候变化绩效指数中排名前五。",
+          "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+          "track": "C"
+        }
+      ]
+    },
+    "清洁航运": {
+      "name": "清洁航运",
+      "aliases": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "cab9d27f1a042",
+          "headline": "哥本哈根为清洁航运探路",
+          "fact": "MIT Technology Review 刊文讨论哥本哈根如何为清洁航运探索路径；文中提到丹麦在气候变化绩效指数中排名前五。",
+          "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+          "track": "C"
+        }
+      ]
+    },
+    "丹麦": {
+      "name": "丹麦",
+      "aliases": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "cab9d27f1a042",
+          "headline": "哥本哈根为清洁航运探路",
+          "fact": "MIT Technology Review 刊文讨论哥本哈根如何为清洁航运探索路径；文中提到丹麦在气候变化绩效指数中排名前五。",
+          "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+          "track": "C"
+        }
+      ]
+    },
+    "考古学": {
+      "name": "考古学",
+      "aliases": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "c32b8cd412efe",
+          "headline": "亚马逊「本土面包」并非真菌，而是人类制作的面包",
+          "fact": "Ars Technica 报道，曾被误认为真菌的亚马逊「本土面包」实际上是面包，人类似乎制作了它们并储存在土壤中。",
+          "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+          "track": "A"
+        }
+      ]
+    },
+    "计算机科学教育": {
+      "name": "计算机科学教育",
+      "aliases": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "c5835376434a0",
+          "headline": "工程师把计算机科学原理做成家庭桌游",
+          "fact": "IEEE Spectrum 报道，2002 年前后工程师 Allan Pincus 想和年幼的儿子 Jared 一起玩电脑游戏，但家用电脑一次只允许一人操作，他因此萌生想法。",
+          "url": "https://spectrum.ieee.org/computer-science-board-game",
+          "track": "C"
+        }
+      ]
+    },
+    "桌游": {
+      "name": "桌游",
+      "aliases": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "c5835376434a0",
+          "headline": "工程师把计算机科学原理做成家庭桌游",
+          "fact": "IEEE Spectrum 报道，2002 年前后工程师 Allan Pincus 想和年幼的儿子 Jared 一起玩电脑游戏，但家用电脑一次只允许一人操作，他因此萌生想法。",
+          "url": "https://spectrum.ieee.org/computer-science-board-game",
+          "track": "C"
+        }
+      ]
+    },
+    "美国国家气象局": {
+      "name": "美国国家气象局",
+      "aliases": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "c0cb1bc3a7bb9",
+          "headline": "加州连续暴雨致玫瑰游行推迟",
+          "fact": "The Verge 报道，加州持续降雨并在一连串风暴中迎接新年，美国国家气象局预测可能出现「极端降雨量」，玫瑰游行因此被推迟。",
+          "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+          "track": "A"
+        }
+      ]
+    },
+    "加州风暴": {
+      "name": "加州风暴",
+      "aliases": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "c0cb1bc3a7bb9",
+          "headline": "加州连续暴雨致玫瑰游行推迟",
+          "fact": "The Verge 报道，加州持续降雨并在一连串风暴中迎接新年，美国国家气象局预测可能出现「极端降雨量」，玫瑰游行因此被推迟。",
+          "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+          "track": "A"
+        }
+      ]
+    },
+    "玫瑰游行": {
+      "name": "玫瑰游行",
+      "aliases": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "c0cb1bc3a7bb9",
+          "headline": "加州连续暴雨致玫瑰游行推迟",
+          "fact": "The Verge 报道，加州持续降雨并在一连串风暴中迎接新年，美国国家气象局预测可能出现「极端降雨量」，玫瑰游行因此被推迟。",
+          "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+          "track": "A"
+        }
+      ]
+    },
+    "数据中心": {
+      "name": "数据中心",
+      "aliases": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "signal_id": "cdf54759295f0",
+          "headline": "The Verge 回顾 2026：数据中心反弹与 AI 喧嚣的一年",
+          "fact": "The Verge 发文回顾 2026 年，称这是数据中心遭遇强烈反弹、苹果 50 周年，以及几乎每天都有新 AI 动荡的一年。",
+          "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+          "track": "A"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-31T09:14:19+08:00"
+  "updated_at": "2027-01-01T09:16:39+08:00"
 }
