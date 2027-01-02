@@ -2,22 +2,23 @@
   "week": "2026-W53",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2027-01-01T09:16:40+08:00",
-  "signal_count": 75,
+  "generated_at": "2027-01-02T09:10:40+08:00",
+  "signal_count": 90,
   "days_covered": [
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ],
   "track_counts": {
-    "A": 30,
-    "B": 27,
-    "C": 18
+    "A": 37,
+    "B": 32,
+    "C": 21
   },
-  "wildcard_count": 5,
-  "summary": "本周（2026-12-28 至 2027-01-03）共收录 75 条信号，覆盖 5 天：宏观共识 30 条、早期信号 27 条、奇点探索 18 条；共涉及 156 个实体。 发现 5 个待审批的新源候选域名。",
+  "wildcard_count": 6,
+  "summary": "本周（2026-12-28 至 2027-01-03）共收录 90 条信号，覆盖 6 天：宏观共识 37 条、早期信号 32 条、奇点探索 21 条；共涉及 184 个实体。 发现 5 个待审批的新源候选域名。",
   "highlights": [
     {
       "id": "c443f8329e5c1",
@@ -65,6 +66,21 @@
       "wildcard": true
     },
     {
+      "id": "cfad64511b3e0",
+      "date": "2027-01-02",
+      "track": "A",
+      "track_name": "宏观共识",
+      "headline": "肥皂泡可模拟奇异量子涡旋：流体数学与量子行为吻合",
+      "fact": "Ars Technica 报道，描述肥皂液绕过障碍物流的数学，与量子体系的涡旋行为相匹配。",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "source": {
+        "id": "ars_technica",
+        "name": "Ars Technica",
+        "lang": "en"
+      },
+      "wildcard": true
+    },
+    {
       "id": "c23cc1782141a",
       "date": "2026-12-30",
       "track": "A",
@@ -78,30 +94,19 @@
         "lang": "en"
       },
       "wildcard": true
-    },
-    {
-      "id": "ce8592df635a0",
-      "date": "2026-12-29",
-      "track": "A",
-      "track_name": "宏观共识",
-      "headline": "科学家把鱼细胞改造成激光器",
-      "fact": "Ars Technica报道，科学家将鱼细胞转化为可发光的激光器。",
-      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-      "source": {
-        "id": "ars_technica",
-        "name": "Ars Technica",
-        "lang": "en"
-      },
-      "wildcard": true
     }
   ],
   "top_entities": [
     {
       "name": "Hacker News",
-      "count": 10
+      "count": 12
     },
     {
       "name": "IEEE Spectrum",
+      "count": 6
+    },
+    {
+      "name": "MIT Technology Review",
       "count": 6
     },
     {
@@ -109,11 +114,15 @@
       "count": 5
     },
     {
-      "name": "MIT Technology Review",
-      "count": 5
+      "name": "谷歌",
+      "count": 4
     },
     {
       "name": "网络安全",
+      "count": 4
+    },
+    {
+      "name": "TechCrunch",
       "count": 4
     },
     {
@@ -126,14 +135,6 @@
     },
     {
       "name": "汽车产业",
-      "count": 3
-    },
-    {
-      "name": "TechCrunch",
-      "count": 3
-    },
-    {
-      "name": "Science",
       "count": 3
     }
   ],
@@ -176,7 +177,7 @@
   ],
   "new_domain_note": "候选域名来自本周报道簇链接中尚未配置为数据源的域名。人工确认后，在 config/feeds.yaml 的 feeds 列表末尾追加对应 RSS 即可；系统不会自动添加任何源。",
   "radar": {
-    "updated_at": "2027-01-01T09:16:39+08:00",
+    "updated_at": "2027-01-02T09:10:38+08:00",
     "focus_areas": [
       "AI 安全与对齐",
       "云计算",
@@ -219,6 +220,15 @@
         "latest_headline": "特朗普签署法案，中国汽车被挡在美国市场外至少15年",
         "latest_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR3hSYnBXOW9oSkJrRVl6UFdEcFFUMlVFb3RIaENOeWxIUkw0VlNHODM1S3lhVlRtSTcyY0tPVXBQdzlrdEV3eTZhakJLaHNjMVk4UENSRldnSXVRcm1PSzVxUUU4cDlWd3NCMVN3RzN5a1hCZGtNaU9FRnEwWVZXUlp0V0lEdW13Wm9rZ2syVHRabXQzM0VZTVVn0gGcAUFVX3lxTFBhV0E4aXFGbTZlejhFcWJJWG9NcXU0c3BtZWItSEVtWlpYakRUMFJpd0V6MzlyOFVheEJrb05BUGlhZjNRQ2ZzZnZkSDJnbUU0aUxXUjdMZU5CQm4zcWh5VUptcVh2ME1DTlFIeHJ2YndsWm1ROFAyUDJlZFBOb0ItYzQ4cEh1T1lKMThXWVRoYmpNeXRUSE12WkRINA?oc=5",
         "latest_date": "2027-01-01"
+      },
+      {
+        "name": "消费与零售",
+        "count": 2,
+        "first_seen": "2027-01-02",
+        "last_seen": "2027-01-02",
+        "latest_headline": "WIRED 汇总 Google Workspace 优惠码，最高省14%",
+        "latest_url": "https://www.wired.com/story/google-workspace-promo-code/",
+        "latest_date": "2027-01-02"
       },
       {
         "name": "科学传播",
@@ -293,6 +303,15 @@
         "latest_date": "2026-12-30"
       },
       {
+        "name": "基础物理",
+        "count": 1,
+        "first_seen": "2027-01-02",
+        "last_seen": "2027-01-02",
+        "latest_headline": "肥皂泡可模拟奇异量子涡旋：流体数学与量子行为吻合",
+        "latest_url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+        "latest_date": "2027-01-02"
+      },
+      {
         "name": "天体生物学",
         "count": 1,
         "first_seen": "2026-12-30",
@@ -318,24 +337,6 @@
         "latest_headline": "TechCrunch盘点2026年最喜欢的自家独家报道",
         "latest_url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
         "latest_date": "2026-12-30"
-      },
-      {
-        "name": "数学与基础科学",
-        "count": 1,
-        "first_seen": "2027-01-01",
-        "last_seen": "2027-01-01",
-        "latest_headline": "AI 正在产出连专家都觉得陌生的新数学",
-        "latest_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-        "latest_date": "2027-01-01"
-      },
-      {
-        "name": "极端天气",
-        "count": 1,
-        "first_seen": "2027-01-01",
-        "last_seen": "2027-01-01",
-        "latest_headline": "加州连续暴雨致玫瑰游行推迟",
-        "latest_url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
-        "latest_date": "2027-01-01"
       }
     ],
     "active_explorations": [
@@ -397,12 +398,12 @@
       },
       {
         "name": "汽车产业",
-        "count": 12,
+        "count": 14,
         "first_seen": "2026-12-26",
-        "last_seen": "2026-12-31",
-        "latest_headline": "经济参考报：中国汽车产业要「迈向价值深耕」",
-        "latest_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRmFrc1h2NGdIUF9fWFdqS090djBTU0FhbTlEYk96S1NiS3pxdklaR1pMX0c4VWFwRlRLaDZwUTNTWjRHOTZpNkpQQ1JoRjM1TDZpVV9IcEcxbEtMUjItd0RUYmlVYWozOUdmS3UwaTRJRFJ0YmZJMjdNNldDUk5aUg?oc=5",
-        "latest_date": "2026-12-31",
+        "last_seen": "2027-01-02",
+        "latest_headline": "特朗普将加拿大汽车关税提高至35%，贸易争端升级",
+        "latest_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWXNIZDFKQ28yeHFIMlFLSF80Uy10T0NLN0RLWm1XUHExX0RFRGhMd2NObTlNc25ROVVqOXUxTzhzZXppZ3o0ak8tajB5MV9DZXNNeER2a1MwVThWNF9Yc01CWHNPN19RRGhTcHBvMkxRMmVLOWtkMDdEWkxJWW5NMzNQdXBQVFptV0ktbi1KNnBqaDI3VHdXWUZfRllwd0ZrVzY4Z2taRmhEYk1Ibi1iRFJ1YUF4cDF5cUxtVGdYSGlPYTlESXB0cVc1bTNIODRjVUdwbdIB1wFBVV95cUxNbS1Ja2ZKbDRUMWhYNUpkNkM3MjNUd1BOa2lFSlJZQWxwSXR4ZWVkd1MzT3o5UHpuVWdNTDYtZ2NFY0lQaWdfNTcxelJMLWtTMnVJTFdKeEZ5YzFvOUhwODFMeXJrR29JWXdGY0tublNnU05KdFI4UzUxNG4xV2E3cGVhb0taeThCUkFheGxrZHBzZXBwQWRMWkVJcDF2TkZsenVWU1d1N0x3WWVBaHVFOEJwNDlHNF82UFlMUzZFN3hjcTlVQ21WVjY1WTZZLVlzRmdMM3ktQQ?oc=5",
+        "latest_date": "2027-01-02",
         "activated_at": "2026-12-26",
         "expires_at": "2027-01-09",
         "auto_feeds": [

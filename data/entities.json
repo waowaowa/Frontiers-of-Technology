@@ -407,8 +407,8 @@
       "name": "国际空间站",
       "aliases": [],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
-      "mention_count": 1,
+      "last_seen": "2027-01-02",
+      "mention_count": 2,
       "history": [
         {
           "date": "2026-12-26",
@@ -416,6 +416,14 @@
           "headline": "国际空间站第75远征队舱内节日合影",
           "fact": "Space.com 的 12 月 25 日「每日太空照片」显示，四名第75远征队飞行工程师在国际空间站「团结号」节点舱内拍摄节日合影。",
           "url": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026",
+          "track": "C"
+        },
+        {
+          "date": "2027-01-02",
+          "signal_id": "cb4b814ed8753",
+          "headline": "国际空间站拍到欧洲城市上空的跨年烟花",
+          "fact": "Space.com 每日太空照片：国际空间站宇航员在欧洲城市夜灯之上拍到跨年烟花。",
+          "url": "https://www.space.com/space-exploration/international-space-station/new-years-fireworks-from-space-space-photo-of-the-day-for-jan-1-2027",
           "track": "C"
         }
       ]
@@ -703,8 +711,8 @@
       "name": "Hacker News",
       "aliases": [],
       "first_seen": "2026-12-25",
-      "last_seen": "2027-01-01",
-      "mention_count": 16,
+      "last_seen": "2027-01-02",
+      "mention_count": 18,
       "history": [
         {
           "date": "2026-12-25",
@@ -833,6 +841,22 @@
           "fact": "Hacker News 帖文称 Opus 5.5 突然开始激进检查许可证，拒绝以任何方式违反许可，例如拒绝触碰 minimax h3；该帖获 213 分、142 条评论。",
           "url": "https://news.ycombinator.com/item?id=51139671",
           "track": "B"
+        },
+        {
+          "date": "2027-01-02",
+          "signal_id": "c16424d3f7c68",
+          "headline": "18 KiB C 代码实现无 AI 语音检测",
+          "fact": "arXiv 论文用仅 18 KiB 的 C 代码、不依赖 AI 实现语音检测，该帖在 Hacker News 获124分、25条评论。",
+          "url": "https://arxiv.org/abs/2612.49265",
+          "track": "B"
+        },
+        {
+          "date": "2027-01-02",
+          "signal_id": "cb18fd62b6771",
+          "headline": "Quanta 追问：冷聚变的梦想还剩下什么",
+          "fact": "Quanta Magazine 刊文追问冷聚变的梦想是否还剩什么，该帖在 Hacker News 获52分、75条评论。",
+          "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+          "track": "B"
         }
       ]
     },
@@ -957,8 +981,8 @@
       "name": "微软",
       "aliases": [],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-31",
-      "mention_count": 2,
+      "last_seen": "2027-01-02",
+      "mention_count": 3,
       "history": [
         {
           "date": "2026-12-25",
@@ -974,6 +998,14 @@
           "headline": "微软开发者布道师称对软件失去兴趣：几句提示词就能做应用",
           "fact": "微软首席开发者布道师公开表示对软件彻底失去兴趣，称在AI时代敲几句提示词就能做出应用。",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdFF2R3JzMzVXS0ZOSEQ0X3RCaWxjRUdvc2xQRFdXTVFZVVpiOVhGUmN1NzhXWldNVUtXU3d0emlOM1M4eFY3Z3k2MkhRbm5Jb2l4dF9DSi1BOUFtY3E1VlpnNC12d2xQcm51V2kyOGdyTE5aSlAzcHpWb0N1R3Y3MWttNTJ2X0MwSVNncw?oc=5",
+          "track": "B"
+        },
+        {
+          "date": "2027-01-02",
+          "signal_id": "c5673ae8d14a3",
+          "headline": "微软资深开发者感慨：AI 瞬间干完两个月的活，学一辈子本事没用了",
+          "fact": "驱动之家报道，一位微软资深开发者感慨 AI 一瞬间干完两个月的活，学一辈子的本事没用了。",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SRGxZWExQU1V4SEEyemYtTUs5dHFWLTZGYlROZEJTUTlpVE9pQ0tBYzRDWmwzQUp0TXZGUEZxclVFYndIWDJlZlZIT0FmS2JJV0VNQ3BtXzU?oc=5",
           "track": "B"
         }
       ]
@@ -1516,8 +1548,8 @@
       "name": "TechCrunch",
       "aliases": [],
       "first_seen": "2026-12-26",
-      "last_seen": "2027-01-01",
-      "mention_count": 4,
+      "last_seen": "2027-01-02",
+      "mention_count": 5,
       "history": [
         {
           "date": "2026-12-26",
@@ -1549,6 +1581,14 @@
           "headline": "TechCrunch 维护「AI 墓地」清单：那些没做成的项目",
           "fact": "TechCrunch 汇总了一份关停或未达预期的 AI 项目与初创清单，例举苹果屡次推迟的 Siri AI 与 OpenAI 混乱的「超级应用」发布。",
           "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "track": "A"
+        },
+        {
+          "date": "2027-01-02",
+          "signal_id": "c141e9de57286",
+          "headline": "TechCrunch：不想退出社交媒体，如何夺回自己的信息流",
+          "fact": "TechCrunch 发文介绍，若仍想留在社交媒体，用户可采取措施夺回并改造自己的信息流。",
+          "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
           "track": "A"
         }
       ]
@@ -1735,8 +1775,8 @@
       "name": "Space.com",
       "aliases": [],
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28",
-      "mention_count": 5,
+      "last_seen": "2027-01-02",
+      "mention_count": 7,
       "history": [
         {
           "date": "2026-12-26",
@@ -1777,6 +1817,22 @@
           "fact": "Space.com 评选出 2026 年 6 张最喜爱的天文摄影作品，均来自读者与投稿者，内容包括极光与格陵兰日全食。",
           "url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
           "track": "C"
+        },
+        {
+          "date": "2027-01-02",
+          "signal_id": "c4fafa882434a",
+          "headline": "1801年1月1日：皮亚齐发现谷神星",
+          "fact": "1801年1月1日，西西里天文学家 Giuseppe Piazzi 发现绕太阳运行于火星与木星之间的谷神星。",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-january-1-2027",
+          "track": "C"
+        },
+        {
+          "date": "2027-01-02",
+          "signal_id": "cb4b814ed8753",
+          "headline": "国际空间站拍到欧洲城市上空的跨年烟花",
+          "fact": "Space.com 每日太空照片：国际空间站宇航员在欧洲城市夜灯之上拍到跨年烟花。",
+          "url": "https://www.space.com/space-exploration/international-space-station/new-years-fireworks-from-space-space-photo-of-the-day-for-jan-1-2027",
+          "track": "C"
         }
       ]
     },
@@ -1784,8 +1840,8 @@
       "name": "MIT Technology Review",
       "aliases": [],
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-31",
-      "mention_count": 6,
+      "last_seen": "2027-01-02",
+      "mention_count": 7,
       "history": [
         {
           "date": "2026-12-26",
@@ -1833,6 +1889,14 @@
           "headline": "MIT科技评论盘点 2026 年气候领域的高光与低谷",
           "fact": "MIT科技评论盘点2026年气候变化方面的高光与低谷，称报道需在技术突破、市场挫折与政策反复中理清头绪。",
           "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+          "track": "C"
+        },
+        {
+          "date": "2027-01-02",
+          "signal_id": "ce4da0e864a27",
+          "headline": "MIT 科技评论刊出科幻小说《Until breathing feels good》",
+          "fact": "MIT Technology Review 刊载虚构作品《Until breathing feels good》，摘要以墙面屏中 Huxley 报告农场命案开场。",
+          "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
           "track": "C"
         }
       ]
@@ -1892,8 +1956,8 @@
       "name": "Pixel",
       "aliases": [],
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "mention_count": 1,
+      "last_seen": "2027-01-02",
+      "mention_count": 2,
       "history": [
         {
           "date": "2026-12-26",
@@ -1902,6 +1966,14 @@
           "fact": "InfoQ 报道，一款名为 Pixel 的 React 工具包可用于开发在终端内运行的像素级精准图形化应用。",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yd21CWEZWSEs1R0tPRHh4dzhLT0VlVTBNbmItcmNvdEFPWFN6NS04c0pPN3dBbVR3X285MnFldWRDM3hYbTBwZTB6OXNjVThuMV81THlLeGNOVGhoOXc?oc=5",
           "track": "B"
+        },
+        {
+          "date": "2027-01-02",
+          "signal_id": "c4db02d5414d5",
+          "headline": "谷歌上调 Pixel 11 全系售价，最高涨350美元",
+          "fact": "The Verge 报道，谷歌上调 Pixel 11 全系售价，最高涨350美元，512GB 版从1019美元升至1099美元。",
+          "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+          "track": "A"
         }
       ]
     },
@@ -2483,8 +2555,8 @@
       "name": "中国汽车产业",
       "aliases": [],
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-31",
-      "mention_count": 2,
+      "last_seen": "2027-01-02",
+      "mention_count": 3,
       "history": [
         {
           "date": "2026-12-27",
@@ -2500,6 +2572,14 @@
           "headline": "经济参考报：中国汽车产业要「迈向价值深耕」",
           "fact": "经济参考报发文《迈向汽车强国丨破局立势 向强而行》，提出中国汽车产业迈向价值深耕。",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRmFrc1h2NGdIUF9fWFdqS090djBTU0FhbTlEYk96S1NiS3pxdklaR1pMX0c4VWFwRlRLaDZwUTNTWjRHOTZpNkpQQ1JoRjM1TDZpVV9IcEcxbEtMUjItd0RUYmlVYWozOUdmS3UwaTRJRFJ0YmZJMjdNNldDUk5aUg?oc=5",
+          "track": "B"
+        },
+        {
+          "date": "2027-01-02",
+          "signal_id": "c432822abc346",
+          "headline": "中国经济网：汽车业向新提质正当时",
+          "fact": "中国经济网发表《汽车业向新提质正当时》，候选摘要只给出该标题与来源。",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81Yy1zNEZ2MGdFa0QxZmZjbEhoYVd4SDhvQUNzRk90cnF3eUJScjc5eFZFTURDSllUNEtrU2dNYWs1Wks0TmNHWUpFeVdNTUQydDBtX1hyUHdVSTgySWVhTUI2QVdsOVBsTzBiTTZmYw?oc=5",
           "track": "B"
         }
       ]
@@ -2737,8 +2817,8 @@
       "name": "特朗普",
       "aliases": [],
       "first_seen": "2026-12-28",
-      "last_seen": "2027-01-01",
-      "mention_count": 1,
+      "last_seen": "2027-01-02",
+      "mention_count": 2,
       "history": [
         {
           "date": "2027-01-01",
@@ -2746,6 +2826,14 @@
           "headline": "特朗普签署法案，中国汽车被挡在美国市场外至少15年",
           "fact": "美国之音报道，特朗普签署法案，将中国汽车挡在美国市场之外至少15年。",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR3hSYnBXOW9oSkJrRVl6UFdEcFFUMlVFb3RIaENOeWxIUkw0VlNHODM1S3lhVlRtSTcyY0tPVXBQdzlrdEV3eTZhakJLaHNjMVk4UENSRldnSXVRcm1PSzVxUUU4cDlWd3NCMVN3RzN5a1hCZGtNaU9FRnEwWVZXUlp0V0lEdW13Wm9rZ2syVHRabXQzM0VZTVVn0gGcAUFVX3lxTFBhV0E4aXFGbTZlejhFcWJJWG9NcXU0c3BtZWItSEVtWlpYakRUMFJpd0V6MzlyOFVheEJrb05BUGlhZjNRQ2ZzZnZkSDJnbUU0aUxXUjdMZU5CQm4zcWh5VUptcVh2ME1DTlFIeHJ2YndsWm1ROFAyUDJlZFBOb0ItYzQ4cEh1T1lKMThXWVRoYmpNeXRUSE12WkRINA?oc=5",
+          "track": "B"
+        },
+        {
+          "date": "2027-01-02",
+          "signal_id": "c8d475d0027a6",
+          "headline": "特朗普将加拿大汽车关税提高至35%，贸易争端升级",
+          "fact": "美国之音报道，特朗普总统下令将加拿大汽车关税增至35%，贸易争端升级。",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWXNIZDFKQ28yeHFIMlFLSF80Uy10T0NLN0RLWm1XUHExX0RFRGhMd2NObTlNc25ROVVqOXUxTzhzZXppZ3o0ak8tajB5MV9DZXNNeER2a1MwVThWNF9Yc01CWHNPN19RRGhTcHBvMkxRMmVLOWtkMDdEWkxJWW5NMzNQdXBQVFptV0ktbi1KNnBqaDI3VHdXWUZfRllwd0ZrVzY4Z2taRmhEYk1Ibi1iRFJ1YUF4cDF5cUxtVGdYSGlPYTlESXB0cVc1bTNIODRjVUdwbdIB1wFBVV95cUxNbS1Ja2ZKbDRUMWhYNUpkNkM3MjNUd1BOa2lFSlJZQWxwSXR4ZWVkd1MzT3o5UHpuVWdNTDYtZ2NFY0lQaWdfNTcxelJMLWtTMnVJTFdKeEZ5YzFvOUhwODFMeXJrR29JWXdGY0tublNnU05KdFI4UzUxNG4xV2E3cGVhb0taeThCUkFheGxrZHBzZXBwQWRMWkVJcDF2TkZsenVWU1d1N0x3WWVBaHVFOEJwNDlHNF82UFlMUzZFN3hjcTlVQ21WVjY1WTZZLVlzRmdMM3ktQQ?oc=5",
           "track": "B"
         }
       ]
@@ -2821,8 +2909,8 @@
       "name": "谷歌",
       "aliases": [],
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-31",
-      "mention_count": 2,
+      "last_seen": "2027-01-02",
+      "mention_count": 4,
       "history": [
         {
           "date": "2026-12-28",
@@ -2838,6 +2926,22 @@
           "headline": "TechCrunch 教用户关掉 Google Docs 里的 Gemini 弹窗",
           "fact": "TechCrunch发布教程，说明如何关闭Google Docs中「write with Gemini」的AI弹窗。",
           "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+          "track": "A"
+        },
+        {
+          "date": "2027-01-02",
+          "signal_id": "c4db02d5414d5",
+          "headline": "谷歌上调 Pixel 11 全系售价，最高涨350美元",
+          "fact": "The Verge 报道，谷歌上调 Pixel 11 全系售价，最高涨350美元，512GB 版从1019美元升至1099美元。",
+          "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+          "track": "A"
+        },
+        {
+          "date": "2027-01-02",
+          "signal_id": "c5104bc0794ab",
+          "headline": "WIRED 汇总 Google Workspace 优惠码，最高省14%",
+          "fact": "WIRED 汇总 Google Workspace 优惠码，称 Starter、Standard、Plus 套餐前三个月最高省14%。",
+          "url": "https://www.wired.com/story/google-workspace-promo-code/",
           "track": "A"
         }
       ]
@@ -2895,8 +2999,8 @@
       "name": "核聚变",
       "aliases": [],
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-31",
-      "mention_count": 1,
+      "last_seen": "2027-01-02",
+      "mention_count": 2,
       "history": [
         {
           "date": "2026-12-31",
@@ -2905,6 +3009,14 @@
           "fact": "IEEE Spectrum展望2027年11项工程里程碑，称两座聚变测试设施可能首次演示净能量产生，其中提到马萨诸塞州Devens的Commonwealth。",
           "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
           "track": "C"
+        },
+        {
+          "date": "2027-01-02",
+          "signal_id": "cb18fd62b6771",
+          "headline": "Quanta 追问：冷聚变的梦想还剩下什么",
+          "fact": "Quanta Magazine 刊文追问冷聚变的梦想是否还剩什么，该帖在 Hacker News 获52分、75条评论。",
+          "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+          "track": "B"
         }
       ]
     },
@@ -2912,9 +3024,18 @@
       "name": "冷聚变",
       "aliases": [],
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "mention_count": 0,
-      "history": []
+      "last_seen": "2027-01-02",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "signal_id": "cb18fd62b6771",
+          "headline": "Quanta 追问：冷聚变的梦想还剩下什么",
+          "fact": "Quanta Magazine 刊文追问冷聚变的梦想是否还剩什么，该帖在 Hacker News 获52分、75条评论。",
+          "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+          "track": "B"
+        }
+      ]
     },
     "基础物理研究": {
       "name": "基础物理研究",
@@ -3133,9 +3254,26 @@
       "name": "WIRED",
       "aliases": [],
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "mention_count": 0,
-      "history": []
+      "last_seen": "2027-01-02",
+      "mention_count": 2,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "signal_id": "c358a26fe113f",
+          "headline": "WIRED 汇总戴尔、eBay、Disney+ 等优惠码",
+          "fact": "WIRED 汇总戴尔、Peacock、eBay、Disney+ 优惠码，称戴尔 20% 起、eBay 部分商品最高省60%。",
+          "url": "https://www.wired.com/story/dell-coupon-code/",
+          "track": "A"
+        },
+        {
+          "date": "2027-01-02",
+          "signal_id": "c5104bc0794ab",
+          "headline": "WIRED 汇总 Google Workspace 优惠码，最高省14%",
+          "fact": "WIRED 汇总 Google Workspace 优惠码，称 Starter、Standard、Plus 套餐前三个月最高省14%。",
+          "url": "https://www.wired.com/story/google-workspace-promo-code/",
+          "track": "A"
+        }
+      ]
     },
     "投影仪": {
       "name": "投影仪",
@@ -3392,9 +3530,18 @@
       "name": "智能手机",
       "aliases": [],
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "mention_count": 0,
-      "history": []
+      "last_seen": "2027-01-02",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "signal_id": "c4db02d5414d5",
+          "headline": "谷歌上调 Pixel 11 全系售价，最高涨350美元",
+          "fact": "The Verge 报道，谷歌上调 Pixel 11 全系售价，最高涨350美元，512GB 版从1019美元升至1099美元。",
+          "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+          "track": "A"
+        }
+      ]
     },
     "开发者生态": {
       "name": "开发者生态",
@@ -4369,8 +4516,8 @@
       "name": "美国",
       "aliases": [],
       "first_seen": "2026-12-29",
-      "last_seen": "2027-01-01",
-      "mention_count": 2,
+      "last_seen": "2027-01-02",
+      "mention_count": 3,
       "history": [
         {
           "date": "2026-12-29",
@@ -4386,6 +4533,14 @@
           "headline": "特朗普签署法案，中国汽车被挡在美国市场外至少15年",
           "fact": "美国之音报道，特朗普签署法案，将中国汽车挡在美国市场之外至少15年。",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR3hSYnBXOW9oSkJrRVl6UFdEcFFUMlVFb3RIaENOeWxIUkw0VlNHODM1S3lhVlRtSTcyY0tPVXBQdzlrdEV3eTZhakJLaHNjMVk4UENSRldnSXVRcm1PSzVxUUU4cDlWd3NCMVN3RzN5a1hCZGtNaU9FRnEwWVZXUlp0V0lEdW13Wm9rZ2syVHRabXQzM0VZTVVn0gGcAUFVX3lxTFBhV0E4aXFGbTZlejhFcWJJWG9NcXU0c3BtZWItSEVtWlpYakRUMFJpd0V6MzlyOFVheEJrb05BUGlhZjNRQ2ZzZnZkSDJnbUU0aUxXUjdMZU5CQm4zcWh5VUptcVh2ME1DTlFIeHJ2YndsWm1ROFAyUDJlZFBOb0ItYzQ4cEh1T1lKMThXWVRoYmpNeXRUSE12WkRINA?oc=5",
+          "track": "B"
+        },
+        {
+          "date": "2027-01-02",
+          "signal_id": "c8d475d0027a6",
+          "headline": "特朗普将加拿大汽车关税提高至35%，贸易争端升级",
+          "fact": "美国之音报道，特朗普总统下令将加拿大汽车关税增至35%，贸易争端升级。",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWXNIZDFKQ28yeHFIMlFLSF80Uy10T0NLN0RLWm1XUHExX0RFRGhMd2NObTlNc25ROVVqOXUxTzhzZXppZ3o0ak8tajB5MV9DZXNNeER2a1MwVThWNF9Yc01CWHNPN19RRGhTcHBvMkxRMmVLOWtkMDdEWkxJWW5NMzNQdXBQVFptV0ktbi1KNnBqaDI3VHdXWUZfRllwd0ZrVzY4Z2taRmhEYk1Ibi1iRFJ1YUF4cDF5cUxtVGdYSGlPYTlESXB0cVc1bTNIODRjVUdwbdIB1wFBVV95cUxNbS1Ja2ZKbDRUMWhYNUpkNkM3MjNUd1BOa2lFSlJZQWxwSXR4ZWVkd1MzT3o5UHpuVWdNTDYtZ2NFY0lQaWdfNTcxelJMLWtTMnVJTFdKeEZ5YzFvOUhwODFMeXJrR29JWXdGY0tublNnU05KdFI4UzUxNG4xV2E3cGVhb0taeThCUkFheGxrZHBzZXBwQWRMWkVJcDF2TkZsenVWU1d1N0x3WWVBaHVFOEJwNDlHNF82UFlMUzZFN3hjcTlVQ21WVjY1WTZZLVlzRmdMM3ktQQ?oc=5",
           "track": "B"
         }
       ]
@@ -5881,7 +6036,398 @@
           "track": "A"
         }
       ]
+    },
+    "Plaud": {
+      "name": "Plaud",
+      "aliases": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "signal_id": "c51d23a277cd2",
+          "headline": "Plaud 承认数据泄露：黑客或已访问用户私密录音与 AI 摘要",
+          "fact": "Plaud 宣布一起数据泄露事件，称黑客可能已访问用户的私人录音、转录文本和/或 AI 摘要。",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "track": "A"
+        }
+      ]
+    },
+    "AI 录音设备": {
+      "name": "AI 录音设备",
+      "aliases": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "signal_id": "c51d23a277cd2",
+          "headline": "Plaud 承认数据泄露：黑客或已访问用户私密录音与 AI 摘要",
+          "fact": "Plaud 宣布一起数据泄露事件，称黑客可能已访问用户的私人录音、转录文本和/或 AI 摘要。",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "track": "A"
+        }
+      ]
+    },
+    "数据泄露": {
+      "name": "数据泄露",
+      "aliases": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "signal_id": "c51d23a277cd2",
+          "headline": "Plaud 承认数据泄露：黑客或已访问用户私密录音与 AI 摘要",
+          "fact": "Plaud 宣布一起数据泄露事件，称黑客可能已访问用户的私人录音、转录文本和/或 AI 摘要。",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "track": "A"
+        }
+      ]
+    },
+    "汽车关税": {
+      "name": "汽车关税",
+      "aliases": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "signal_id": "c8d475d0027a6",
+          "headline": "特朗普将加拿大汽车关税提高至35%，贸易争端升级",
+          "fact": "美国之音报道，特朗普总统下令将加拿大汽车关税增至35%，贸易争端升级。",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWXNIZDFKQ28yeHFIMlFLSF80Uy10T0NLN0RLWm1XUHExX0RFRGhMd2NObTlNc25ROVVqOXUxTzhzZXppZ3o0ak8tajB5MV9DZXNNeER2a1MwVThWNF9Yc01CWHNPN19RRGhTcHBvMkxRMmVLOWtkMDdEWkxJWW5NMzNQdXBQVFptV0ktbi1KNnBqaDI3VHdXWUZfRllwd0ZrVzY4Z2taRmhEYk1Ibi1iRFJ1YUF4cDF5cUxtVGdYSGlPYTlESXB0cVc1bTNIODRjVUdwbdIB1wFBVV95cUxNbS1Ja2ZKbDRUMWhYNUpkNkM3MjNUd1BOa2lFSlJZQWxwSXR4ZWVkd1MzT3o5UHpuVWdNTDYtZ2NFY0lQaWdfNTcxelJMLWtTMnVJTFdKeEZ5YzFvOUhwODFMeXJrR29JWXdGY0tublNnU05KdFI4UzUxNG4xV2E3cGVhb0taeThCUkFheGxrZHBzZXBwQWRMWkVJcDF2TkZsenVWU1d1N0x3WWVBaHVFOEJwNDlHNF82UFlMUzZFN3hjcTlVQ21WVjY1WTZZLVlzRmdMM3ktQQ?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "Pixel 11": {
+      "name": "Pixel 11",
+      "aliases": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "signal_id": "c4db02d5414d5",
+          "headline": "谷歌上调 Pixel 11 全系售价，最高涨350美元",
+          "fact": "The Verge 报道，谷歌上调 Pixel 11 全系售价，最高涨350美元，512GB 版从1019美元升至1099美元。",
+          "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+          "track": "A"
+        }
+      ]
+    },
+    "软件开发": {
+      "name": "软件开发",
+      "aliases": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "signal_id": "c5673ae8d14a3",
+          "headline": "微软资深开发者感慨：AI 瞬间干完两个月的活，学一辈子本事没用了",
+          "fact": "驱动之家报道，一位微软资深开发者感慨 AI 一瞬间干完两个月的活，学一辈子的本事没用了。",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SRGxZWExQU1V4SEEyemYtTUs5dHFWLTZGYlROZEJTUTlpVE9pQ0tBYzRDWmwzQUp0TXZGUEZxclVFYndIWDJlZlZIT0FmS2JJV0VNQ3BtXzU?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "量子涡旋": {
+      "name": "量子涡旋",
+      "aliases": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "signal_id": "cfad64511b3e0",
+          "headline": "肥皂泡可模拟奇异量子涡旋：流体数学与量子行为吻合",
+          "fact": "Ars Technica 报道，描述肥皂液绕过障碍物流的数学，与量子体系的涡旋行为相匹配。",
+          "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+          "track": "A"
+        }
+      ]
+    },
+    "超流体": {
+      "name": "超流体",
+      "aliases": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "signal_id": "cfad64511b3e0",
+          "headline": "肥皂泡可模拟奇异量子涡旋：流体数学与量子行为吻合",
+          "fact": "Ars Technica 报道，描述肥皂液绕过障碍物流的数学，与量子体系的涡旋行为相匹配。",
+          "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+          "track": "A"
+        }
+      ]
+    },
+    "语音检测": {
+      "name": "语音检测",
+      "aliases": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "signal_id": "c16424d3f7c68",
+          "headline": "18 KiB C 代码实现无 AI 语音检测",
+          "fact": "arXiv 论文用仅 18 KiB 的 C 代码、不依赖 AI 实现语音检测，该帖在 Hacker News 获124分、25条评论。",
+          "url": "https://arxiv.org/abs/2612.49265",
+          "track": "B"
+        }
+      ]
+    },
+    "嵌入式系统": {
+      "name": "嵌入式系统",
+      "aliases": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "signal_id": "c16424d3f7c68",
+          "headline": "18 KiB C 代码实现无 AI 语音检测",
+          "fact": "arXiv 论文用仅 18 KiB 的 C 代码、不依赖 AI 实现语音检测，该帖在 Hacker News 获124分、25条评论。",
+          "url": "https://arxiv.org/abs/2612.49265",
+          "track": "B"
+        }
+      ]
+    },
+    "细胞节律": {
+      "name": "细胞节律",
+      "aliases": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "signal_id": "cc963a1607a6f",
+          "headline": "细菌碎片可重置细胞内部时钟，中介机制仍未知",
+          "fact": "Ars Technica 报道，细菌碎片能重置细胞的内部时钟；不同细胞反应不同，中介机制尚不清楚。",
+          "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+          "track": "A"
+        }
+      ]
+    },
+    "细菌": {
+      "name": "细菌",
+      "aliases": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "signal_id": "cc963a1607a6f",
+          "headline": "细菌碎片可重置细胞内部时钟，中介机制仍未知",
+          "fact": "Ars Technica 报道，细菌碎片能重置细胞的内部时钟；不同细胞反应不同，中介机制尚不清楚。",
+          "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+          "track": "A"
+        }
+      ]
+    },
+    "生物医药": {
+      "name": "生物医药",
+      "aliases": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "signal_id": "cc963a1607a6f",
+          "headline": "细菌碎片可重置细胞内部时钟，中介机制仍未知",
+          "fact": "Ars Technica 报道，细菌碎片能重置细胞的内部时钟；不同细胞反应不同，中介机制尚不清楚。",
+          "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+          "track": "A"
+        }
+      ]
+    },
+    "社交媒体": {
+      "name": "社交媒体",
+      "aliases": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "signal_id": "c141e9de57286",
+          "headline": "TechCrunch：不想退出社交媒体，如何夺回自己的信息流",
+          "fact": "TechCrunch 发文介绍，若仍想留在社交媒体，用户可采取措施夺回并改造自己的信息流。",
+          "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+          "track": "A"
+        }
+      ]
+    },
+    "推荐算法": {
+      "name": "推荐算法",
+      "aliases": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "signal_id": "c141e9de57286",
+          "headline": "TechCrunch：不想退出社交媒体，如何夺回自己的信息流",
+          "fact": "TechCrunch 发文介绍，若仍想留在社交媒体，用户可采取措施夺回并改造自己的信息流。",
+          "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+          "track": "A"
+        }
+      ]
+    },
+    "Google Workspace": {
+      "name": "Google Workspace",
+      "aliases": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "signal_id": "c5104bc0794ab",
+          "headline": "WIRED 汇总 Google Workspace 优惠码，最高省14%",
+          "fact": "WIRED 汇总 Google Workspace 优惠码，称 Starter、Standard、Plus 套餐前三个月最高省14%。",
+          "url": "https://www.wired.com/story/google-workspace-promo-code/",
+          "track": "A"
+        }
+      ]
+    },
+    "中国经济网": {
+      "name": "中国经济网",
+      "aliases": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "signal_id": "c432822abc346",
+          "headline": "中国经济网：汽车业向新提质正当时",
+          "fact": "中国经济网发表《汽车业向新提质正当时》，候选摘要只给出该标题与来源。",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81Yy1zNEZ2MGdFa0QxZmZjbEhoYVd4SDhvQUNzRk90cnF3eUJScjc5eFZFTURDSllUNEtrU2dNYWs1Wks0TmNHWUpFeVdNTUQydDBtX1hyUHdVSTgySWVhTUI2QVdsOVBsTzBiTTZmYw?oc=5",
+          "track": "B"
+        }
+      ]
+    },
+    "谷神星": {
+      "name": "谷神星",
+      "aliases": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "signal_id": "c4fafa882434a",
+          "headline": "1801年1月1日：皮亚齐发现谷神星",
+          "fact": "1801年1月1日，西西里天文学家 Giuseppe Piazzi 发现绕太阳运行于火星与木星之间的谷神星。",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-january-1-2027",
+          "track": "C"
+        }
+      ]
+    },
+    "小行星带": {
+      "name": "小行星带",
+      "aliases": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "signal_id": "c4fafa882434a",
+          "headline": "1801年1月1日：皮亚齐发现谷神星",
+          "fact": "1801年1月1日，西西里天文学家 Giuseppe Piazzi 发现绕太阳运行于火星与木星之间的谷神星。",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-january-1-2027",
+          "track": "C"
+        }
+      ]
+    },
+    "科幻小说": {
+      "name": "科幻小说",
+      "aliases": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "signal_id": "ce4da0e864a27",
+          "headline": "MIT 科技评论刊出科幻小说《Until breathing feels good》",
+          "fact": "MIT Technology Review 刊载虚构作品《Until breathing feels good》，摘要以墙面屏中 Huxley 报告农场命案开场。",
+          "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+          "track": "C"
+        }
+      ]
+    },
+    "戴尔": {
+      "name": "戴尔",
+      "aliases": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "signal_id": "c358a26fe113f",
+          "headline": "WIRED 汇总戴尔、eBay、Disney+ 等优惠码",
+          "fact": "WIRED 汇总戴尔、Peacock、eBay、Disney+ 优惠码，称戴尔 20% 起、eBay 部分商品最高省60%。",
+          "url": "https://www.wired.com/story/dell-coupon-code/",
+          "track": "A"
+        }
+      ]
+    },
+    "eBay": {
+      "name": "eBay",
+      "aliases": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "signal_id": "c358a26fe113f",
+          "headline": "WIRED 汇总戴尔、eBay、Disney+ 等优惠码",
+          "fact": "WIRED 汇总戴尔、Peacock、eBay、Disney+ 优惠码，称戴尔 20% 起、eBay 部分商品最高省60%。",
+          "url": "https://www.wired.com/story/dell-coupon-code/",
+          "track": "A"
+        }
+      ]
+    },
+    "Disney+": {
+      "name": "Disney+",
+      "aliases": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "mention_count": 1,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "signal_id": "c358a26fe113f",
+          "headline": "WIRED 汇总戴尔、eBay、Disney+ 等优惠码",
+          "fact": "WIRED 汇总戴尔、Peacock、eBay、Disney+ 优惠码，称戴尔 20% 起、eBay 部分商品最高省60%。",
+          "url": "https://www.wired.com/story/dell-coupon-code/",
+          "track": "A"
+        }
+      ]
     }
   },
-  "updated_at": "2027-01-01T09:16:39+08:00"
+  "updated_at": "2027-01-02T09:10:38+08:00"
 }
